@@ -1,0 +1,510 @@
+{
+  "date": "2026-11-28",
+  "window_start": "2026-11-22",
+  "window_end": "2026-11-28",
+  "window_days": 7,
+  "generated_at": "2026-11-29T10:55:50+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-10-28",
+      "newest": "2026-11-29",
+      "hit": 107,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-10-28",
+      "newest": "2026-11-29",
+      "hit": 101,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-11-20",
+      "newest": "2026-11-29",
+      "hit": 55,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-11-23",
+      "newest": "2026-11-29",
+      "hit": 54,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 3,
+      "oldest": "2026-11-27",
+      "newest": "2026-11-28",
+      "hit": 17,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 18,
+      "oldest": "2026-11-24",
+      "newest": "2026-11-27",
+      "hit": 26,
+      "stale_days": 1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-16",
+      "newest": "2026-11-26",
+      "hit": 2,
+      "stale_days": 2,
+      "stale": false
+    }
+  ],
+  "candidate_count": 362,
+  "new_stored": 18,
+  "store_total": 2502,
+  "after_dedupe": 219,
+  "noise_count": 14,
+  "heat_signal_count": 102,
+  "heat_hit_count": 58,
+  "out_of_window_count": 3,
+  "count": 10,
+  "noise": [
+    {
+      "title": "This week the highly anticipated London Museum opened",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week"
+    },
+    {
+      "title": "Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler"
+    },
+    {
+      "title": "振石会议中心景观设计，桐乡 / NCD玖鹿设计",
+      "source": "谷德设计网",
+      "url": "https://www.gooood.cn/zhenshi-conference-center-landscape-design-by-ncd-studio.htm"
+    },
+    {
+      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom"
+    },
+    {
+      "title": "Lisbon Triennale Announces CO-OP and Herzog & de Meuron’s Memphis Museum Opens: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189276/lisbon-triennale-announces-co-op-and-herzog-and-de-meurons-memphis-museum-opens-this-weeks-review"
+    },
+    {
+      "title": "Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2"
+    },
+    {
+      "title": "\"How did young designers become so convinced of their own powerlessness?\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion"
+    },
+    {
+      "title": "podcast: how to create utopia for everyone when architecture scales to the metropolis",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/podcast-room-for-utopias-11"
+    },
+    {
+      "title": "Meet Laerke Ryom, Patricia Urquiola's pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/25/laerke-ryom-interview-patricia-urquiola-20x20"
+    },
+    {
+      "title": "Five key projects by Dezeen Awards emerging designer of the year Simon Skinner",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/25/simon-skinner-key-projects-designer-year-2026"
+    },
+    {
+      "title": "Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/courage-dzidula-kpodo-interview-lesley-lokko-20x20"
+    },
+    {
+      "title": "Five key projects by Dezeen Awards emerging architect of the year Kuma&Elsa",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect"
+    },
+    {
+      "title": "Architects and designers celebrate at Dezeen Awards 2026 party in London",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london"
+    },
+    {
+      "title": "Meet AMAA, Neri&Hu’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "搭家，香港 / 无意义建筑",
+      "url": "https://www.gooood.cn/dajia-reversible-circular-assembly-system-by-meaningless-arch.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/cover-dajia-700x449-472x303.jpg",
+      "summary": "建筑  应对香港高流动微型租住的可逆循环装配系统 2026.11.24 收藏 分享",
+      "published_at": "2026-11-24T16:19:01+08:00",
+      "first_seen": "2026-11-25T12:51:01+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "meta": {
+        "photographer": "© Meaningless Arch"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1507 次"
+      ],
+      "views": 1507,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": null,
+      "region": "中国香港",
+      "city": "",
+      "architect": "无意义建筑",
+      "heat_score": 25.8,
+      "quality_score": 30.4,
+      "score": 56.2,
+      "reasons": [
+        "热度 25.8：谷德 7 天最热 第 12 名 · 阅读 1507 次→25.8",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「中国香港」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Kiosk Tegelbacken / DinellJohansson",
+      "url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson",
+      "cover": "https://images.adsttc.com/media/images/6ae3/630d/3a16/4b00/01b5/dfeb/newsletter/10.jpg?1793286946",
+      "summary": "November 28 © Victor Johansson + 18 Commercial Architecture , Small Scale • Kungsholmen, Sweden Architects: DinellJohansson Area Area of this architecture project Area: 25 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson Nina Vuga Read more »",
+      "published_at": "2026-11-28T23:00:00+08:00",
+      "first_seen": "2026-11-29T10:55:44+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "meta": {
+        "photographer": "Victor Johansson",
+        "image_count": 18,
+        "city": "Kungsholmen",
+        "country": "Sweden",
+        "architect": "DinellJohansson",
+        "area": "25 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 4 位"
+      ],
+      "is_project": true,
+      "btype": "商业",
+      "region": "瑞典",
+      "city": "Kungsholmen",
+      "architect": "DinellJohansson",
+      "heat_score": 19.2,
+      "quality_score": 40.0,
+      "score": 59.2,
+      "reasons": [
+        "热度 19.2：ArchDaily 首页第 4 位→19.2",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；类型「商业」+3；地域「瑞典」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "深圳 UDC 复合空间 / of gaaarden design",
+      "url": "https://www.archdaily.cn/zh/1189268/shen-zhen-udc-fu-he-kong-jian-of-gaaarden-design",
+      "cover": "https://images.adsttc.com/media/images/6b07/ceab/62b6/4801/886c/41f7/newsletter/shenzhen-udc-multifunctional-space-of-gaaarden-design_24.jpg?1795673787",
+      "summary": "十一月 28 © 十观 + 22 • Shenzhen, 中国 建筑师: of gaaarden design 面积 该建筑项目的领域 面积: 500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189268/shen-zhen-udc-fu-he-kong-jian-of-gaaarden-design Xiaoyin Kuang 阅读更多 »",
+      "published_at": "2026-11-28T15:00:00+08:00",
+      "first_seen": "2026-11-29T10:55:44+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "alt_url": "https://www.archdaily.com/1189267/shenzhen-udc-multifunctional-space-of-gaaarden-design",
+      "bilingual": true,
+      "meta": {
+        "photographer": "十观",
+        "image_count": 22,
+        "city": "Shenzhen",
+        "country": "中国",
+        "architect": "of gaaarden design",
+        "area": "500 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 7 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "中国",
+      "city": "Shenzhen",
+      "architect": "of gaaarden design",
+      "heat_score": 11.5,
+      "quality_score": 40.0,
+      "score": 51.5,
+      "reasons": [
+        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；地域「中国」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Fulldraw 酒庄 / Clayton Korte",
+      "url": "https://www.archdaily.cn/zh/1065182/fulldraw-jiu-zhuang-clayton-korte",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/65de/4f1a/95e7/e14f/5a95/c840/slideshow/fulldraw-winery-clayton-korte_4.jpg?1709068134&format=webp&width=640&height=580",
+      "summary": "十一月 26 © Likeness Studio + 16 • Paso Robles, 美国 建筑师: Clayton Korte 面积 该建筑项目的领域 面积: 6972 m² 项目年份 该建筑项目的竣工年份 项目年份: 2019 厂家 该项目中使用产品的品牌 厂家: Big Ass Fans , Duravit , Toto , ACO Drainage , American Fiber Cement , +18 Bega , Hansgrohe , Kohler , AirVol , Brightway LED Lighting , Cemco , CertainTeed , Cooper Lighting , Daikin , Duo-Gard , Dynamic Architectural Windows & Doors , Greenheck , Luminii , PABC",
+      "published_at": "2026-11-27T00:00:00+08:00",
+      "first_seen": "2026-11-27T12:01:55+08:00",
+      "last_seen": "2026-11-27T13:52:16+08:00",
+      "alt_url": "https://www.archdaily.com/1013852/fulldraw-winery-clayton-korte",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Likeness Studio",
+        "image_count": 16,
+        "city": "Paso Robles",
+        "country": "美国",
+        "architect": "Clayton Korte",
+        "area": "6972 m²",
+        "year": "2019",
+        "brands": [
+          "Big Ass Fans",
+          "Duravit",
+          "Toto",
+          "ACO Drainage",
+          "American Fiber Cement",
+          "+18 Bega"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "美国",
+      "city": "Paso Robles",
+      "architect": "Clayton Korte",
+      "heat_score": 11.5,
+      "quality_score": 40.0,
+      "score": 51.5,
+      "reasons": [
+        "热度 11.5：2 家媒体报道+7.5；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；知名事务所+6；地域「美国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "S 住宅 / BOV ESTUDIO / BOV ESTUDIO",
+      "url": "https://www.archdaily.cn/zh/1189381/s-zhu-zhai-bov-estudio-bov-estudio",
+      "cover": "https://images.adsttc.com/media/images/6b09/c3d9/3a16/4b00/0109/3322/newsletter/BOV_Estudio_-_Casa_S___Javier_Bravo_245.jpg?1795802091",
+      "summary": "十一月 28 © Javier Bravo + 22 • Ayllón, 西班牙 建筑师: BOV ESTUDIO 面积 该建筑项目的领域 面积: 336 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 https://www.archdaily.cn/zh/1189381/s-zhu-zhai-bov-estudio-bov-estudio Valentina Díaz 阅读更多 »",
+      "published_at": "2026-11-28T08:00:00+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "alt_url": "https://www.archdaily.com/1189382/s-house-bov-estudio-bov-estudio",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Javier Bravo",
+        "image_count": 22,
+        "city": "Ayllón",
+        "country": "西班牙",
+        "architect": "BOV ESTUDIO",
+        "area": "336 m²",
+        "year": "2024"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "西班牙",
+      "city": "Ayllón",
+      "architect": "BOV ESTUDIO",
+      "heat_score": 11.1,
+      "quality_score": 40.0,
+      "score": 51.1,
+      "reasons": [
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "峨眉山悦榕庄酒店景观设计，四川 / GVL怡境国际集团",
+      "url": "https://www.gooood.cn/banyan-tree-mount-emei-landscape-design-by-gvl.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-cwb-472x303.jpg",
+      "summary": "景观  设计退后一步，山就上前一步 2026.11.27 收藏 分享",
+      "published_at": "2026-11-27T16:56:35+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "酒店",
+      "region": "四川",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「四川」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "KEBAG ENOVA垃圾能源工厂，瑞士 / Penzel Valier",
+      "url": "https://www.gooood.cn/kva-kebag-enova-by-penzel-valier.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/cover-700x449-i7n-472x303.jpg",
+      "summary": "建筑  垃圾能源与光伏发电厂 2026.11.27 收藏 分享",
+      "published_at": "2026-11-27T16:54:05+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "meta": {
+        "area": "44,000 m²",
+        "year": "2028"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "工业",
+      "region": "瑞士",
+      "city": "",
+      "architect": "Penzel Valier",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「瑞士」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "武汉私⼈住宅，⼏何与栖居之间 / 直间设计",
+      "url": "https://www.archiposition.com/items/ce2bb321e9",
+      "cover": "https://image.archiposition.com/2026/11/61795503874.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将墙体、开⼝、动线、尺度、⾊彩与光线视为彼此关联的构成，建⽴空间秩序。",
+      "published_at": "2026-11-24T15:38:34+08:00",
+      "first_seen": "2026-11-25T12:51:01+08:00",
+      "last_seen": "2026-11-29T10:55:44+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "武汉",
+      "city": "",
+      "architect": "直间设计",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「住宅」+3；地域「武汉」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "希腊M住宅，方盒里藏七个庭院 / MOLD Architects",
+      "url": "https://www.archiposition.com/items/af11b984d9",
+      "cover": "https://image.archiposition.com/2026/11/61795483861.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "紧凑、整体感鲜明的体量，其内向的空间组织方式令人联想到修道院。",
+      "published_at": "2026-11-24T10:09:19+08:00",
+      "first_seen": "2026-11-24T13:51:10+08:00",
+      "last_seen": "2026-11-27T13:52:16+08:00",
+      "meta": {
+        "area": "270 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "方盒里藏七个庭院",
+      "city": "",
+      "architect": "MOLD Architects",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「住宅」+3；地域「方盒里藏七个庭院」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "concrete, lime-washed brick, and color-blocked zones organize movebon boutique training studio",
+      "url": "https://www.designboom.com/architecture/concrete-block-lime-washed-brick-color-blocked-zones-movebon-boutique-training-studio-jotajotamas",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/movebon-boutique-training-studio-jotajotamas-madrid-designboom-700-500x400-22b08q85r890.jpg",
+      "summary": "JOTAJOTA+ ORGANIZES TRAINING STUDIO AROUND FLUID CIRCULATION &nbsp; Occupying 126 sqm, Movebon is a boutique training studio in Madrid designed by JOTAJOTA+ around a clear spatial division between an open workout area and private service facilities. Rather than altering the building&#8217;s primary structure, the studio organizes circulation fluidly around existing structural elements while facing",
+      "published_at": "2026-11-27T00:55:16+08:00",
+      "first_seen": "2026-11-27T12:01:55+08:00",
+      "last_seen": "2026-11-28T13:31:49+08:00",
+      "meta": {
+        "area": "126 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": null,
+      "region": "Madrid",
+      "city": "",
+      "architect": "",
+      "heat_score": 9.5,
+      "quality_score": 20.6,
+      "score": 30.1,
+      "reasons": [
+        "热度 9.5：Designboom 首页第 6 位→9.5",
+        "质量 20.6：站点权重0.82→6.6；知名事务所+6；地域「Madrid」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
