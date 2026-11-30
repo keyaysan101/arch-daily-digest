@@ -1,0 +1,522 @@
+{
+  "date": "2026-11-29",
+  "window_start": "2026-11-23",
+  "window_end": "2026-11-29",
+  "window_days": 7,
+  "generated_at": "2026-11-30T11:16:32+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 67,
+      "oldest": "2026-10-28",
+      "newest": "2026-11-30",
+      "hit": 103,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-10-28",
+      "newest": "2026-11-30",
+      "hit": 98,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-11-22",
+      "newest": "2026-11-30",
+      "hit": 54,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-11-23",
+      "newest": "2026-11-29",
+      "hit": 54,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 3,
+      "oldest": "2026-11-27",
+      "newest": "2026-11-29",
+      "hit": 17,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 18,
+      "oldest": "2026-11-24",
+      "newest": "2026-11-27",
+      "hit": 25,
+      "stale_days": 2,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-25",
+      "newest": "2026-11-29",
+      "hit": 3,
+      "stale_days": 0,
+      "stale": false
+    }
+  ],
+  "candidate_count": 354,
+  "new_stored": 16,
+  "store_total": 2519,
+  "after_dedupe": 219,
+  "noise_count": 14,
+  "heat_signal_count": 102,
+  "heat_hit_count": 59,
+  "out_of_window_count": 2,
+  "count": 10,
+  "noise": [
+    {
+      "title": "This week the highly anticipated London Museum opened",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week"
+    },
+    {
+      "title": "Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler"
+    },
+    {
+      "title": "振石会议中心景观设计，桐乡 / NCD玖鹿设计",
+      "source": "谷德设计网",
+      "url": "https://www.gooood.cn/zhenshi-conference-center-landscape-design-by-ncd-studio.htm"
+    },
+    {
+      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom"
+    },
+    {
+      "title": "Lisbon Triennale Announces CO-OP and Herzog & de Meuron’s Memphis Museum Opens: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189276/lisbon-triennale-announces-co-op-and-herzog-and-de-meurons-memphis-museum-opens-this-weeks-review"
+    },
+    {
+      "title": "Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2"
+    },
+    {
+      "title": "\"How did young designers become so convinced of their own powerlessness?\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion"
+    },
+    {
+      "title": "podcast: how to create utopia for everyone when architecture scales to the metropolis",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/podcast-room-for-utopias-11"
+    },
+    {
+      "title": "Meet Laerke Ryom, Patricia Urquiola's pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/25/laerke-ryom-interview-patricia-urquiola-20x20"
+    },
+    {
+      "title": "Five key projects by Dezeen Awards emerging designer of the year Simon Skinner",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/25/simon-skinner-key-projects-designer-year-2026"
+    },
+    {
+      "title": "Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/courage-dzidula-kpodo-interview-lesley-lokko-20x20"
+    },
+    {
+      "title": "Five key projects by Dezeen Awards emerging architect of the year Kuma&Elsa",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect"
+    },
+    {
+      "title": "Architects and designers celebrate at Dezeen Awards 2026 party in London",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london"
+    },
+    {
+      "title": "Meet AMAA, Neri&Hu’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "OFFICE真相专辑 NO.66 - 原地建筑",
+      "url": "https://www.gooood.cn/office-fact-origin-architect.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-office-fact-orign-472x303.jpg",
+      "summary": "专辑  追问大地的本源 2026.11.24 收藏 分享",
+      "published_at": "2026-11-24T09:47:47+08:00",
+      "first_seen": "2026-11-24T13:51:10+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1576 次"
+      ],
+      "views": 1576,
+      "heat_rank": 12,
+      "is_project": false,
+      "btype": "办公",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 27.3,
+      "quality_score": 15.4,
+      "score": 42.7,
+      "reasons": [
+        "热度 27.3：谷德 7 天最热 第 12 名 · 阅读 1576 次→27.3",
+        "质量 15.4：站点权重0.92→7.4；类型「办公」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Mühle Flagship Store / Atelier ST",
+      "url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st",
+      "cover": "https://images.adsttc.com/media/images/6af7/eef6/eabd/2a00/0192/f291/newsletter/AtelierST_Muehle_Store_Berlin_Clemens_Poloczek-10.jpg?1794633510",
+      "summary": "November 29 © Clemens Poloczek + 11 Interior Design , Retail Interiors • Berlin, Germany Architects: Atelier ST Area Area of this architecture project Area: 50 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: NEN DO https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st Nina Vuga Read more",
+      "published_at": "2026-11-29T23:00:00+08:00",
+      "first_seen": "2026-11-30T11:16:25+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "photographer": "Clemens Poloczek",
+        "image_count": 11,
+        "city": "Berlin",
+        "country": "Germany",
+        "architect": "Atelier ST",
+        "area": "50 m²",
+        "year": "2026",
+        "brands": [
+          "NEN DO"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 4 位"
+      ],
+      "is_project": true,
+      "btype": "商业",
+      "region": "德国",
+      "city": "Berlin",
+      "architect": "Atelier ST",
+      "heat_score": 19.2,
+      "quality_score": 40.0,
+      "score": 59.2,
+      "reasons": [
+        "热度 19.2：ArchDaily 首页第 4 位→19.2",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集11张+5；类型「商业」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Electric Studio by Sony Music / Ewa Latoszek Architecture",
+      "url": "https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture",
+      "cover": "https://images.adsttc.com/media/images/6aea/32f6/1f37/4900/010d/0b0d/newsletter/ES_15.jpg?1793733441",
+      "summary": "November 29 © Migdal Studio + 17 Interior Design • Warszawa, Poland Architects: Ewa Latoszek Architecture Area Area of this architecture project Area: 190 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Salak Studio https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-archite",
+      "published_at": "2026-11-29T19:00:00+08:00",
+      "first_seen": "2026-11-30T11:16:25+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "photographer": "Migdal Studio",
+        "image_count": 17,
+        "city": "Warszawa",
+        "country": "Poland",
+        "architect": "Ewa Latoszek Architecture",
+        "area": "190 m²",
+        "year": "2026",
+        "brands": [
+          "Salak Studio"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "室内",
+      "region": "波兰",
+      "city": "Warszawa",
+      "architect": "Ewa Latoszek Architecture",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「室内」+3；地域「波兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Private Villa Ten KUMANO / Horibe Associates",
+      "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+      "cover": "https://images.adsttc.com/media/images/6b04/89e5/dd54/ea01/8880/ef4f/newsletter/private-villa-ten-kumano-horibe-associates_1.jpg?1795459574",
+      "summary": "November 29 © Yunagi Miki + 28 Houses • Hannan, Japan Architects: Horibe Associates Area Area of this architecture project Area: 199 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: ACTUS , AICA , FIRESIDE , FUKUICOMPUTER ARCHITECT, Inc , Harvia , +2 Miratap , Sangetsu -2 https://www.archdaily.com/11",
+      "published_at": "2026-11-29T10:00:00+08:00",
+      "first_seen": "2026-11-29T10:55:44+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "photographer": "Yunagi Miki",
+        "image_count": 28,
+        "city": "Hannan",
+        "country": "Japan",
+        "architect": "Horibe Associates",
+        "area": "199 m²",
+        "year": "2025",
+        "brands": [
+          "ACTUS",
+          "AICA",
+          "FIRESIDE",
+          "FUKUICOMPUTER ARCHITECT",
+          "Inc",
+          "Harvia"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 7 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "日本",
+      "city": "Hannan",
+      "architect": "Horibe Associates",
+      "heat_score": 16.5,
+      "quality_score": 40.0,
+      "score": 56.5,
+      "reasons": [
+        "热度 16.5：ArchDaily 首页第 7 位→16.5",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Maka Coffee Shop / INS Studio",
+      "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio",
+      "cover": "https://images.adsttc.com/media/images/6b09/901a/3a16/4b00/0109/3129/newsletter/maka_21.jpg?1795788956",
+      "summary": "November 28 © Akasa Rana + 25 Coffee Shop • Kecamatan Rappocini, Indonesia Architects: INS Studio Area Area of this architecture project Area: 100 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Toto , Avitex , architech https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio Miwa Negoro Read ",
+      "published_at": "2026-11-29T06:00:00+08:00",
+      "first_seen": "2026-11-29T10:55:44+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "photographer": "Akasa Rana",
+        "image_count": 25,
+        "city": "Kecamatan Rappocini",
+        "country": "Indonesia",
+        "architect": "INS Studio",
+        "area": "100 m²",
+        "year": "2026",
+        "brands": [
+          "Toto",
+          "Avitex",
+          "architech"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "商业",
+      "region": "Indonesia",
+      "city": "Kecamatan Rappocini",
+      "architect": "INS Studio",
+      "heat_score": 15.6,
+      "quality_score": 40.0,
+      "score": 55.6,
+      "reasons": [
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「商业」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Cayucos Ridge农用仓库，美国 / Clayton Korte",
+      "url": "https://www.gooood.cn/cayucos-ridge-barn-by-clayton-korte.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/001-e85-472x303.jpg",
+      "summary": "建筑  以耐候钢、木构架和离网能源回应农业生产 2026.11.28 收藏 分享",
+      "published_at": "2026-11-28T08:30:38+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "area": "401 m²",
+        "photographer": "Casey Dunn、Ray Castro"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "工业",
+      "region": "美国",
+      "city": "",
+      "architect": "Clayton Korte",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「美国」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Forest Walk·织境VICUTU威可多北京旗舰店 / 非静止建筑",
+      "url": "https://www.gooood.cn/forest-walk-vicutu-beijing-flagship-store-by-antistatics-architecture.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/01-y1p-472x303.jpg",
+      "summary": "建筑  把男装工艺织成一座可以穿行的森林 2026.11.27 收藏 分享",
+      "published_at": "2026-11-27T15:36:27+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "area": "1,607 m²",
+        "year": "2026",
+        "brands": [
+          "Lighting: Sanxiong Lighting"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "商业",
+      "region": "北京",
+      "city": "",
+      "architect": "非静止建筑",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「北京」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "建筑学院",
+      "weight": 0.65,
+      "lang": "zh",
+      "title": "建筑退后，生活向前：line+在杭州白马湖，泊玺骏庐重释当代「山水墅居」",
+      "url": "https://www.archcollege.com/105809.html",
+      "cover": "https://www.archcollege.com/wp-content/uploads/2025/10/ArchCollege-建筑学院-缩略图-1.webp",
+      "summary": "建筑退后，生活向前： 朱培栋line+在杭州白马湖 泊玺骏庐重释当代「山水墅居」 “我们将墅居视为生活关系的重新组织：院落延展生活日常，尺度容纳多代共居，自然融入生活场景。空间不预设生活的样板，而以开放的空间秩序回应生活的差异与变化，使居住空间在时间中始终保有弹性与生长的可能。” ——朱培栋 01 以现代主义 重释当代墅居 在杭州滨江白马湖片区，群山起伏，湖面开阔，城市与自然在此逐渐靠近。随着滨江科创总部湖区产业资源的持续导入，片区正从城市边缘的山水界面，逐渐转向杭州山水中轴上的新兴生活场域。 中天海威·泊玺骏庐正位于这一自然景观与城市发展交汇的界面。受中天美好集团与海威置业有限公司委托，line+建筑事务所联合创始人、主持建筑师朱培栋带领团队主持项目整体设计。项目地块容积率为1.1，也成为杭州滨江区这一国家级高新技术开发区近30年来少有的低密开发用地。 对于line+而言，墅居不只是“有",
+      "published_at": "2026-11-24T21:48:45+08:00",
+      "first_seen": "2026-11-25T12:51:01+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "area": "51480 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "建筑学院 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "教育",
+      "region": "杭州",
+      "city": "",
+      "architect": "",
+      "heat_score": 7.3,
+      "quality_score": 22.2,
+      "score": 29.5,
+      "reasons": [
+        "热度 7.3：建筑学院 首页第 3 位→7.3",
+        "质量 22.2：站点权重0.65→5.2；知名事务所+6；类型「教育」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "麓溪湖水坝咖啡：拱形飘带下的轻盈介入 / 之外建筑",
+      "url": "https://www.archiposition.com/items/d65f81ef6c",
+      "cover": "https://image.archiposition.com/2026/11/51795767478.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "在容纳服务与休憩功能的同时，延续拱下原有的景观联系",
+      "published_at": "2026-11-27T17:26:09+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "area": "150 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": null,
+      "city": "",
+      "architect": "之外建筑",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "蜀锦文化馆：新旧编织，非遗当代表达 / 建筑营设计工作室",
+      "url": "https://www.archiposition.com/items/82df440659",
+      "cover": "https://image.archiposition.com/2026/11/91795580325.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "彰显蜀锦文化特色的同时，延续旧建筑遗存所承载的时代记忆。",
+      "published_at": "2026-11-25T14:27:13+08:00",
+      "first_seen": "2026-11-26T12:04:04+08:00",
+      "last_seen": "2026-11-30T11:16:25+08:00",
+      "meta": {
+        "area": "3046 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "非遗当代表达",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「非遗当代表达」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
