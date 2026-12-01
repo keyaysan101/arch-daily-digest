@@ -1,27 +1,27 @@
 {
-  "date": "2026-11-29",
-  "window_start": "2026-11-23",
-  "window_end": "2026-11-29",
+  "date": "2026-11-30",
+  "window_start": "2026-11-24",
+  "window_end": "2026-11-30",
   "window_days": 7,
-  "generated_at": "2026-11-30T13:09:00+08:00",
+  "generated_at": "2026-12-01T18:34:55+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 67,
-      "oldest": "2026-10-28",
-      "newest": "2026-11-30",
-      "hit": 103,
+      "total": 64,
+      "oldest": "2026-10-29",
+      "newest": "2026-12-01",
+      "hit": 96,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 66,
-      "oldest": "2026-10-28",
-      "newest": "2026-11-30",
-      "hit": 98,
+      "total": 63,
+      "oldest": "2026-10-29",
+      "newest": "2026-12-01",
+      "hit": 92,
       "stale_days": -1,
       "stale": false
     },
@@ -29,8 +29,8 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-11-23",
-      "newest": "2026-11-30",
+      "oldest": "2026-11-24",
+      "newest": "2026-12-01",
       "hit": 54,
       "stale_days": -1,
       "stale": false
@@ -39,20 +39,20 @@
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-11-23",
-      "newest": "2026-11-30",
-      "hit": 54,
+      "oldest": "2026-11-24",
+      "newest": "2026-12-01",
+      "hit": 53,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
-      "total": 3,
-      "oldest": "2026-11-27",
-      "newest": "2026-11-29",
-      "hit": 17,
-      "stale_days": 0,
+      "total": 4,
+      "oldest": "2026-11-29",
+      "newest": "2026-12-01",
+      "hit": 15,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -60,8 +60,8 @@
       "ok": true,
       "total": 18,
       "oldest": "2026-11-24",
-      "newest": "2026-11-30",
-      "hit": 25,
+      "newest": "2026-12-01",
+      "hit": 20,
       "stale_days": -1,
       "stale": false
     },
@@ -72,20 +72,25 @@
       "oldest": "2026-08-25",
       "newest": "2026-11-29",
       "hit": 3,
-      "stale_days": 0,
+      "stale_days": 1,
       "stale": false
     }
   ],
-  "candidate_count": 354,
-  "new_stored": 5,
-  "store_total": 2524,
-  "after_dedupe": 219,
+  "candidate_count": 333,
+  "new_stored": 73,
+  "store_total": 2597,
+  "after_dedupe": 205,
   "noise_count": 14,
   "heat_signal_count": 102,
-  "heat_hit_count": 57,
-  "out_of_window_count": 2,
+  "heat_hit_count": 38,
+  "out_of_window_count": 1,
   "count": 10,
   "noise": [
+    {
+      "title": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous"
+    },
     {
       "title": "This week the highly anticipated London Museum opened",
       "source": "Dezeen",
@@ -150,339 +155,328 @@
       "title": "Architects and designers celebrate at Dezeen Awards 2026 party in London",
       "source": "Dezeen",
       "url": "https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london"
-    },
-    {
-      "title": "Meet AMAA, Neri&Hu’s pick for the most influential architect of the next 20 years",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu"
     }
   ],
   "items": [
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Mühle Flagship Store / Atelier ST",
-      "url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st",
-      "cover": "https://images.adsttc.com/media/images/6af7/eef6/eabd/2a00/0192/f291/newsletter/AtelierST_Muehle_Store_Berlin_Clemens_Poloczek-10.jpg?1794633510",
-      "summary": "November 29 © Clemens Poloczek + 11 Interior Design , Retail Interiors • Berlin, Germany Architects: Atelier ST Area Area of this architecture project Area: 50 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: NEN DO https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st Nina Vuga Read more",
-      "published_at": "2026-11-29T23:00:00+08:00",
-      "first_seen": "2026-11-30T11:16:25+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
-      "meta": {
-        "photographer": "Clemens Poloczek",
-        "image_count": 11,
-        "city": "Berlin",
-        "country": "Germany",
-        "architect": "Atelier ST",
-        "area": "50 m²",
-        "year": "2026",
-        "brands": [
-          "NEN DO"
-        ]
-      },
-      "strong_heat": false,
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "腾冲秧田洼梯田驿站，云南 / 相南建筑事务所",
+      "url": "https://www.gooood.cn/yangtianwa-terraced-paddy-field-station-by-xiang-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-ahy-472x303.jpg",
+      "summary": "建筑  地景褶皱里的建构诗学 2026.11.26 收藏 分享",
+      "published_at": "2026-11-26T11:25:54+08:00",
+      "first_seen": "2026-11-26T12:04:04+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
+      "meta": {},
+      "strong_heat": true,
       "heat_labels": [
-        "ArchDaily 首页第 5 位"
+        "谷德 7 天最热 第 10 名 · 阅读 1925 次"
       ],
+      "views": 1925,
+      "heat_rank": 10,
       "is_project": true,
-      "btype": "商业",
-      "region": "德国",
-      "city": "Berlin",
-      "architect": "Atelier ST",
-      "heat_score": 18.3,
-      "quality_score": 40.0,
-      "score": 58.3,
+      "btype": "交通",
+      "region": "云南",
+      "city": "",
+      "architect": "",
+      "heat_score": 30.8,
+      "quality_score": 33.4,
+      "score": 64.2,
       "reasons": [
-        "热度 18.3：ArchDaily 首页第 5 位→18.3",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集11张+5；类型「商业」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 30.8：谷德 7 天最热 第 10 名 · 阅读 1925 次→30.8",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「交通」+3；地域「云南」+3；封面图+2"
       ],
       "rank": 1
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Electric Studio by Sony Music / Ewa Latoszek Architecture",
-      "url": "https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture",
-      "cover": "https://images.adsttc.com/media/images/6aea/32f6/1f37/4900/010d/0b0d/newsletter/ES_15.jpg?1793733441",
-      "summary": "November 29 © Migdal Studio + 17 Interior Design • Warszawa, Poland Architects: Ewa Latoszek Architecture Area Area of this architecture project Area: 190 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Salak Studio https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-archite",
-      "published_at": "2026-11-29T19:00:00+08:00",
-      "first_seen": "2026-11-30T11:16:25+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "祈福树：厦门城市设计周公共艺术装置，福建 / 青微舍工作室",
+      "url": "https://www.gooood.cn/blessing-tree-by-qing-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-fm2-472x303.jpg",
+      "summary": "艺术  守护村庄记忆，延续树下日常 2026.11.26 收藏 分享",
+      "published_at": "2026-11-26T17:07:39+08:00",
+      "first_seen": "2026-11-27T12:01:55+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
       "meta": {
-        "photographer": "Migdal Studio",
-        "image_count": 17,
-        "city": "Warszawa",
-        "country": "Poland",
-        "architect": "Ewa Latoszek Architecture",
-        "area": "190 m²",
-        "year": "2026",
-        "brands": [
-          "Salak Studio"
-        ]
+        "photographer": "罗联璧，张喆涵，严春阳"
       },
-      "strong_heat": false,
+      "strong_heat": true,
       "heat_labels": [
-        "ArchDaily 首页第 7 位"
+        "谷德 7 天最热 第 11 名 · 阅读 1745 次"
       ],
+      "views": 1745,
+      "heat_rank": 11,
       "is_project": true,
-      "btype": "室内",
-      "region": "波兰",
-      "city": "Warszawa",
-      "architect": "Ewa Latoszek Architecture",
-      "heat_score": 16.5,
-      "quality_score": 40.0,
-      "score": 56.5,
+      "btype": "公共",
+      "region": "福建",
+      "city": "",
+      "architect": "",
+      "heat_score": 27.9,
+      "quality_score": 33.4,
+      "score": 61.3,
       "reasons": [
-        "热度 16.5：ArchDaily 首页第 7 位→16.5",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「室内」+3；地域「波兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 27.9：谷德 7 天最热 第 11 名 · 阅读 1745 次→27.9",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「公共」+3；地域「福建」+3；封面图+2"
       ],
       "rank": 2
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Private Villa Ten KUMANO / Horibe Associates",
-      "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
-      "cover": "https://images.adsttc.com/media/images/6b04/89e5/dd54/ea01/8880/ef4f/newsletter/private-villa-ten-kumano-horibe-associates_1.jpg?1795459574",
-      "summary": "November 29 © Yunagi Miki + 28 Houses • Hannan, Japan Architects: Horibe Associates Area Area of this architecture project Area: 199 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: ACTUS , AICA , FIRESIDE , FUKUICOMPUTER ARCHITECT, Inc , Harvia , +2 Miratap , Sangetsu -2 https://www.archdaily.com/11",
-      "published_at": "2026-11-29T10:00:00+08:00",
-      "first_seen": "2026-11-29T10:55:44+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
-      "meta": {
-        "photographer": "Yunagi Miki",
-        "image_count": 28,
-        "city": "Hannan",
-        "country": "Japan",
-        "architect": "Horibe Associates",
-        "area": "199 m²",
-        "year": "2025",
-        "brands": [
-          "ACTUS",
-          "AICA",
-          "FIRESIDE",
-          "FUKUICOMPUTER ARCHITECT",
-          "Inc",
-          "Harvia"
-        ]
-      },
-      "strong_heat": false,
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "南京中芬合作交流中心 / PES-Architects",
+      "url": "https://www.gooood.cn/nanjing-sino-finnish-cooperation-and-exchange-centre-by-pes-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/001-wkq-472x303.jpg",
+      "summary": "建筑  打破文化之间的坚冰 2026.11.26 收藏 分享",
+      "published_at": "2026-11-26T10:37:22+08:00",
+      "first_seen": "2026-11-26T12:04:04+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
+      "meta": {},
+      "strong_heat": true,
       "heat_labels": [
-        "ArchDaily 首页第 8 位"
+        "谷德 7 天最热 第 12 名 · 阅读 1642 次"
       ],
+      "views": 1642,
+      "heat_rank": 12,
       "is_project": true,
-      "btype": "住宅",
-      "region": "日本",
-      "city": "Hannan",
-      "architect": "Horibe Associates",
-      "heat_score": 15.6,
-      "quality_score": 40.0,
-      "score": 55.6,
+      "btype": null,
+      "region": "南京",
+      "city": "",
+      "architect": "PES-Architects",
+      "heat_score": 26.3,
+      "quality_score": 30.4,
+      "score": 56.7,
       "reasons": [
-        "热度 15.6：ArchDaily 首页第 8 位→15.6",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 26.3：谷德 7 天最热 第 12 名 · 阅读 1642 次→26.3",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「南京」+3；封面图+2"
       ],
       "rank": 3
     },
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "en",
-      "title": "Maka Coffee Shop / INS Studio",
-      "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio",
-      "cover": "https://images.adsttc.com/media/images/6b09/901a/3a16/4b00/0109/3129/newsletter/maka_21.jpg?1795788956",
-      "summary": "November 28 © Akasa Rana + 25 Coffee Shop • Kecamatan Rappocini, Indonesia Architects: INS Studio Area Area of this architecture project Area: 100 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Toto , Avitex , architech https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio Miwa Negoro Read ",
-      "published_at": "2026-11-29T06:00:00+08:00",
-      "first_seen": "2026-11-29T10:55:44+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "lang": "zh",
+      "title": "Stålberg 住宅 / Claesson Koivisto Rune Architects / Claesson Koivisto Rune Architects",
+      "url": "https://www.archdaily.cn/zh/1189397/stalberg-zhu-zhai-claesson-koivisto-rune-architects-claesson-koivisto-rune-architects",
+      "cover": "https://images.adsttc.com/media/images/6af7/d051/eabd/2a00/0192/f218/newsletter/1_Featured_Image_Sta_lberg_house_Photo_A_ke_E-son_Lindman.jpg?1794625699",
+      "summary": "十一月 30 © Åke E:son Lindman + 17 • 瑞典 建筑师: Claesson Koivisto Rune Architects 面积 该建筑项目的领域 面积: 135 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Velfac https://www.archdaily.cn/zh/1189397/stalberg-zhu-zhai-claesson-koivisto-rune-architects-claesson-koivisto-rune-architects Nina Vuga 阅读更多 »",
+      "published_at": "2026-11-30T23:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
+      "alt_url": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
+      "bilingual": true,
       "meta": {
-        "photographer": "Akasa Rana",
-        "image_count": 25,
-        "city": "Kecamatan Rappocini",
-        "country": "Indonesia",
-        "architect": "INS Studio",
-        "area": "100 m²",
-        "year": "2026",
+        "photographer": "Åke E:son Lindman",
+        "image_count": 17,
+        "architect": "Claesson Koivisto Rune Architects",
+        "area": "135 m²",
+        "year": "2025",
         "brands": [
-          "Toto",
-          "Avitex",
-          "architech"
+          "Velfac"
         ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 9 位"
+        "ArchDaily中国 首页第 13 位"
       ],
       "is_project": true,
-      "btype": "商业",
-      "region": "Indonesia",
-      "city": "Kecamatan Rappocini",
-      "architect": "INS Studio",
-      "heat_score": 14.7,
+      "btype": "住宅",
+      "region": "瑞典",
+      "city": "",
+      "architect": "Claesson Koivisto Rune Architects",
+      "heat_score": 9.0,
       "quality_score": 40.0,
-      "score": 54.7,
+      "score": 49.0,
       "reasons": [
-        "热度 14.7：ArchDaily 首页第 9 位→14.7",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「商业」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
+      "source": "ArchDaily",
+      "weight": 1.0,
       "lang": "zh",
-      "title": "Cayucos Ridge农用仓库，美国 / Clayton Korte",
-      "url": "https://www.gooood.cn/cayucos-ridge-barn-by-clayton-korte.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/001-e85-472x303.jpg",
-      "summary": "建筑  以耐候钢、木构架和离网能源回应农业生产 2026.11.28 收藏 分享",
-      "published_at": "2026-11-28T08:30:38+08:00",
-      "first_seen": "2026-11-28T11:48:53+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "title": "KiN - KJL 创新园区 / DesireSynthesis / DesireSynthesis",
+      "url": "https://www.archdaily.cn/zh/1189365/kin-kjl-chuang-xin-yuan-qu-desiresynthesis-desiresynthesis",
+      "cover": "https://images.adsttc.com/media/images/6b09/aeab/3a16/4b00/0109/329b/newsletter/DJI_20260726084145_0424_D.jpg?1795797762",
+      "summary": "十一月 30 © Rungkit Chareonwat + 34 • Tambon Tha Mai, 泰国 建筑师: DesireSynthesis 面积 该建筑项目的领域 面积: 4500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Colorbond , Roca https://www.archdaily.cn/zh/1189365/kin-kjl-chuang-xin-yuan-qu-desiresynthesis-desiresynthesis Miwa Negoro 阅读更多 »",
+      "published_at": "2026-11-30T20:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
+      "alt_url": "https://www.archdaily.com/1189362/kin-kjl-innovation-campus-desiresynthesis",
+      "bilingual": true,
       "meta": {
-        "area": "401 m²",
-        "photographer": "Casey Dunn、Ray Castro"
+        "photographer": "Rungkit Chareonwat",
+        "image_count": 34,
+        "city": "Tambon Tha Mai",
+        "country": "泰国",
+        "architect": "DesireSynthesis",
+        "area": "4500 m²",
+        "year": "2026",
+        "brands": [
+          "Colorbond",
+          "Roca"
+        ]
       },
       "strong_heat": false,
-      "heat_labels": [],
+      "heat_labels": [
+        "ArchDaily中国 首页第 15 位"
+      ],
       "is_project": true,
-      "btype": "工业",
-      "region": "美国",
-      "city": "",
-      "architect": "Clayton Korte",
-      "heat_score": 0.0,
-      "quality_score": 33.4,
-      "score": 33.4,
+      "btype": null,
+      "region": "泰国",
+      "city": "Tambon Tha Mai",
+      "architect": "DesireSynthesis",
+      "heat_score": 8.2,
+      "quality_score": 40.0,
+      "score": 48.2,
       "reasons": [
-        "热度 0.0：无信号",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「美国」+3；封面图+2"
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集34张+8；地域「泰国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "Forest Walk·织境VICUTU威可多北京旗舰店 / 非静止建筑",
-      "url": "https://www.gooood.cn/forest-walk-vicutu-beijing-flagship-store-by-antistatics-architecture.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/01-y1p-472x303.jpg",
-      "summary": "建筑  把男装工艺织成一座可以穿行的森林 2026.11.27 收藏 分享",
-      "published_at": "2026-11-27T15:36:27+08:00",
-      "first_seen": "2026-11-28T11:48:53+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Stålberg House / Claesson Koivisto Rune Architects",
+      "url": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
+      "cover": "https://images.adsttc.com/media/images/6af7/d051/eabd/2a00/0192/f218/newsletter/1_Featured_Image_Sta_lberg_house_Photo_A_ke_E-son_Lindman.jpg?1794625699",
+      "summary": "November 30 © Åke E:son Lindman + 17 Residential Architecture , Houses • Sweden Architects: Claesson Koivisto Rune Architects Area Area of this architecture project Area: 135 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Velfac https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-run",
+      "published_at": "2026-11-30T23:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
       "meta": {
-        "area": "1,607 m²",
-        "year": "2026",
+        "photographer": "Åke E:son Lindman",
+        "image_count": 17,
+        "architect": "Claesson Koivisto Rune Architects",
+        "area": "135 m²",
+        "year": "2025",
         "brands": [
-          "Lighting: Sanxiong Lighting"
+          "Velfac"
         ]
       },
       "strong_heat": false,
-      "heat_labels": [],
+      "heat_labels": [
+        "ArchDaily 首页第 17 位"
+      ],
       "is_project": true,
-      "btype": "商业",
-      "region": "北京",
+      "btype": "住宅",
+      "region": "瑞典",
       "city": "",
-      "architect": "非静止建筑",
-      "heat_score": 0.0,
-      "quality_score": 33.4,
-      "score": 33.4,
+      "architect": "Claesson Koivisto Rune Architects",
+      "heat_score": 7.3,
+      "quality_score": 40.0,
+      "score": 47.3,
       "reasons": [
-        "热度 0.0：无信号",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「北京」+3；封面图+2"
+        "热度 7.3：ArchDaily 首页第 17 位→7.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
+      "source": "ArchDaily",
+      "weight": 1.0,
       "lang": "zh",
-      "title": "Rotiers住宅改造，布鲁塞尔 / MULTIPLE Architecture & Urbanism – fp architects",
-      "url": "https://www.gooood.cn/rotiers-renovation-of-46-housing-units.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/10/rotiers-cover-472x303.jpg",
-      "summary": "建筑  为20世纪60年代的社会住宅赋予新的建筑身份 2026.11.27 收藏 分享",
-      "published_at": "2026-11-27T12:55:43+08:00",
-      "first_seen": "2026-11-27T13:52:16+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "title": "Kanal - 蓬皮杜中心 / Atelier Kanal / Atelier Kanal ( EM2N + noAarchitecten + Sergison Bates architects )",
+      "url": "https://www.archdaily.cn/zh/1189400/kanal-peng-pi-du-zhong-xin-atelier-kanal-atelier-kanal-em2n-plus-noaarchitecten-plus-sergison-bates-architects",
+      "cover": "https://images.adsttc.com/media/images/6b0c/ddaf/098c/a801/8ad3/45e7/newsletter/kanal-atelier-kanal_7.jpg?1796005350",
+      "summary": "十一月 30 © Koen Van Damme + 15 • 比利时 建筑师: Atelier Kanal ( EM2N + noAarchitecten + Sergison Bates architects ) 面积 该建筑项目的领域 面积: 40000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189400/kanal-peng-pi-du-zhong-xin-atelier-kanal-atelier-kanal-em2n-plus-noaarchitecten-plus-sergison-bates-architects Nina Vuga 阅读更多 »",
+      "published_at": "2026-11-30T19:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
+      "alt_url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal",
+      "bilingual": true,
       "meta": {
-        "photographer": "Bruno Dias Ventura"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "布鲁塞尔",
-      "city": "",
-      "architect": "",
-      "heat_score": 0.0,
-      "quality_score": 33.4,
-      "score": 33.4,
-      "reasons": [
-        "热度 0.0：无信号",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「布鲁塞尔」+3；封面图+2"
-      ],
-      "rank": 7
-    },
-    {
-      "source": "建筑学院",
-      "weight": 0.65,
-      "lang": "zh",
-      "title": "建筑退后，生活向前：line+在杭州白马湖，泊玺骏庐重释当代「山水墅居」",
-      "url": "https://www.archcollege.com/105809.html",
-      "cover": "https://www.archcollege.com/wp-content/uploads/2025/10/ArchCollege-建筑学院-缩略图-1.webp",
-      "summary": "建筑退后，生活向前： 朱培栋line+在杭州白马湖 泊玺骏庐重释当代「山水墅居」 “我们将墅居视为生活关系的重新组织：院落延展生活日常，尺度容纳多代共居，自然融入生活场景。空间不预设生活的样板，而以开放的空间秩序回应生活的差异与变化，使居住空间在时间中始终保有弹性与生长的可能。” ——朱培栋 01 以现代主义 重释当代墅居 在杭州滨江白马湖片区，群山起伏，湖面开阔，城市与自然在此逐渐靠近。随着滨江科创总部湖区产业资源的持续导入，片区正从城市边缘的山水界面，逐渐转向杭州山水中轴上的新兴生活场域。 中天海威·泊玺骏庐正位于这一自然景观与城市发展交汇的界面。受中天美好集团与海威置业有限公司委托，line+建筑事务所联合创始人、主持建筑师朱培栋带领团队主持项目整体设计。项目地块容积率为1.1，也成为杭州滨江区这一国家级高新技术开发区近30年来少有的低密开发用地。 对于line+而言，墅居不只是“有",
-      "published_at": "2026-11-24T21:48:45+08:00",
-      "first_seen": "2026-11-25T12:51:01+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
-      "meta": {
-        "area": "51480 m²"
+        "photographer": "Koen Van Damme",
+        "image_count": 15,
+        "architect": "Atelier Kanal ( EM2N + noAarchitecten + Sergison Bates archi",
+        "area": "40000 m²",
+        "year": "2026"
       },
       "strong_heat": false,
       "heat_labels": [
-        "建筑学院 首页第 3 位"
+        "ArchDaily中国 首页第 17 位"
       ],
-      "is_project": false,
-      "btype": "教育",
-      "region": "杭州",
+      "is_project": true,
+      "btype": null,
+      "region": "比利时",
       "city": "",
-      "architect": "",
+      "architect": "Atelier Kanal ( EM2N + noAarchitecten + Sergison Bates archi",
       "heat_score": 7.3,
-      "quality_score": 22.2,
-      "score": 29.5,
+      "quality_score": 40.0,
+      "score": 47.3,
       "reasons": [
-        "热度 7.3：建筑学院 首页第 3 位→7.3",
-        "质量 22.2：站点权重0.65→5.2；知名事务所+6；类型「教育」+3；地域「杭州」+3；封面图+2"
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；知名事务所+6；地域「比利时」+3；封面图+2；含面积数据+2"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
-      "title": "麓溪湖水坝咖啡：拱形飘带下的轻盈介入 / 之外建筑",
-      "url": "https://www.archiposition.com/items/d65f81ef6c",
-      "cover": "https://image.archiposition.com/2026/11/51795767478.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "在容纳服务与休憩功能的同时，延续拱下原有的景观联系",
-      "published_at": "2026-11-27T17:26:09+08:00",
-      "first_seen": "2026-11-28T11:48:53+08:00",
+      "title": "温州望山清水生态制水厂 / POA建筑事务所",
+      "url": "https://www.archiposition.com/items/391ffbf38d",
+      "cover": "https://image.archiposition.com/2026/11/01795483512.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将制水长池布置在中央，生产用房分组围合成院，让制水厂融入城市日常。",
+      "published_at": "2026-11-24T14:47:17+08:00",
+      "first_seen": "2026-11-24T15:37:32+08:00",
       "last_seen": "2026-11-30T13:08:52+08:00",
       "meta": {
-        "area": "150 m²"
+        "area": "47573 m²"
       },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": "景观",
-      "region": null,
+      "btype": null,
+      "region": "温州",
       "city": "",
-      "architect": "之外建筑",
+      "architect": "POA建筑事务所",
       "heat_score": 0.0,
       "quality_score": 29.4,
       "score": 29.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；封面图+2"
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「温州」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia",
+      "url": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/lavvu-xl-re-buro-armenia-modular-mobile-home-unit-designboom-700-500x400-22b08q85r439.jpg",
+      "summary": "AUTOMOTIVE-INSPIRED STEEL FRAME STRUCTURES FACTORY-BUILT MODULE &nbsp; Developed and manufactured in Armenia by Re:Büro, LAVVU XL is a transportable modular dwelling that applies automotive manufacturing principles to residential architecture. Rather than relying on conventional on-site construction, each unit is fabricated under controlled factory conditions as a single self-contained volume inte",
+      "published_at": "2026-11-28T01:15:48+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-30T13:08:52+08:00",
+      "meta": {
+        "area": "22 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Armenia",
+      "city": "",
+      "architect": "",
+      "heat_score": 9.0,
+      "quality_score": 17.6,
+      "score": 26.6,
+      "reasons": [
+        "热度 9.0：Designboom 首页第 7 位→9.0",
+        "质量 17.6：站点权重0.82→6.6；类型「住宅」+3；地域「Armenia」+3；封面图+2"
       ],
       "rank": 9
     },
@@ -490,29 +484,29 @@
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
-      "title": "蜀锦文化馆：新旧编织，非遗当代表达 / 建筑营设计工作室",
-      "url": "https://www.archiposition.com/items/82df440659",
-      "cover": "https://image.archiposition.com/2026/11/91795580325.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "彰显蜀锦文化特色的同时，延续旧建筑遗存所承载的时代记忆。",
-      "published_at": "2026-11-25T14:27:13+08:00",
-      "first_seen": "2026-11-26T12:04:04+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
+      "title": "谷口亭-莫干山大仙潭会客厅 / ConCom集良建筑",
+      "url": "https://www.archiposition.com/items/367264ae78",
+      "cover": "https://image.archiposition.com/2026/11/01795671502.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "让房子属于这块地，同时又不完全属于它。",
+      "published_at": "2026-11-26T16:13:56+08:00",
+      "first_seen": "2026-11-27T12:01:55+08:00",
+      "last_seen": "2026-12-01T18:34:47+08:00",
       "meta": {
-        "area": "3046 m²"
+        "area": "500 m²"
       },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
       "btype": null,
-      "region": "非遗当代表达",
+      "region": null,
       "city": "",
-      "architect": "",
+      "architect": "ConCom集良建筑",
       "heat_score": 0.0,
-      "quality_score": 29.4,
-      "score": 29.4,
+      "quality_score": 26.4,
+      "score": 26.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「非遗当代表达」+3；封面图+2"
+        "质量 26.4：建成项目格式+18；站点权重0.80→6.4；封面图+2"
       ],
       "rank": 10
     }
