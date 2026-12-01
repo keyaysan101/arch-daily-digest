@@ -3,13 +3,13 @@
   "window_start": "2026-11-24",
   "window_end": "2026-11-30",
   "window_days": 7,
-  "generated_at": "2026-12-01T18:34:55+08:00",
+  "generated_at": "2026-12-01T21:04:25+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 64,
-      "oldest": "2026-10-29",
+      "total": 65,
+      "oldest": "2026-10-30",
       "newest": "2026-12-01",
       "hit": 96,
       "stale_days": -1,
@@ -18,7 +18,7 @@
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 63,
+      "total": 65,
       "oldest": "2026-10-29",
       "newest": "2026-12-01",
       "hit": 92,
@@ -31,7 +31,7 @@
       "total": 54,
       "oldest": "2026-11-24",
       "newest": "2026-12-01",
-      "hit": 54,
+      "hit": 55,
       "stale_days": -1,
       "stale": false
     },
@@ -39,7 +39,7 @@
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-11-24",
+      "oldest": "2026-11-25",
       "newest": "2026-12-01",
       "hit": 53,
       "stale_days": -1,
@@ -49,7 +49,7 @@
       "source": "Designboom",
       "ok": true,
       "total": 4,
-      "oldest": "2026-11-29",
+      "oldest": "2026-12-01",
       "newest": "2026-12-01",
       "hit": 15,
       "stale_days": -1,
@@ -76,14 +76,14 @@
       "stale": false
     }
   ],
-  "candidate_count": 333,
-  "new_stored": 73,
-  "store_total": 2597,
+  "candidate_count": 334,
+  "new_stored": 15,
+  "store_total": 2612,
   "after_dedupe": 205,
   "noise_count": 14,
   "heat_signal_count": 102,
-  "heat_hit_count": 38,
-  "out_of_window_count": 1,
+  "heat_hit_count": 29,
+  "out_of_window_count": 2,
   "count": 10,
   "noise": [
     {
@@ -168,13 +168,13 @@
       "summary": "建筑  地景褶皱里的建构诗学 2026.11.26 收藏 分享",
       "published_at": "2026-11-26T11:25:54+08:00",
       "first_seen": "2026-11-26T12:04:04+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1925 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1933 次"
       ],
-      "views": 1925,
+      "views": 1933,
       "heat_rank": 10,
       "is_project": true,
       "btype": "交通",
@@ -185,7 +185,7 @@
       "quality_score": 33.4,
       "score": 64.2,
       "reasons": [
-        "热度 30.8：谷德 7 天最热 第 10 名 · 阅读 1925 次→30.8",
+        "热度 30.8：谷德 7 天最热 第 10 名 · 阅读 1933 次→30.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「交通」+3；地域「云南」+3；封面图+2"
       ],
       "rank": 1
@@ -200,15 +200,15 @@
       "summary": "艺术  守护村庄记忆，延续树下日常 2026.11.26 收藏 分享",
       "published_at": "2026-11-26T17:07:39+08:00",
       "first_seen": "2026-11-27T12:01:55+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
       "meta": {
         "photographer": "罗联璧，张喆涵，严春阳"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1745 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1751 次"
       ],
-      "views": 1745,
+      "views": 1751,
       "heat_rank": 11,
       "is_project": true,
       "btype": "公共",
@@ -219,42 +219,10 @@
       "quality_score": 33.4,
       "score": 61.3,
       "reasons": [
-        "热度 27.9：谷德 7 天最热 第 11 名 · 阅读 1745 次→27.9",
+        "热度 27.9：谷德 7 天最热 第 11 名 · 阅读 1751 次→27.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「公共」+3；地域「福建」+3；封面图+2"
       ],
       "rank": 2
-    },
-    {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "南京中芬合作交流中心 / PES-Architects",
-      "url": "https://www.gooood.cn/nanjing-sino-finnish-cooperation-and-exchange-centre-by-pes-architects.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/001-wkq-472x303.jpg",
-      "summary": "建筑  打破文化之间的坚冰 2026.11.26 收藏 分享",
-      "published_at": "2026-11-26T10:37:22+08:00",
-      "first_seen": "2026-11-26T12:04:04+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
-      "meta": {},
-      "strong_heat": true,
-      "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1642 次"
-      ],
-      "views": 1642,
-      "heat_rank": 12,
-      "is_project": true,
-      "btype": null,
-      "region": "南京",
-      "city": "",
-      "architect": "PES-Architects",
-      "heat_score": 26.3,
-      "quality_score": 30.4,
-      "score": 56.7,
-      "reasons": [
-        "热度 26.3：谷德 7 天最热 第 12 名 · 阅读 1642 次→26.3",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「南京」+3；封面图+2"
-      ],
-      "rank": 3
     },
     {
       "source": "ArchDaily",
@@ -266,7 +234,7 @@
       "summary": "十一月 30 © Åke E:son Lindman + 17 • 瑞典 建筑师: Claesson Koivisto Rune Architects 面积 该建筑项目的领域 面积: 135 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Velfac https://www.archdaily.cn/zh/1189397/stalberg-zhu-zhai-claesson-koivisto-rune-architects-claesson-koivisto-rune-architects Nina Vuga 阅读更多 »",
       "published_at": "2026-11-30T23:00:00+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
       "alt_url": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
       "bilingual": true,
       "meta": {
@@ -281,21 +249,21 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 13 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "瑞典",
       "city": "",
       "architect": "Claesson Koivisto Rune Architects",
-      "heat_score": 9.0,
+      "heat_score": 7.3,
       "quality_score": 40.0,
-      "score": 49.0,
+      "score": 47.3,
       "reasons": [
-        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "source": "ArchDaily",
@@ -324,61 +292,20 @@
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 15 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": null,
       "region": "泰国",
       "city": "Tambon Tha Mai",
       "architect": "DesireSynthesis",
-      "heat_score": 8.2,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 48.2,
+      "score": 44.0,
       "reasons": [
-        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集34张+8；地域「泰国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 5
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Stålberg House / Claesson Koivisto Rune Architects",
-      "url": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
-      "cover": "https://images.adsttc.com/media/images/6af7/d051/eabd/2a00/0192/f218/newsletter/1_Featured_Image_Sta_lberg_house_Photo_A_ke_E-son_Lindman.jpg?1794625699",
-      "summary": "November 30 © Åke E:son Lindman + 17 Residential Architecture , Houses • Sweden Architects: Claesson Koivisto Rune Architects Area Area of this architecture project Area: 135 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Velfac https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-run",
-      "published_at": "2026-11-30T23:00:00+08:00",
-      "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
-      "meta": {
-        "photographer": "Åke E:son Lindman",
-        "image_count": 17,
-        "architect": "Claesson Koivisto Rune Architects",
-        "area": "135 m²",
-        "year": "2025",
-        "brands": [
-          "Velfac"
-        ]
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily 首页第 17 位"
-      ],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "瑞典",
-      "city": "",
-      "architect": "Claesson Koivisto Rune Architects",
-      "heat_score": 7.3,
-      "quality_score": 40.0,
-      "score": 47.3,
-      "reasons": [
-        "热度 7.3：ArchDaily 首页第 17 位→7.3",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2；含材料厂家+1"
-      ],
-      "rank": 6
+      "rank": 4
     },
     {
       "source": "ArchDaily",
@@ -401,20 +328,88 @@
         "year": "2026"
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 17 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": null,
       "region": "比利时",
       "city": "",
       "architect": "Atelier Kanal ( EM2N + noAarchitecten + Sergison Bates archi",
-      "heat_score": 7.3,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 47.3,
+      "score": 44.0,
       "reasons": [
-        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；知名事务所+6；地域「比利时」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "蜀锦文化馆 / 建筑营设计工作室",
+      "url": "https://www.archdaily.cn/zh/1189264/shu-jin-wen-hua-guan-jian-zhu-ying-she-ji-gong-zuo-shi",
+      "cover": "https://images.adsttc.com/media/images/6afd/1082/eabd/2a00/0193/1a74/newsletter/23-_______.jpg?1794969748",
+      "summary": "十一月 30 © Arch-Exist + 26 • Chengdu, 中国 建筑师: 建筑营设计工作室 面积 该建筑项目的领域 面积: 3046 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189264/shu-jin-wen-hua-guan-jian-zhu-ying-she-ji-gong-zuo-shi Xiaoyin Kuang 阅读更多 »",
+      "published_at": "2026-11-30T13:00:00+08:00",
+      "first_seen": "2026-11-30T13:08:52+08:00",
+      "last_seen": "2026-11-30T13:08:52+08:00",
+      "alt_url": "https://www.archdaily.com/1188820/shu-brocade-culture-museum-archstudio",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Arch-Exist",
+        "image_count": 26,
+        "city": "Chengdu",
+        "country": "中国",
+        "architect": "建筑营设计工作室",
+        "area": "3046 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "中国",
+      "city": "Chengdu",
+      "architect": "建筑营设计工作室",
+      "heat_score": 4.0,
+      "quality_score": 40.0,
+      "score": 44.0,
+      "reasons": [
+        "热度 4.0：中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集26张+8；地域「中国」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "西安欧亚学院 · 亦悠酒店公共空间，陕西 / 红山设计",
+      "url": "https://www.gooood.cn/public-spaces-at-eu-hotel-xian-eurasia-university-by-hong-designworks.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-was-472x303.png",
+      "summary": "建筑  从酒店前厅到校园共享客厅 2026.11.30 收藏 分享",
+      "published_at": "2026-11-30T17:35:09+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
+      "meta": {
+        "city": "亦悠酒店公共空间",
+        "country": "陕西",
+        "photographer": "Studio Ten-Tan Xiao 十摄影工作室-谭啸"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "教育",
+      "region": "陕西",
+      "city": "亦悠酒店公共空间",
+      "architect": "红山设计",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「陕西」+3；封面图+2"
       ],
       "rank": 7
     },
@@ -449,38 +444,6 @@
       "rank": 8
     },
     {
-      "source": "Designboom",
-      "weight": 0.82,
-      "lang": "en",
-      "title": "aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia",
-      "url": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro",
-      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/lavvu-xl-re-buro-armenia-modular-mobile-home-unit-designboom-700-500x400-22b08q85r439.jpg",
-      "summary": "AUTOMOTIVE-INSPIRED STEEL FRAME STRUCTURES FACTORY-BUILT MODULE &nbsp; Developed and manufactured in Armenia by Re:Büro, LAVVU XL is a transportable modular dwelling that applies automotive manufacturing principles to residential architecture. Rather than relying on conventional on-site construction, each unit is fabricated under controlled factory conditions as a single self-contained volume inte",
-      "published_at": "2026-11-28T01:15:48+08:00",
-      "first_seen": "2026-11-28T11:48:53+08:00",
-      "last_seen": "2026-11-30T13:08:52+08:00",
-      "meta": {
-        "area": "22 m²"
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "Designboom 首页第 7 位"
-      ],
-      "is_project": false,
-      "btype": "住宅",
-      "region": "Armenia",
-      "city": "",
-      "architect": "",
-      "heat_score": 9.0,
-      "quality_score": 17.6,
-      "score": 26.6,
-      "reasons": [
-        "热度 9.0：Designboom 首页第 7 位→9.0",
-        "质量 17.6：站点权重0.82→6.6；类型「住宅」+3；地域「Armenia」+3；封面图+2"
-      ],
-      "rank": 9
-    },
-    {
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
@@ -490,7 +453,7 @@
       "summary": "让房子属于这块地，同时又不完全属于它。",
       "published_at": "2026-11-26T16:13:56+08:00",
       "first_seen": "2026-11-27T12:01:55+08:00",
-      "last_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
       "meta": {
         "area": "500 m²"
       },
@@ -507,6 +470,38 @@
       "reasons": [
         "热度 0.0：无信号",
         "质量 26.4：建成项目格式+18；站点权重0.80→6.4；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "aluminum composite shell and bamboo interior define lavvu mobile home unit in armenia",
+      "url": "https://www.designboom.com/architecture/aluminum-composite-shell-bamboo-interior-lavvu-mobile-home-unit-armenia-re-buro",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/lavvu-xl-re-buro-armenia-modular-mobile-home-unit-designboom-700-500x400-22b08q85r439.jpg",
+      "summary": "AUTOMOTIVE-INSPIRED STEEL FRAME STRUCTURES FACTORY-BUILT MODULE &nbsp; Developed and manufactured in Armenia by Re:Büro, LAVVU XL is a transportable modular dwelling that applies automotive manufacturing principles to residential architecture. Rather than relying on conventional on-site construction, each unit is fabricated under controlled factory conditions as a single self-contained volume inte",
+      "published_at": "2026-11-28T01:15:48+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-11-30T13:08:52+08:00",
+      "meta": {
+        "area": "22 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 8 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Armenia",
+      "city": "",
+      "architect": "",
+      "heat_score": 8.5,
+      "quality_score": 17.6,
+      "score": 26.1,
+      "reasons": [
+        "热度 8.5：Designboom 首页第 8 位→8.5",
+        "质量 17.6：站点权重0.82→6.6；类型「住宅」+3；地域「Armenia」+3；封面图+2"
       ],
       "rank": 10
     }
