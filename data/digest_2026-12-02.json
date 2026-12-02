@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-02",
+  "window_start": "2026-11-26",
+  "window_end": "2026-12-02",
+  "window_days": 7,
+  "generated_at": "2026-12-03T01:21:11+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-02",
+      "newest": "2026-12-03",
+      "hit": 95,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-10-30",
+      "newest": "2026-12-03",
+      "hit": 91,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-11-25",
+      "newest": "2026-12-02",
+      "hit": 55,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-11-26",
+      "newest": "2026-12-02",
+      "hit": 53,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-02",
+      "newest": "2026-12-02",
+      "hit": 16,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 16,
+      "oldest": "2026-11-26",
+      "newest": "2026-12-02",
+      "hit": 19,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-25",
+      "newest": "2026-11-29",
+      "hit": 2,
+      "stale_days": 3,
+      "stale": false
+    }
+  ],
+  "candidate_count": 331,
+  "new_stored": 61,
+  "store_total": 2673,
+  "after_dedupe": 213,
+  "noise_count": 13,
+  "heat_signal_count": 99,
+  "heat_hit_count": 59,
+  "out_of_window_count": 4,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup"
+    },
+    {
+      "title": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong"
+    },
+    {
+      "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20"
+    },
+    {
+      "title": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous"
+    },
+    {
+      "title": "This week the highly anticipated London Museum opened",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week"
+    },
+    {
+      "title": "Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler"
+    },
+    {
+      "title": "振石会议中心景观设计，桐乡 / NCD玖鹿设计",
+      "source": "谷德设计网",
+      "url": "https://www.gooood.cn/zhenshi-conference-center-landscape-design-by-ncd-studio.htm"
+    },
+    {
+      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom"
+    },
+    {
+      "title": "Lisbon Triennale Announces CO-OP and Herzog & de Meuron’s Memphis Museum Opens: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189276/lisbon-triennale-announces-co-op-and-herzog-and-de-meurons-memphis-museum-opens-this-weeks-review"
+    },
+    {
+      "title": "Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2"
+    },
+    {
+      "title": "\"How did young designers become so convinced of their own powerlessness?\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion"
+    },
+    {
+      "title": "podcast: how to create utopia for everyone when architecture scales to the metropolis",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/podcast-room-for-utopias-11"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "南京中芬合作交流中心 / PES-Architects",
+      "url": "https://www.gooood.cn/nanjing-sino-finnish-cooperation-and-exchange-centre-by-pes-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/001-wkq-472x303.jpg",
+      "summary": "建筑  打破文化之间的坚冰 2026.11.26 收藏 分享",
+      "published_at": "2026-11-26T10:37:22+08:00",
+      "first_seen": "2026-11-26T12:04:04+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1753 次"
+      ],
+      "views": 1753,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": null,
+      "region": "南京",
+      "city": "",
+      "architect": "PES-Architects",
+      "heat_score": 26.9,
+      "quality_score": 30.4,
+      "score": 57.3,
+      "reasons": [
+        "热度 26.9：谷德 7 天最热 第 10 名 · 阅读 1753 次→26.9",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「南京」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Bessenhof / VLOT architecten",
+      "url": "https://www.archdaily.com/1187921/bessenhof-vlot-architecten",
+      "cover": "https://images.adsttc.com/media/images/6ae6/21fa/bfbd/4c00/01ee/5e36/newsletter/3.260825_Leiden_VLOT_Anna-Odulinska-6.jpg?1793466893",
+      "summary": "December 02 © Anna Odulinska + 11 Residential Architecture , Housing • Leiden, The Netherlands Architects: VLOT architecten Area Area of this architecture project Area: 3500 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1187921/bessenhof-vlot-architecten Nina Vuga Read more »",
+      "published_at": "2026-12-02T23:00:00+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "photographer": "Anna Odulinska",
+        "image_count": 11,
+        "city": "Leiden",
+        "country": "The",
+        "architect": "VLOT architecten",
+        "area": "3500 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 3 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "The",
+      "city": "Leiden",
+      "architect": "VLOT architecten",
+      "heat_score": 20.2,
+      "quality_score": 40.0,
+      "score": 60.2,
+      "reasons": [
+        "热度 20.2：ArchDaily 首页第 3 位→20.2",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集11张+5；类型「住宅」+3；地域「The」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "House Laaben / Baukooperative",
+      "url": "https://www.archdaily.com/1189057/house-laaben-baukooperative",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b04/35ff/94d7/ea00/019d/0138/slideshow/01_House-Laaben_Baukooperative_David-Schreyer_138.jpg?1795438111&format=webp&width=640&height=580",
+      "summary": "December 02 © David Schreyer + 22 Residential Architecture , Houses , Refurbishment • Brand-Laaben, Austria Architects: Baukooperative Area Area of this architecture project Area: 140 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Thonet , Calctura , Living Divani , Lumina , Pulpo https://www.archd",
+      "published_at": "2026-12-02T19:00:00+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "photographer": "David Schreyer",
+        "image_count": 22,
+        "city": "Brand-Laaben",
+        "country": "Austria",
+        "architect": "Baukooperative",
+        "area": "140 m²",
+        "year": "2023",
+        "brands": [
+          "Thonet",
+          "Calctura",
+          "Living Divani",
+          "Lumina",
+          "Pulpo"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "奥地利",
+      "city": "Brand-Laaben",
+      "architect": "Baukooperative",
+      "heat_score": 13.8,
+      "quality_score": 40.0,
+      "score": 53.8,
+      "reasons": [
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「奥地利」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Théâtre Royal de Rabat / ZHA",
+      "url": "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha",
+      "cover": "https://images.adsttc.com/media/images/6b0d/8015/98bf/8f01/883a/245b/newsletter/theatre-royal-de-rabat-zha_14.jpg?1796047031",
+      "summary": "December 02 © Hufton+Crow + 24 performing arts center • Rabat, Morocco Architects: ZHA Area Area of this architecture project Area: 27000 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Poltrona Frau Professionals: AKT II (Adams Kara Taylor- UK) , Max Fordham (UK) , Newtecnic (UK) & Bollinger & Groh",
+      "published_at": "2026-12-02T20:00:00+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "city": "Rabat",
+        "country": "Morocco",
+        "architect": "ZHA",
+        "area": "27000 m²",
+        "year": "2026",
+        "brands": [
+          "Max Fordham (UK)",
+          "Newtecnic (UK) & Bollinger & Groh"
+        ],
+        "image_count": 30
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 7 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "Morocco",
+      "city": "Rabat",
+      "architect": "ZHA",
+      "heat_score": 16.5,
+      "quality_score": 37.0,
+      "score": 53.5,
+      "reasons": [
+        "热度 16.5：ArchDaily 首页第 7 位→16.5",
+        "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「Morocco」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "拉巴特皇家剧院 / ZHA",
+      "url": "https://www.archdaily.cn/zh/1189513/la-ba-te-huang-jia-ju-yuan-zha",
+      "cover": "https://images.adsttc.com/media/images/6b0d/8015/98bf/8f01/883a/245b/newsletter/theatre-royal-de-rabat-zha_14.jpg?1796047031",
+      "summary": "十二月 02 © Hufton+Crow + 24 • Rabat, 摩洛哥 建筑师: ZHA 面积 该建筑项目的领域 面积: 27000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Poltrona Frau https://www.archdaily.cn/zh/1189513/la-ba-te-huang-jia-ju-yuan-zha Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-02T20:00:00+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "alt_url": "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha",
+      "bilingual": true,
+      "meta": {
+        "city": "Rabat",
+        "country": "摩洛哥",
+        "architect": "ZHA",
+        "area": "27000 m²",
+        "year": "2026",
+        "brands": [
+          "Poltrona Frau"
+        ],
+        "photographer": "Hufton+Crow",
+        "image_count": 30
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 5 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "摩洛哥",
+      "city": "Rabat",
+      "architect": "ZHA",
+      "heat_score": 12.3,
+      "quality_score": 37.0,
+      "score": 49.3,
+      "reasons": [
+        "热度 12.3：ArchDaily中国 首页第 5 位→8.3；中英双版+4",
+        "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「摩洛哥」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "南京金陵中环廊桥 / NAN建筑事务所",
+      "url": "https://www.gooood.cn/nanjing-jlc-skybridge-by-nan-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/002-f9s-472x303.jpg",
+      "summary": "景观  高密度城市的立体空间重构 2026.11.30 收藏 分享",
+      "published_at": "2026-11-30T15:40:07+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "year": "2023",
+        "photographer": "刘松恺"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "南京",
+      "city": "",
+      "architect": "NAN建筑事务所",
+      "heat_score": 7.5,
+      "quality_score": 33.4,
+      "score": 40.9,
+      "reasons": [
+        "热度 7.5：2 家媒体报道+7.5",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「南京」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "中标实施方案：LEAP-LINK零跑全球总部，杭州 / 孟凡浩-line+建筑事务所",
+      "url": "https://www.gooood.cn/leap-link-leapmotor-global-headquarters-by-line-plus-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/002-472x303.jpg",
+      "summary": "建筑  连接企业与城市、科技与自然、工作与生活 2026.12.02 收藏 分享",
+      "published_at": "2026-12-02T16:21:31+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "area": "130678 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "办公",
+      "region": "杭州",
+      "city": "",
+      "architect": "孟凡浩-line+建筑事务所",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「办公」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily中国",
+      "weight": 0.88,
+      "lang": "zh",
+      "title": "Invernada 之家 / Roberto Brotero Arquitetura / Roberto Brotero Arquitetura",
+      "url": "https://www.archdaily.cn/zh/1189427/invernada-zhi-jia-roberto-brotero-arquitetura-roberto-brotero-arquitetura",
+      "cover": "https://images.adsttc.com/media/images/6b0d/746a/3a16/4b00/0109/3691/newsletter/CA_Roberto_Brotero_Cunha02_WEB-30.jpg?1796043906",
+      "summary": "十一月 30 © Camila Alba + 11 • Cunha, 巴西 建筑师: Roberto Brotero Arquitetura 面积 该建筑项目的领域 面积: 250 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189427/invernada-zhi-jia-roberto-brotero-arquitetura-roberto-brotero-arquitetura Susanna Moreira 阅读更多 »",
+      "published_at": "2026-12-01T06:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
+      "meta": {
+        "photographer": "Camila Alba",
+        "image_count": 11,
+        "city": "Cunha",
+        "country": "巴西",
+        "architect": "Roberto Brotero Arquitetura",
+        "area": "250 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "巴西",
+      "city": "Cunha",
+      "architect": "Roberto Brotero Arquitetura",
+      "heat_score": 0.0,
+      "quality_score": 37.0,
+      "score": 37.0,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 37.0：建成项目格式+18；站点权重0.88→7.0；图集11张+5；地域「巴西」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "petrol-blue boxes and champagne metal spiral stair reorganize prague duplex",
+      "url": "https://www.designboom.com/architecture/petrol-blue-boxes-champagne-metal-spiral-stair-prague-brevnov-duplex-este-architekti",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/este-architekti-apartment-prague-brevnov-petrol-blue-boxes-champagne-spiral-stair-designboom-700-500x400-22b08q85r820.jpg",
+      "summary": "ESTÉ ARCHITEKTI OPENS PRAGUE DUPLEX WITH GLAZING AND SPIRAL STAIR &nbsp; Located on the edge of the Tejnka urban conservation area in Prague’s Břevnov district, Břevnov Duplex is the renovation of a two-level apartment originally designed by architect Jan Kupka at the turn of the millennium. Commissioned for a family of five, Prague-based studio esté architekti reconfigures the deep, inward-facing",
+      "published_at": "2026-12-01T03:10:07+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 10 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Prague",
+      "city": "",
+      "architect": "",
+      "heat_score": 7.5,
+      "quality_score": 23.6,
+      "score": 31.1,
+      "reasons": [
+        "热度 7.5：Designboom 首页第 10 位→7.5",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；地域「Prague」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "herzog & de meuron’s memphis art museum opens on the mississippi riverfront",
+      "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-700-500x400-22b08q85r668.jpg",
+      "summary": "memphis art museum by herzog &amp; de meuron opens its doors &nbsp; Designed by Herzog &amp; de Meuron , with Memphis-based archimania as architect of record and landscape design by OLIN , the new Memphis Art Museum opens on December 6, 2026, along the Mississippi River bluff in downtown Memphis, Tennessee (find designboom&#8217;s previous coverage here ). The project replaces the previous home of",
+      "published_at": "2026-12-02T17:01:40+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T01:21:02+08:00",
+      "meta": {
+        "area": "11,473 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 5 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 10.0,
+      "quality_score": 20.6,
+      "score": 30.6,
+      "reasons": [
+        "热度 10.0：Designboom 首页第 5 位→10.0",
+        "质量 20.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
