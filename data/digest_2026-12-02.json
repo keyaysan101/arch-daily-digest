@@ -3,7 +3,7 @@
   "window_start": "2026-11-26",
   "window_end": "2026-12-02",
   "window_days": 7,
-  "generated_at": "2026-12-03T01:21:11+08:00",
+  "generated_at": "2026-12-03T03:11:39+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -40,9 +40,9 @@
       "ok": true,
       "total": 50,
       "oldest": "2026-11-26",
-      "newest": "2026-12-02",
+      "newest": "2026-12-03",
       "hit": 53,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 331,
-  "new_stored": 61,
-  "store_total": 2673,
+  "new_stored": 4,
+  "store_total": 2677,
   "after_dedupe": 213,
   "noise_count": 13,
   "heat_signal_count": 99,
-  "heat_hit_count": 59,
+  "heat_hit_count": 57,
   "out_of_window_count": 4,
   "count": 10,
   "noise": [
@@ -163,24 +163,24 @@
       "summary": "建筑  打破文化之间的坚冰 2026.11.26 收藏 分享",
       "published_at": "2026-11-26T10:37:22+08:00",
       "first_seen": "2026-11-26T12:04:04+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1753 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1755 次"
       ],
-      "views": 1753,
+      "views": 1755,
       "heat_rank": 10,
       "is_project": true,
       "btype": null,
       "region": "南京",
       "city": "",
       "architect": "PES-Architects",
-      "heat_score": 26.9,
+      "heat_score": 27.0,
       "quality_score": 30.4,
-      "score": 57.3,
+      "score": 57.4,
       "reasons": [
-        "热度 26.9：谷德 7 天最热 第 10 名 · 阅读 1753 次→26.9",
+        "热度 27.0：谷德 7 天最热 第 10 名 · 阅读 1755 次→27.0",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「南京」+3；封面图+2"
       ],
       "rank": 1
@@ -195,7 +195,7 @@
       "summary": "December 02 © Anna Odulinska + 11 Residential Architecture , Housing • Leiden, The Netherlands Architects: VLOT architecten Area Area of this architecture project Area: 3500 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1187921/bessenhof-vlot-architecten Nina Vuga Read more »",
       "published_at": "2026-12-02T23:00:00+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "photographer": "Anna Odulinska",
         "image_count": 11,
@@ -207,18 +207,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 3 位"
+        "ArchDaily 首页第 4 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "The",
       "city": "Leiden",
       "architect": "VLOT architecten",
-      "heat_score": 20.2,
+      "heat_score": 19.2,
       "quality_score": 40.0,
-      "score": 60.2,
+      "score": 59.2,
       "reasons": [
-        "热度 20.2：ArchDaily 首页第 3 位→20.2",
+        "热度 19.2：ArchDaily 首页第 4 位→19.2",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集11张+5；类型「住宅」+3；地域「The」+3；封面图+2；含面积数据+2"
       ],
       "rank": 2
@@ -233,7 +233,7 @@
       "summary": "December 02 © David Schreyer + 22 Residential Architecture , Houses , Refurbishment • Brand-Laaben, Austria Architects: Baukooperative Area Area of this architecture project Area: 140 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Thonet , Calctura , Living Divani , Lumina , Pulpo https://www.archd",
       "published_at": "2026-12-02T19:00:00+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "photographer": "David Schreyer",
         "image_count": 22,
@@ -252,18 +252,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 10 位"
+        "ArchDaily 首页第 11 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "奥地利",
       "city": "Brand-Laaben",
       "architect": "Baukooperative",
-      "heat_score": 13.8,
+      "heat_score": 12.8,
       "quality_score": 40.0,
-      "score": 53.8,
+      "score": 52.8,
       "reasons": [
-        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "热度 12.8：ArchDaily 首页第 11 位→12.8",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「奥地利」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 3
@@ -278,7 +278,7 @@
       "summary": "December 02 © Hufton+Crow + 24 performing arts center • Rabat, Morocco Architects: ZHA Area Area of this architecture project Area: 27000 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Poltrona Frau Professionals: AKT II (Adams Kara Taylor- UK) , Max Fordham (UK) , Newtecnic (UK) & Bollinger & Groh",
       "published_at": "2026-12-02T20:00:00+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "city": "Rabat",
         "country": "Morocco",
@@ -293,18 +293,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 7 位"
+        "ArchDaily 首页第 8 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "Morocco",
       "city": "Rabat",
       "architect": "ZHA",
-      "heat_score": 16.5,
+      "heat_score": 15.6,
       "quality_score": 37.0,
-      "score": 53.5,
+      "score": 52.6,
       "reasons": [
-        "热度 16.5：ArchDaily 首页第 7 位→16.5",
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
         "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「Morocco」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
@@ -319,7 +319,7 @@
       "summary": "十二月 02 © Hufton+Crow + 24 • Rabat, 摩洛哥 建筑师: ZHA 面积 该建筑项目的领域 面积: 27000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Poltrona Frau https://www.archdaily.cn/zh/1189513/la-ba-te-huang-jia-ju-yuan-zha Nina Vuga 阅读更多 »",
       "published_at": "2026-12-02T20:00:00+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "alt_url": "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha",
       "bilingual": true,
       "meta": {
@@ -336,18 +336,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 5 位"
+        "ArchDaily中国 首页第 6 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "摩洛哥",
       "city": "Rabat",
       "architect": "ZHA",
-      "heat_score": 12.3,
+      "heat_score": 11.9,
       "quality_score": 37.0,
-      "score": 49.3,
+      "score": 48.9,
       "reasons": [
-        "热度 12.3：ArchDaily中国 首页第 5 位→8.3；中英双版+4",
+        "热度 11.9：ArchDaily中国 首页第 6 位→7.9；中英双版+4",
         "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「摩洛哥」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
@@ -362,7 +362,7 @@
       "summary": "景观  高密度城市的立体空间重构 2026.11.30 收藏 分享",
       "published_at": "2026-11-30T15:40:07+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "year": "2023",
         "photographer": "刘松恺"
@@ -393,7 +393,7 @@
       "summary": "建筑  连接企业与城市、科技与自然、工作与生活 2026.12.02 收藏 分享",
       "published_at": "2026-12-02T16:21:31+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "area": "130678 m²"
       },
@@ -489,7 +489,7 @@
       "summary": "memphis art museum by herzog &amp; de meuron opens its doors &nbsp; Designed by Herzog &amp; de Meuron , with Memphis-based archimania as architect of record and landscape design by OLIN , the new Memphis Art Museum opens on December 6, 2026, along the Mississippi River bluff in downtown Memphis, Tennessee (find designboom&#8217;s previous coverage here ). The project replaces the previous home of",
       "published_at": "2026-12-02T17:01:40+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-03T03:11:35+08:00",
       "meta": {
         "area": "11,473 m²"
       },

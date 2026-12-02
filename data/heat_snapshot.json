@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-02T17:21:06",
+  "captured_at": "2026-12-02T19:11:38",
   "signals": {
     "https://www.gooood.cn/hide-and-seek-park-by-atelier-scale.htm": {
       "heat": 45.0,
@@ -9,11 +9,11 @@
       "views": 2928
     },
     "https://www.gooood.cn/banyan-tree-mount-emei-landscape-design-by-gvl.htm": {
-      "heat": 44.26,
+      "heat": 44.31,
       "labels": [
-        "谷德 7 天最热 第 2 名 · 阅读 2880 次"
+        "谷德 7 天最热 第 2 名 · 阅读 2883 次"
       ],
-      "views": 2880
+      "views": 2883
     },
     "https://www.gooood.cn/ashen-cabin-by-hannah-leslie-lok-sasa-zivkovic.htm": {
       "heat": 33.83,
@@ -58,25 +58,25 @@
       "views": 1810
     },
     "https://www.gooood.cn/luxi-lake-landscape-planning-at-luxe-valley-by-wtd-group.htm": {
-      "heat": 27.53,
+      "heat": 27.56,
       "labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1791 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1793 次"
       ],
-      "views": 1791
+      "views": 1793
     },
     "https://www.gooood.cn/nanjing-sino-finnish-cooperation-and-exchange-centre-by-pes-architects.htm": {
-      "heat": 26.94,
+      "heat": 26.97,
       "labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1753 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1755 次"
       ],
-      "views": 1753
+      "views": 1755
     },
     "https://www.gooood.cn/zhenshi-conference-center-landscape-design-by-ncd-studio.htm": {
-      "heat": 26.88,
+      "heat": 26.93,
       "labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1749 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1752 次"
       ],
-      "views": 1749
+      "views": 1752
     },
     "https://www.gooood.cn/valley-gap-pavilion-daxiantan-reception-hall-by-concom-studio.htm": {
       "heat": 26.74,
@@ -85,109 +85,235 @@
       ],
       "views": 1740
     },
-    "https://www.archdaily.cn/zh/1189665/bei-sai-si-da-zhu-zhai-desai-chia-architecture": {
+    "https://www.archdaily.com/1189460/estoril-3-house-fragmentos": {
+      "heat": 22.0,
+      "labels": [
+        "ArchDaily 首页第 1 位"
+      ]
+    },
+    "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture": {
+      "heat": 21.08,
+      "labels": [
+        "ArchDaily 首页第 2 位"
+      ]
+    },
+    "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten": {
+      "heat": 20.17,
+      "labels": [
+        "ArchDaily 首页第 3 位"
+      ]
+    },
+    "https://www.archdaily.com/1187921/bessenhof-vlot-architecten": {
+      "heat": 19.25,
+      "labels": [
+        "ArchDaily 首页第 4 位"
+      ]
+    },
+    "https://www.archdaily.com/1189391/built-for-another-body-adaptive-reuse-of-equestrian-spaces": {
+      "heat": 18.33,
+      "labels": [
+        "ArchDaily 首页第 5 位"
+      ]
+    },
+    "https://www.archdaily.com/1038962/the-centauric-heritage-equine-scale-and-mexican-monumental-architecture": {
+      "heat": 17.42,
+      "labels": [
+        "ArchDaily 首页第 6 位"
+      ]
+    },
+    "https://www.archdaily.com/1035643/designing-for-horses-8-projects-shaping-space-for-equine-life": {
+      "heat": 16.5,
+      "labels": [
+        "ArchDaily 首页第 7 位"
+      ]
+    },
+    "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha": {
+      "heat": 15.58,
+      "labels": [
+        "ArchDaily 首页第 8 位"
+      ]
+    },
+    "https://www.archdaily.com/1188844/a-workplace-that-extends-into-the-landscape-the-wikicampers-headquarters": {
+      "heat": 14.67,
+      "labels": [
+        "ArchDaily 首页第 9 位"
+      ]
+    },
+    "https://www.archdaily.com/1189508/magnitude-earthquake-strikes-southern-mexico-as-seismic-activity-continues-along-the-pacific-ring-of-fire": {
+      "heat": 13.75,
+      "labels": [
+        "ArchDaily 首页第 10 位"
+      ]
+    },
+    "https://www.archdaily.com/1189057/house-laaben-baukooperative": {
+      "heat": 12.83,
+      "labels": [
+        "ArchDaily 首页第 11 位"
+      ]
+    },
+    "https://www.archdaily.com/1040817/centre-pompidou-expands-to-seoul-with-hanwha-center-by-wilmotte-and-associes": {
+      "heat": 11.92,
+      "labels": [
+        "ArchDaily 首页第 12 位"
+      ]
+    },
+    "https://www.archdaily.com/1189182/floating-forms-the-architectural-role-of-the-wall-hung-vanity": {
+      "heat": 11.0,
+      "labels": [
+        "ArchDaily 首页第 13 位"
+      ]
+    },
+    "https://www.archdaily.com/1189030/technology-that-extends-the-human-hand-inside-the-work-of-manufactura": {
+      "heat": 10.08,
+      "labels": [
+        "ArchDaily 首页第 14 位"
+      ]
+    },
+    "https://www.archdaily.com/1185003/20-practices-expanding-architectures-agency-winners-of-the-archdaily-2026-next-practices-awards": {
+      "heat": 9.17,
+      "labels": [
+        "ArchDaily 首页第 15 位"
+      ]
+    },
+    "https://www.archdaily.com/1189543/seoul-childrens-grand-park-art-center-1-plus-a-architects": {
+      "heat": 8.25,
+      "labels": [
+        "ArchDaily 首页第 16 位"
+      ]
+    },
+    "https://www.archdaily.com/1189407/ds-residence-dhanie-and-sal": {
+      "heat": 7.33,
+      "labels": [
+        "ArchDaily 首页第 17 位"
+      ]
+    },
+    "https://www.archdaily.com/1189501/beijing-the-ongoing-future-exhibition-kiki-archi": {
+      "heat": 6.42,
+      "labels": [
+        "ArchDaily 首页第 18 位"
+      ]
+    },
+    "https://www.archdaily.com/1189575/almajara-house-annona": {
+      "heat": 5.5,
+      "labels": [
+        "ArchDaily 首页第 19 位"
+      ]
+    },
+    "https://www.archdaily.com/1189433/casa-pouso-das-castanheiras-dimitri-buriti": {
+      "heat": 4.58,
+      "labels": [
+        "ArchDaily 首页第 20 位"
+      ]
+    },
+    "https://www.archdaily.com/1189474/mira-earth-studios-juniette-bermudez-studio": {
+      "heat": 3.67,
+      "labels": [
+        "ArchDaily 首页第 21 位"
+      ]
+    },
+    "https://www.archdaily.cn/zh/1189463/estoril-3-zhu-zhai-fragmentos": {
       "heat": 10.0,
       "labels": [
         "ArchDaily中国 首页第 1 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1167590/fraganter-qing-nian-xiao-wu-imgang-architekten": {
+    "https://www.archdaily.cn/zh/1189665/bei-sai-si-da-zhu-zhai-desai-chia-architecture": {
       "heat": 9.58,
       "labels": [
         "ArchDaily中国 首页第 2 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189530/bessenhof-vlot-architecten": {
+    "https://www.archdaily.cn/zh/1167590/fraganter-qing-nian-xiao-wu-imgang-architekten": {
       "heat": 9.17,
       "labels": [
         "ArchDaily中国 首页第 3 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189486/wei-ling-chong-shen-ti-er-jian-ma-zhu-kong-jian-de-gua-ying-xing-zai-li-yong": {
+    "https://www.archdaily.cn/zh/1189530/bessenhof-vlot-architecten": {
       "heat": 8.75,
       "labels": [
         "ArchDaily中国 首页第 4 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189513/la-ba-te-huang-jia-ju-yuan-zha": {
+    "https://www.archdaily.cn/zh/1189486/wei-ling-chong-shen-ti-er-jian-ma-zhu-kong-jian-de-gua-ying-xing-zai-li-yong": {
       "heat": 8.33,
       "labels": [
         "ArchDaily中国 首页第 5 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189225/yan-shen-zhi-jing-guan-zhong-de-ban-gong-kong-jian-wikicampers-zong-bu": {
+    "https://www.archdaily.cn/zh/1189513/la-ba-te-huang-jia-ju-yuan-zha": {
       "heat": 7.92,
       "labels": [
         "ArchDaily中国 首页第 6 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189601/mo-xi-ge-nan-bu-fa-sheng-ji-di-zhen-huan-tai-ping-yang-huo-shan-dai-di-zhen-huo-dong-chi-xu": {
+    "https://www.archdaily.cn/zh/1189225/yan-shen-zhi-jing-guan-zhong-de-ban-gong-kong-jian-wikicampers-zong-bu": {
       "heat": 7.5,
       "labels": [
         "ArchDaily中国 首页第 7 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189520/laaben-zhu-zhai-baukooperative": {
+    "https://www.archdaily.cn/zh/1189601/mo-xi-ge-nan-bu-fa-sheng-ji-di-zhen-huan-tai-ping-yang-huo-shan-dai-di-zhen-huo-dong-chi-xu": {
       "heat": 7.08,
       "labels": [
         "ArchDaily中国 首页第 8 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1040980/shen-ru-tan-xi-wilmotte-and-associes-she-ji-de-han-hua-zhong-xin-peng-pi-du-zhong-xin-shou-er-xin-guan": {
+    "https://www.archdaily.cn/zh/1189520/laaben-zhu-zhai-baukooperative": {
       "heat": 6.67,
       "labels": [
         "ArchDaily中国 首页第 9 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189558/xuan-fu-zhi-xing-bi-gua-shi-guan-xi-tai-de-jian-zhu-jiao-se": {
+    "https://www.archdaily.cn/zh/1040980/shen-ru-tan-xi-wilmotte-and-associes-she-ji-de-han-hua-zhong-xin-peng-pi-du-zhong-xin-shou-er-xin-guan": {
       "heat": 6.25,
       "labels": [
         "ArchDaily中国 首页第 10 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189482/yan-shen-ren-lei-shuang-shou-de-ji-zhu-jie-xi-manufactura-de-shi-jian": {
+    "https://www.archdaily.cn/zh/1189558/xuan-fu-zhi-xing-bi-gua-shi-guan-xi-tai-de-jian-zhu-jiao-se": {
       "heat": 5.83,
       "labels": [
         "ArchDaily中国 首页第 11 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189551/shou-er-er-tong-da-gong-yuan-yi-zhu-zhong-xin-1-plus-a-architects": {
+    "https://www.archdaily.cn/zh/1189482/yan-shen-ren-lei-shuang-shou-de-ji-zhu-jie-xi-manufactura-de-shi-jian": {
       "heat": 5.42,
       "labels": [
         "ArchDaily中国 首页第 12 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189515/ds-zhu-zhai-dhanie-and-sal": {
+    "https://www.archdaily.cn/zh/1189551/shou-er-er-tong-da-gong-yuan-yi-zhu-zhong-xin-1-plus-a-architects": {
       "heat": 5.0,
       "labels": [
         "ArchDaily中国 首页第 13 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189502/yong-dong-de-wei-lai-zhan-lan-kong-jian-kikijian-zhu-she-ji-shi-wu-suo": {
+    "https://www.archdaily.cn/zh/1189515/ds-zhu-zhai-dhanie-and-sal": {
       "heat": 4.58,
       "labels": [
         "ArchDaily中国 首页第 14 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189576/almajara-zhi-jia-annona": {
+    "https://www.archdaily.cn/zh/1189502/yong-dong-de-wei-lai-zhan-lan-kong-jian-kikijian-zhu-she-ji-shi-wu-suo": {
       "heat": 4.17,
       "labels": [
         "ArchDaily中国 首页第 15 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189431/li-shu-qi-xi-zhi-jia-dimitri-buriti": {
+    "https://www.archdaily.cn/zh/1189576/almajara-zhi-jia-annona": {
       "heat": 3.75,
       "labels": [
         "ArchDaily中国 首页第 16 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189528/mira-earth-studios-juniette-bermudez-studio": {
+    "https://www.archdaily.cn/zh/1189431/li-shu-qi-xi-zhi-jia-dimitri-buriti": {
       "heat": 3.33,
       "labels": [
         "ArchDaily中国 首页第 17 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1189449/restaurante-casa-papaia-ana-sawaia-arquitetura": {
+    "https://www.archdaily.cn/zh/1189528/mira-earth-studios-juniette-bermudez-studio": {
       "heat": 2.92,
       "labels": [
         "ArchDaily中国 首页第 18 位"
@@ -479,132 +605,6 @@
       "heat": 0.33,
       "labels": [
         "建筑学院 首页第 24 位"
-      ]
-    },
-    "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture": {
-      "heat": 22.0,
-      "labels": [
-        "ArchDaily 首页第 1 位"
-      ]
-    },
-    "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten": {
-      "heat": 21.08,
-      "labels": [
-        "ArchDaily 首页第 2 位"
-      ]
-    },
-    "https://www.archdaily.com/1187921/bessenhof-vlot-architecten": {
-      "heat": 20.17,
-      "labels": [
-        "ArchDaily 首页第 3 位"
-      ]
-    },
-    "https://www.archdaily.com/1189391/built-for-another-body-adaptive-reuse-of-equestrian-spaces": {
-      "heat": 19.25,
-      "labels": [
-        "ArchDaily 首页第 4 位"
-      ]
-    },
-    "https://www.archdaily.com/1038962/the-centauric-heritage-equine-scale-and-mexican-monumental-architecture": {
-      "heat": 18.33,
-      "labels": [
-        "ArchDaily 首页第 5 位"
-      ]
-    },
-    "https://www.archdaily.com/1035643/designing-for-horses-8-projects-shaping-space-for-equine-life": {
-      "heat": 17.42,
-      "labels": [
-        "ArchDaily 首页第 6 位"
-      ]
-    },
-    "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha": {
-      "heat": 16.5,
-      "labels": [
-        "ArchDaily 首页第 7 位"
-      ]
-    },
-    "https://www.archdaily.com/1188844/a-workplace-that-extends-into-the-landscape-the-wikicampers-headquarters": {
-      "heat": 15.58,
-      "labels": [
-        "ArchDaily 首页第 8 位"
-      ]
-    },
-    "https://www.archdaily.com/1189508/magnitude-earthquake-strikes-southern-mexico-as-seismic-activity-continues-along-the-pacific-ring-of-fire": {
-      "heat": 14.67,
-      "labels": [
-        "ArchDaily 首页第 9 位"
-      ]
-    },
-    "https://www.archdaily.com/1189057/house-laaben-baukooperative": {
-      "heat": 13.75,
-      "labels": [
-        "ArchDaily 首页第 10 位"
-      ]
-    },
-    "https://www.archdaily.com/1040817/centre-pompidou-expands-to-seoul-with-hanwha-center-by-wilmotte-and-associes": {
-      "heat": 12.83,
-      "labels": [
-        "ArchDaily 首页第 11 位"
-      ]
-    },
-    "https://www.archdaily.com/1189182/floating-forms-the-architectural-role-of-the-wall-hung-vanity": {
-      "heat": 11.92,
-      "labels": [
-        "ArchDaily 首页第 12 位"
-      ]
-    },
-    "https://www.archdaily.com/1189030/technology-that-extends-the-human-hand-inside-the-work-of-manufactura": {
-      "heat": 11.0,
-      "labels": [
-        "ArchDaily 首页第 13 位"
-      ]
-    },
-    "https://www.archdaily.com/1185003/20-practices-expanding-architectures-agency-winners-of-the-archdaily-2026-next-practices-awards": {
-      "heat": 10.08,
-      "labels": [
-        "ArchDaily 首页第 14 位"
-      ]
-    },
-    "https://www.archdaily.com/1189543/seoul-childrens-grand-park-art-center-1-plus-a-architects": {
-      "heat": 9.17,
-      "labels": [
-        "ArchDaily 首页第 15 位"
-      ]
-    },
-    "https://www.archdaily.com/1189407/ds-residence-dhanie-and-sal": {
-      "heat": 8.25,
-      "labels": [
-        "ArchDaily 首页第 16 位"
-      ]
-    },
-    "https://www.archdaily.com/1189501/beijing-the-ongoing-future-exhibition-kiki-archi": {
-      "heat": 7.33,
-      "labels": [
-        "ArchDaily 首页第 17 位"
-      ]
-    },
-    "https://www.archdaily.com/1189575/almajara-house-annona": {
-      "heat": 6.42,
-      "labels": [
-        "ArchDaily 首页第 18 位"
-      ]
-    },
-    "https://www.archdaily.com/1189433/casa-pouso-das-castanheiras-dimitri-buriti": {
-      "heat": 5.5,
-      "labels": [
-        "ArchDaily 首页第 19 位"
-      ]
-    },
-    "https://www.archdaily.com/1189474/mira-earth-studios-juniette-bermudez-studio": {
-      "heat": 4.58,
-      "labels": [
-        "ArchDaily 首页第 20 位"
-      ]
-    },
-    "https://www.archdaily.com/1189447/casa-papaia-restaurant-ana-sawaia-arquitetura": {
-      "heat": 3.67,
-      "labels": [
-        "ArchDaily 首页第 21 位"
       ]
     }
   }
