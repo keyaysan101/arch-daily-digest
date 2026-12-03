@@ -3,7 +3,7 @@
   "window_start": "2026-11-27",
   "window_end": "2026-12-03",
   "window_days": 7,
-  "generated_at": "2026-12-04T05:26:47+08:00",
+  "generated_at": "2026-12-04T06:51:25+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 325,
-  "new_stored": 61,
-  "store_total": 2738,
+  "new_stored": 2,
+  "store_total": 2740,
   "after_dedupe": 217,
   "noise_count": 13,
   "heat_signal_count": 102,
-  "heat_hit_count": 54,
+  "heat_hit_count": 52,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
@@ -163,7 +163,7 @@
       "summary": "建筑  土层的记忆 2026.12.01 收藏 分享",
       "published_at": "2026-12-01T09:02:37+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "area": "10,800 m²",
         "year": "2020",
@@ -171,9 +171,9 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1857 次"
+        "谷德 7 天最热 第 6 名 · 阅读 1858 次"
       ],
-      "views": 1857,
+      "views": 1858,
       "heat_rank": 6,
       "is_project": true,
       "btype": "文化",
@@ -184,7 +184,7 @@
       "quality_score": 39.4,
       "score": 66.0,
       "reasons": [
-        "热度 26.6：谷德 7 天最热 第 6 名 · 阅读 1857 次→26.6",
+        "热度 26.6：谷德 7 天最热 第 6 名 · 阅读 1858 次→26.6",
         "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「马鞍山」+3；封面图+2"
       ],
       "rank": 1
@@ -199,7 +199,7 @@
       "summary": "建筑  以川西林盘为灵感，打造融入社区的公园式校园 2026.11.30 收藏 分享",
       "published_at": "2026-11-30T10:21:03+08:00",
       "first_seen": "2026-11-30T11:16:25+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "year": "2025",
         "photographer": "浅深摄影"
@@ -234,7 +234,7 @@
       "summary": "建筑  中央挑空、木楼梯与混凝土长桌重塑狭长住宅 2026.11.27 收藏 分享",
       "published_at": "2026-11-27T09:10:12+08:00",
       "first_seen": "2026-11-27T12:01:55+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "year": "2025",
         "photographer": "BANI DEL RIO"
@@ -269,7 +269,7 @@
       "summary": "December 03 © Peter Molloy + 14 Cabins & Lodges , Houses , Refurbishment • United Kingdom Architects: SOUP Architects Area Area of this architecture project Area: 1186 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Eden Design , Flos , IBL , Lazenby , Russwood , +3 Sightline , SuperModular , TD Joi",
       "published_at": "2026-12-03T23:00:00+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "photographer": "Peter Molloy",
         "image_count": 14,
@@ -287,18 +287,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 4 位"
+        "ArchDaily 首页第 5 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "英国",
       "city": "",
       "architect": "SOUP Architects",
-      "heat_score": 19.2,
+      "heat_score": 18.3,
       "quality_score": 40.0,
-      "score": 59.2,
+      "score": 58.3,
       "reasons": [
-        "热度 19.2：ArchDaily 首页第 4 位→19.2",
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「住宅」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
@@ -313,7 +313,7 @@
       "summary": "十二月 03 © Tom Kurek + 28 • Poznań, 波兰 建筑师: PL.Architekci 面积 该建筑项目的领域 面积: 355 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Focus , Sto , Arco , Vipp https://www.archdaily.cn/zh/1189627/shu-zhi-wu-house-around-a-tree-prchitekci Nina Vuga 阅读更多 »",
       "published_at": "2026-12-03T19:00:00+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "alt_url": "https://www.archdaily.com/1189518/house-around-a-tree-prchitekci",
       "bilingual": true,
       "meta": {
@@ -333,18 +333,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 7 位"
+        "ArchDaily中国 首页第 8 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "波兰",
       "city": "Poznań",
       "architect": "PL.Architekci",
-      "heat_score": 11.5,
+      "heat_score": 11.1,
       "quality_score": 40.0,
-      "score": 51.5,
+      "score": 51.1,
       "reasons": [
-        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；类型「住宅」+3；地域「波兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
@@ -359,7 +359,7 @@
       "summary": "December 03 Courtesy of MLA at Home + 28 Coffee Shop • Davao City, Philippines Architects: MLA at Home Area Area of this architecture project Area: 100 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Holcim , Asia Steel , Slayer Espresso https://www.archdaily.com/1189403/and-matcha-three-yards-tea-h",
       "published_at": "2026-12-03T20:00:00+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "city": "Davao City",
         "country": "Philippines",
@@ -375,18 +375,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 10 位"
+        "ArchDaily 首页第 11 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "Philippines",
       "city": "Davao City",
       "architect": "MLA at Home",
-      "heat_score": 13.8,
+      "heat_score": 12.8,
       "quality_score": 37.0,
-      "score": 50.8,
+      "score": 49.8,
       "reasons": [
-        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "热度 12.8：ArchDaily 首页第 11 位→12.8",
         "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「Philippines」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
@@ -401,7 +401,7 @@
       "summary": "十二月 03 © Benjamin Hosking + 29 • Tatsuno, 日本 建筑师: Akio Isshiki Architects 面积 该建筑项目的领域 面积: 144 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189641/long-ye-zhi-zhu-zhai-akio-isshiki-architects Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-03T16:00:00+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "alt_url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
       "bilingual": true,
       "meta": {
@@ -415,18 +415,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 11 位"
+        "ArchDaily中国 首页第 12 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "日本",
       "city": "Tatsuno",
       "architect": "Akio Isshiki Architects",
-      "heat_score": 9.8,
+      "heat_score": 9.4,
       "quality_score": 40.0,
-      "score": 49.8,
+      "score": 49.4,
       "reasons": [
-        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2"
       ],
       "rank": 7
@@ -441,7 +441,7 @@
       "summary": "十二月 02 © Alvaro Fonseca – Depth Lens + 27 • Tamarindo, 哥斯达黎加 建筑师: K10 Studio 面积 该建筑项目的领域 面积: 3500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189661/mareas-zhu-zhai-k10-studio Valentina Díaz 阅读更多 »",
       "published_at": "2026-12-03T04:00:00+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "photographer": "Alvaro Fonseca – Depth Lens",
         "image_count": 27,
@@ -453,18 +453,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 17 位"
+        "ArchDaily中国 首页第 18 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "哥斯达黎加",
       "city": "Tamarindo",
       "architect": "K10 Studio",
-      "heat_score": 3.3,
+      "heat_score": 2.9,
       "quality_score": 40.0,
-      "score": 43.3,
+      "score": 42.9,
       "reasons": [
-        "热度 3.3：ArchDaily中国 首页第 17 位→3.3",
+        "热度 2.9：ArchDaily中国 首页第 18 位→2.9",
         "质量 40.0：建成项目格式+18；站点权重0.88→7.0；图集27张+8；类型「住宅」+3；地域「哥斯达黎加」+3；封面图+2；含面积数据+2"
       ],
       "rank": 8
@@ -479,7 +479,7 @@
       "summary": "建筑呈圆形，结合绿植向外悬挑延伸，实现景观内外一体，360度视觉连通。",
       "published_at": "2026-12-03T19:40:15+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "area": "40000 m²"
       },
@@ -509,7 +509,7 @@
       "summary": "打开立面与屋顶，不在形式的新奇，而在空间与环境的使用频率。",
       "published_at": "2026-12-03T19:20:23+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
       "meta": {
         "area": "58 m²"
       },
