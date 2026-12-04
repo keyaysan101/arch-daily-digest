@@ -3,36 +3,32 @@
   "window_start": "2026-11-27",
   "window_end": "2026-12-03",
   "window_days": 7,
-  "generated_at": "2026-12-04T06:51:25+08:00",
+  "generated_at": "2026-12-04T18:59:08+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 63,
-      "oldest": "2026-11-03",
-      "newest": "2026-12-04",
-      "hit": 93,
-      "stale_days": -1,
-      "stale": false
+      "total": 0,
+      "oldest": null,
+      "newest": null,
+      "hit": 93
     },
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 64,
-      "oldest": "2026-11-02",
-      "newest": "2026-12-04",
-      "hit": 89,
-      "stale_days": -1,
-      "stale": false
+      "total": 0,
+      "oldest": null,
+      "newest": null,
+      "hit": 89
     },
     {
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-11-26",
-      "newest": "2026-12-03",
+      "oldest": "2026-11-27",
+      "newest": "2026-12-04",
       "hit": 51,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -40,29 +36,29 @@
       "ok": true,
       "total": 50,
       "oldest": "2026-11-27",
-      "newest": "2026-12-03",
+      "newest": "2026-12-04",
       "hit": 54,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
-      "total": 2,
+      "total": 4,
       "oldest": "2026-12-03",
-      "newest": "2026-12-03",
+      "newest": "2026-12-04",
       "hit": 15,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "有方空间",
       "ok": true,
-      "total": 16,
+      "total": 15,
       "oldest": "2026-12-01",
-      "newest": "2026-12-03",
+      "newest": "2026-12-04",
       "hit": 21,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -77,12 +73,12 @@
     }
   ],
   "candidate_count": 325,
-  "new_stored": 2,
-  "store_total": 2740,
+  "new_stored": 17,
+  "store_total": 2757,
   "after_dedupe": 217,
   "noise_count": 13,
-  "heat_signal_count": 102,
-  "heat_hit_count": 52,
+  "heat_signal_count": 60,
+  "heat_hit_count": 26,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
@@ -163,7 +159,7 @@
       "summary": "建筑  土层的记忆 2026.12.01 收藏 分享",
       "published_at": "2026-12-01T09:02:37+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
+      "last_seen": "2026-12-04T18:58:57+08:00",
       "meta": {
         "area": "10,800 m²",
         "year": "2020",
@@ -171,20 +167,20 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1858 次"
+        "谷德 7 天最热 第 4 名 · 阅读 2053 次"
       ],
-      "views": 1858,
-      "heat_rank": 6,
+      "views": 2053,
+      "heat_rank": 4,
       "is_project": true,
       "btype": "文化",
       "region": "马鞍山",
       "city": "",
       "architect": "gad杰地设计",
-      "heat_score": 26.6,
+      "heat_score": 30.4,
       "quality_score": 39.4,
-      "score": 66.0,
+      "score": 69.8,
       "reasons": [
-        "热度 26.6：谷德 7 天最热 第 6 名 · 阅读 1858 次→26.6",
+        "热度 30.4：谷德 7 天最热 第 4 名 · 阅读 2053 次→30.4",
         "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「马鞍山」+3；封面图+2"
       ],
       "rank": 1
@@ -199,27 +195,27 @@
       "summary": "建筑  以川西林盘为灵感，打造融入社区的公园式校园 2026.11.30 收藏 分享",
       "published_at": "2026-11-30T10:21:03+08:00",
       "first_seen": "2026-11-30T11:16:25+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
+      "last_seen": "2026-12-04T18:58:57+08:00",
       "meta": {
         "year": "2025",
         "photographer": "浅深摄影"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1809 次"
+        "谷德 7 天最热 第 7 名 · 阅读 1877 次"
       ],
-      "views": 1809,
+      "views": 1877,
       "heat_rank": 7,
       "is_project": true,
       "btype": "教育",
       "region": "成都",
       "city": "",
       "architect": "",
-      "heat_score": 25.9,
+      "heat_score": 27.8,
       "quality_score": 33.4,
-      "score": 59.3,
+      "score": 61.2,
       "reasons": [
-        "热度 25.9：谷德 7 天最热 第 7 名 · 阅读 1809 次→25.9",
+        "热度 27.8：谷德 7 天最热 第 7 名 · 阅读 1877 次→27.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「成都」+3；封面图+2"
       ],
       "rank": 2
@@ -228,80 +224,111 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "Victoria别墅改造，巴塞罗那 / Aramé Studio",
-      "url": "https://www.gooood.cn/villa-v-by-arame-studio.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/00-villa-v-arame-20261017-10-472x303.jpg",
-      "summary": "建筑  中央挑空、木楼梯与混凝土长桌重塑狭长住宅 2026.11.27 收藏 分享",
-      "published_at": "2026-11-27T09:10:12+08:00",
-      "first_seen": "2026-11-27T12:01:55+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
+      "title": "PRISMA新嘉中心屋顶景观，上海 / 柯路建筑 CLOU architects",
+      "url": "https://www.gooood.cn/prisma-xinjia-sky-garden-by-clou-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/tree-472x303.jpg",
+      "summary": "景观  上海屋顶商街 2026.12.02 收藏 分享",
+      "published_at": "2026-12-02T16:49:44+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-04T18:58:57+08:00",
       "meta": {
-        "year": "2025",
-        "photographer": "BANI DEL RIO"
+        "year": "2026",
+        "brands": [
+          "Paneltek"
+        ]
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1491 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1690 次"
       ],
-      "views": 1491,
-      "heat_rank": 11,
+      "views": 1690,
+      "heat_rank": 10,
       "is_project": true,
-      "btype": "住宅",
-      "region": "巴塞罗那",
+      "btype": "景观",
+      "region": "上海",
       "city": "",
-      "architect": "Aramé Studio",
-      "heat_score": 21.3,
+      "architect": "柯路建筑 CLOU architects",
+      "heat_score": 25.1,
       "quality_score": 33.4,
-      "score": 54.7,
+      "score": 58.5,
       "reasons": [
-        "热度 21.3：谷德 7 天最热 第 11 名 · 阅读 1491 次→21.3",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「巴塞罗那」+3；封面图+2"
+        "热度 25.1：谷德 7 天最热 第 10 名 · 阅读 1690 次→25.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
       ],
       "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "维尔纽斯Business Stadium商业中心，立陶宛 / ZHA",
+      "url": "https://www.gooood.cn/vilnius-business-stadium-by-zha.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/vilnius-business-stadium-cover-472x303.jpg",
+      "summary": "建筑  以层叠曲线连接城市公共空间 2026.12.01 收藏 分享",
+      "published_at": "2026-12-01T10:19:52+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-04T18:58:57+08:00",
+      "meta": {
+        "area": "6,100 m²"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1565 次"
+      ],
+      "views": 1565,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "商业",
+      "region": "立陶宛",
+      "city": "",
+      "architect": "ZHA",
+      "heat_score": 23.2,
+      "quality_score": 33.4,
+      "score": 56.6,
+      "reasons": [
+        "热度 23.2：谷德 7 天最热 第 12 名 · 阅读 1565 次→23.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「立陶宛」+3；封面图+2"
+      ],
+      "rank": 4
     },
     {
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "The Long House + Grain Store / SOUP Architects",
-      "url": "https://www.archdaily.com/1189271/the-long-house-plus-grain-store-soup-architects",
-      "cover": "https://images.adsttc.com/media/images/6b07/f344/6c38/4800/0147/426b/newsletter/036_DSF0286.jpg?1795683214",
-      "summary": "December 03 © Peter Molloy + 14 Cabins & Lodges , Houses , Refurbishment • United Kingdom Architects: SOUP Architects Area Area of this architecture project Area: 1186 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Eden Design , Flos , IBL , Lazenby , Russwood , +3 Sightline , SuperModular , TD Joi",
-      "published_at": "2026-12-03T23:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
+      "title": "Preñada House / FORarquitectura / FORarquitectura",
+      "url": "https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura",
+      "cover": "https://images.adsttc.com/media/images/6afd/b93a/eabd/2a00/0193/1d4f/newsletter/JL250613FORARQ-CASAPREN_ADA-31.jpg?1795012939",
+      "summary": "December 01 © Juanca Lagares + 25 Apartment Interiors • Málaga, Spain Architects: FORarquitectura Area Area of this architecture project Area: 89 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Flos https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura Valentina Díaz Read m",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-01T21:04:16+08:00",
       "meta": {
-        "photographer": "Peter Molloy",
-        "image_count": 14,
-        "architect": "SOUP Architects",
-        "area": "1186 m²",
-        "year": "2026",
+        "photographer": "Juanca Lagares",
+        "image_count": 25,
+        "city": "Málaga",
+        "country": "Spain",
+        "architect": "FORarquitectura",
+        "area": "89 m²",
+        "year": "2025",
         "brands": [
-          "Eden Design",
-          "Flos",
-          "IBL",
-          "Lazenby",
-          "Russwood",
-          "+3 Sightline"
+          "Flos"
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily 首页第 5 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
-      "region": "英国",
-      "city": "",
-      "architect": "SOUP Architects",
-      "heat_score": 18.3,
+      "region": "西班牙",
+      "city": "Málaga",
+      "architect": "FORarquitectura",
+      "heat_score": 7.5,
       "quality_score": 40.0,
-      "score": 58.3,
+      "score": 47.5,
       "reasons": [
-        "热度 18.3：ArchDaily 首页第 5 位→18.3",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「住宅」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 7.5：2 家媒体报道+7.5",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "source": "ArchDaily",
@@ -332,62 +359,18 @@
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 8 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
       "region": "波兰",
       "city": "Poznań",
       "architect": "PL.Architekci",
-      "heat_score": 11.1,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 51.1,
+      "score": 44.0,
       "reasons": [
-        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；类型「住宅」+3；地域「波兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
-      ],
-      "rank": 5
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "&Matcha Three Yards - Tea House / MLA at Home",
-      "url": "https://www.archdaily.com/1189403/and-matcha-three-yards-tea-house-mla-at-home",
-      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b0d/51fb/3a16/4b00/0109/34eb/slideshow/_MATCHA_THREE_YARDS-MLA-5.jpg?1796035094&format=webp&width=640&height=580",
-      "summary": "December 03 Courtesy of MLA at Home + 28 Coffee Shop • Davao City, Philippines Architects: MLA at Home Area Area of this architecture project Area: 100 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Holcim , Asia Steel , Slayer Espresso https://www.archdaily.com/1189403/and-matcha-three-yards-tea-h",
-      "published_at": "2026-12-03T20:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "meta": {
-        "city": "Davao City",
-        "country": "Philippines",
-        "architect": "MLA at Home",
-        "area": "100 m²",
-        "year": "2025",
-        "brands": [
-          "Holcim",
-          "Asia Steel",
-          "Slayer Espresso"
-        ],
-        "image_count": 35
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily 首页第 11 位"
-      ],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "Philippines",
-      "city": "Davao City",
-      "architect": "MLA at Home",
-      "heat_score": 12.8,
-      "quality_score": 37.0,
-      "score": 49.8,
-      "reasons": [
-        "热度 12.8：ArchDaily 首页第 11 位→12.8",
-        "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「Philippines」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
@@ -414,22 +397,57 @@
         "year": "2026"
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
       "region": "日本",
       "city": "Tatsuno",
       "architect": "Akio Isshiki Architects",
-      "heat_score": 9.4,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 49.4,
+      "score": 44.0,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2"
       ],
       "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "台地花园住宅 / Spaces Architects@ka",
+      "url": "https://www.archdaily.cn/zh/1189633/tai-di-hua-yuan-zhu-zhai-spaces-architects-at-ka",
+      "cover": "https://images.adsttc.com/media/images/6b0e/e8d7/3a16/4b00/0109/3ecf/newsletter/46._Aerial_View_of_Front_Elevation.jpg?1796139394",
+      "summary": "十二月 03 © Bharat Aggarwal + 25 • Kochi, 印度 建筑师: Spaces Architects@ka 面积 该建筑项目的领域 面积: 35000 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189633/tai-di-hua-yuan-zhu-zhai-spaces-architects-at-ka Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-03T15:00:00+08:00",
+      "first_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-04T06:51:22+08:00",
+      "alt_url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Bharat Aggarwal",
+        "image_count": 25,
+        "city": "Kochi",
+        "country": "印度",
+        "architect": "Spaces Architects@ka",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "印度",
+      "city": "Kochi",
+      "architect": "Spaces Architects@ka",
+      "heat_score": 4.0,
+      "quality_score": 40.0,
+      "score": 44.0,
+      "reasons": [
+        "热度 4.0：中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「印度」+3；封面图+2"
+      ],
+      "rank": 8
     },
     {
       "source": "ArchDaily中国",
@@ -452,22 +470,20 @@
         "year": "2026"
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 18 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
       "region": "哥斯达黎加",
       "city": "Tamarindo",
       "architect": "K10 Studio",
-      "heat_score": 2.9,
+      "heat_score": 0.0,
       "quality_score": 40.0,
-      "score": 42.9,
+      "score": 40.0,
       "reasons": [
-        "热度 2.9：ArchDaily中国 首页第 18 位→2.9",
+        "热度 0.0：无信号",
         "质量 40.0：建成项目格式+18；站点权重0.88→7.0；图集27张+8；类型「住宅」+3；地域「哥斯达黎加」+3；封面图+2；含面积数据+2"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "source": "有方空间",
@@ -479,7 +495,7 @@
       "summary": "建筑呈圆形，结合绿植向外悬挑延伸，实现景观内外一体，360度视觉连通。",
       "published_at": "2026-12-03T19:40:15+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
+      "last_seen": "2026-12-04T18:58:57+08:00",
       "meta": {
         "area": "40000 m²"
       },
@@ -496,36 +512,6 @@
       "reasons": [
         "热度 0.0：无信号",
         "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；地域「螺旋的绿意」+3；封面图+2"
-      ],
-      "rank": 9
-    },
-    {
-      "source": "有方空间",
-      "weight": 0.8,
-      "lang": "zh",
-      "title": "北京福里咖啡四合院，让改造回归日常 / 介介工作室",
-      "url": "https://www.archiposition.com/items/52c2122408",
-      "cover": "https://image.archiposition.com/2026/12/21796295890.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "打开立面与屋顶，不在形式的新奇，而在空间与环境的使用频率。",
-      "published_at": "2026-12-03T19:20:23+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "meta": {
-        "area": "58 m²"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "改造",
-      "region": "让改造回归日常",
-      "city": "",
-      "architect": "介介工作室",
-      "heat_score": 0.0,
-      "quality_score": 32.4,
-      "score": 32.4,
-      "reasons": [
-        "热度 0.0：无信号",
-        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「让改造回归日常」+3；封面图+2"
       ],
       "rank": 10
     }
