@@ -2168,5 +2168,58 @@
  },
  "https://www.gooood.cn/vilnius-business-stadium-by-zha.htm": {
   "area": "6,100 m²"
+ },
+ "https://www.gooood.cn/no-13-courtyard-ditan-park-beijing-by-r-land.htm": {},
+ "https://www.gooood.cn/a-bar-has-no-name-by-fununit-design-more.htm": {
+  "year": "2025"
+ },
+ "https://www.archdaily.com/1189714/memel-city-arches": {
+  "year": "2026",
+  "brands": [
+   "Ruukki",
+   "ABC-Keramik",
+   "H & R Berentelg GmbH & Co. KG",
+   "Alucobond",
+   "Ejot Baltic",
+   "Hormann"
+  ],
+  "image_count": 40
+ },
+ "https://www.archdaily.com/1189204/house-in-process-somaa": {
+  "year": "2025",
+  "brands": [
+   "VELUX Group",
+   "Bottone",
+   "Jan Kath",
+   "KLAFS",
+   "Modular Lighting Instruments",
+   "Viabizzuno"
+  ],
+  "image_count": 22
+ },
+ "https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner": {
+  "year": "2026",
+  "image_count": 4
+ },
+ "https://www.archdaily.cn/zh/1189553/wen-cai-zhi-jia-onchae-house-patio-livity": {
+  "year": "2025",
+  "photographer": "KIE",
+  "brands": [
+   "Tostem"
+  ],
+  "image_count": 34
+ },
+ "https://www.archdaily.cn/zh/1189492/yun-yu-zhi-wu-forarquitectura-forarquitectura": {
+  "year": "2025",
+  "photographer": "Juanca Lagares",
+  "brands": [
+   "Flos"
+  ],
+  "image_count": 33
+ },
+ "https://www.gooood.cn/task-eternal-by-open-architecture.htm": {
+  "area": "2,800 m²",
+  "year": "2026",
+  "photographer": "Katherine Lu（除单独标注外）"
  }
 }

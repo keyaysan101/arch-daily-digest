@@ -1,32 +1,36 @@
 {
-  "date": "2026-12-03",
-  "window_start": "2026-11-27",
-  "window_end": "2026-12-03",
+  "date": "2026-12-04",
+  "window_start": "2026-11-28",
+  "window_end": "2026-12-04",
   "window_days": 7,
-  "generated_at": "2026-12-04T20:04:03+08:00",
+  "generated_at": "2026-12-05T11:30:26+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 0,
-      "oldest": null,
-      "newest": null,
-      "hit": 93
+      "total": 64,
+      "oldest": "2026-11-04",
+      "newest": "2026-12-05",
+      "hit": 93,
+      "stale_days": -1,
+      "stale": false
     },
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 0,
-      "oldest": null,
-      "newest": null,
-      "hit": 89
+      "total": 64,
+      "oldest": "2026-11-03",
+      "newest": "2026-12-05",
+      "hit": 88,
+      "stale_days": -1,
+      "stale": false
     },
     {
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
       "oldest": "2026-11-27",
-      "newest": "2026-12-04",
+      "newest": "2026-12-05",
       "hit": 51,
       "stale_days": -1,
       "stale": false
@@ -35,19 +39,19 @@
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-11-27",
-      "newest": "2026-12-04",
-      "hit": 54,
+      "oldest": "2026-11-28",
+      "newest": "2026-12-05",
+      "hit": 50,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
-      "total": 3,
+      "total": 4,
       "oldest": "2026-12-04",
-      "newest": "2026-12-04",
-      "hit": 15,
+      "newest": "2026-12-05",
+      "hit": 16,
       "stale_days": -1,
       "stale": false
     },
@@ -57,8 +61,8 @@
       "total": 15,
       "oldest": "2026-12-01",
       "newest": "2026-12-04",
-      "hit": 21,
-      "stale_days": -1,
+      "hit": 20,
+      "stale_days": 0,
       "stale": false
     },
     {
@@ -68,20 +72,30 @@
       "oldest": "2026-08-26",
       "newest": "2026-12-03",
       "hit": 2,
-      "stale_days": 0,
+      "stale_days": 1,
       "stale": false
     }
   ],
-  "candidate_count": 325,
-  "new_stored": 3,
-  "store_total": 2760,
-  "after_dedupe": 217,
-  "noise_count": 13,
-  "heat_signal_count": 60,
-  "heat_hit_count": 26,
-  "out_of_window_count": 0,
+  "candidate_count": 320,
+  "new_stored": 41,
+  "store_total": 2801,
+  "after_dedupe": 210,
+  "noise_count": 12,
+  "heat_signal_count": 123,
+  "heat_hit_count": 72,
+  "out_of_window_count": 2,
   "count": 10,
   "noise": [
+    {
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom"
+    },
+    {
+      "title": "Who is Ola Znad? Meet the architect Yasmeen Lari says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20"
+    },
     {
       "title": "Bukhara Biennial’s 2027 Theme and EAST Architecture Studio’s Lee Observatory in Beirut: This Week’s Review",
       "source": "ArchDaily",
@@ -131,57 +145,38 @@
       "title": "This week the highly anticipated London Museum opened",
       "source": "Dezeen",
       "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week"
-    },
-    {
-      "title": "Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler"
-    },
-    {
-      "title": "振石会议中心景观设计，桐乡 / NCD玖鹿设计",
-      "source": "谷德设计网",
-      "url": "https://www.gooood.cn/zhenshi-conference-center-landscape-design-by-ncd-studio.htm"
-    },
-    {
-      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom"
     }
   ],
   "items": [
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "凌家滩遗址博物馆，马鞍山 / gad杰地设计",
-      "url": "https://www.gooood.cn/lingjiatan-archaeological-site-museum-by-gad.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-lingjiatan-06-k10-472x303.jpg",
-      "summary": "建筑  土层的记忆 2026.12.01 收藏 分享",
-      "published_at": "2026-12-01T09:02:37+08:00",
-      "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-04T20:03:56+08:00",
-      "meta": {
-        "area": "10,800 m²",
-        "year": "2020",
-        "photographer": "奥观建筑视觉AOGVISION"
-      },
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Dezeen launches 20x20 project to identify the architects and designers to watch over the next 20 years",
+      "url": "https://www.dezeen.com/2026/11/17/dezeen-20x20-birthday",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/11/20x20-series-dezeen_dezeen_2364_col_0-1024x1024.jpg",
+      "summary": "Today is Dezeen's 20th birthday, and to celebrate we launch our 20x20 project in partnership with Kohler. For the series we've asked 20 architects and designers who have had a major impact over the past 20 years to each select an architect or designer that they believe will have the biggest impact over the next 20 years. Called 20x20, the project aims to celebrate the past 20 years of Dezeen while",
+      "published_at": "2026-11-17T20:26:29+08:00",
+      "first_seen": "2026-11-18T11:33:00+08:00",
+      "last_seen": "2026-11-24T15:37:32+08:00",
+      "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 4 名 · 阅读 2055 次"
+        "Dezeen 热门榜 第 1 名",
+        "Dezeen 首页第 23 位"
       ],
-      "views": 2055,
-      "heat_rank": 4,
-      "is_project": true,
-      "btype": "文化",
-      "region": "马鞍山",
+      "heat_rank": 1,
+      "is_project": false,
+      "btype": null,
+      "region": null,
       "city": "",
-      "architect": "gad杰地设计",
-      "heat_score": 30.4,
-      "quality_score": 39.4,
-      "score": 69.8,
+      "architect": "",
+      "heat_score": 36.3,
+      "quality_score": 18.6,
+      "score": 54.9,
       "reasons": [
-        "热度 30.4：谷德 7 天最热 第 4 名 · 阅读 2055 次→30.4",
-        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「马鞍山」+3；封面图+2"
+        "热度 36.3：Dezeen 热门榜 第 1 名、Dezeen 首页第 23 位→36.3",
+        "质量 18.6：站点权重0.95→7.6；知名事务所+6；封面图+2"
       ],
       "rank": 1
     },
@@ -189,34 +184,31 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "四川天府新区教师共享中心附属学校，成都 / 中国建筑西南设计研究院有限公司",
-      "url": "https://www.gooood.cn/affiliated-school-of-tianfu-new-area-teacher-sharing-center.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-vu5-472x303.png",
-      "summary": "建筑  以川西林盘为灵感，打造融入社区的公园式校园 2026.11.30 收藏 分享",
-      "published_at": "2026-11-30T10:21:03+08:00",
-      "first_seen": "2026-11-30T11:16:25+08:00",
-      "last_seen": "2026-12-04T20:03:56+08:00",
-      "meta": {
-        "year": "2025",
-        "photographer": "浅深摄影"
-      },
+      "title": "北京地坛公园13号中庭 / 源树景观",
+      "url": "https://www.gooood.cn/no-13-courtyard-ditan-park-beijing-by-r-land.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/ditan13-cover-472x303.jpg",
+      "summary": "建筑  以林与水营造城市清凉绿洲 2026.11.30 收藏 分享",
+      "published_at": "2026-11-30T16:34:31+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
+      "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1878 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1561 次"
       ],
-      "views": 1878,
-      "heat_rank": 7,
+      "views": 1561,
+      "heat_rank": 9,
       "is_project": true,
-      "btype": "教育",
-      "region": "成都",
+      "btype": "景观",
+      "region": "北京",
       "city": "",
-      "architect": "",
-      "heat_score": 27.8,
+      "architect": "源树景观",
+      "heat_score": 26.3,
       "quality_score": 33.4,
-      "score": 61.2,
+      "score": 59.7,
       "reasons": [
-        "热度 27.8：谷德 7 天最热 第 7 名 · 阅读 1878 次→27.8",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「成都」+3；封面图+2"
+        "热度 26.3：谷德 7 天最热 第 9 名 · 阅读 1561 次→26.3",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「北京」+3；封面图+2"
       ],
       "rank": 2
     },
@@ -224,70 +216,79 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "PRISMA新嘉中心屋顶景观，上海 / 柯路建筑 CLOU architects",
-      "url": "https://www.gooood.cn/prisma-xinjia-sky-garden-by-clou-architects.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/tree-472x303.jpg",
-      "summary": "景观  上海屋顶商街 2026.12.02 收藏 分享",
-      "published_at": "2026-12-02T16:49:44+08:00",
+      "title": "没有名字的酒吧，上海 / 泛域设计",
+      "url": "https://www.gooood.cn/a-bar-has-no-name-by-fununit-design-more.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/798-472x303.jpg",
+      "summary": "建筑  关于“存在与投射”的哲学剧场，一场关于“真实的虚影”的完形游戏 2026.12.02 收藏 分享",
+      "published_at": "2026-12-02T16:43:30+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-04T20:03:56+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
       "meta": {
-        "year": "2026",
-        "brands": [
-          "Paneltek"
-        ]
+        "year": "2025"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1697 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1519 次"
       ],
-      "views": 1697,
-      "heat_rank": 10,
+      "views": 1519,
+      "heat_rank": 11,
       "is_project": true,
-      "btype": "景观",
+      "btype": null,
       "region": "上海",
       "city": "",
-      "architect": "柯路建筑 CLOU architects",
-      "heat_score": 25.1,
-      "quality_score": 33.4,
-      "score": 58.5,
+      "architect": "泛域设计",
+      "heat_score": 25.6,
+      "quality_score": 30.4,
+      "score": 56.0,
       "reasons": [
-        "热度 25.1：谷德 7 天最热 第 10 名 · 阅读 1697 次→25.1",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
+        "热度 25.6：谷德 7 天最热 第 11 名 · 阅读 1519 次→25.6",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「上海」+3；封面图+2"
       ],
       "rank": 3
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "维尔纽斯Business Stadium商业中心，立陶宛 / ZHA",
-      "url": "https://www.gooood.cn/vilnius-business-stadium-by-zha.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/11/vilnius-business-stadium-cover-472x303.jpg",
-      "summary": "建筑  以层叠曲线连接城市公共空间 2026.12.01 收藏 分享",
-      "published_at": "2026-12-01T10:19:52+08:00",
-      "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-04T20:03:56+08:00",
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Memel City / arches",
+      "url": "https://www.archdaily.com/1189714/memel-city-arches",
+      "cover": "https://images.adsttc.com/media/images/6b11/913a/1c13/4b00/01b8/7743/newsletter/4.jpg?1796313477",
+      "summary": "December 04 © ®Norbert Tukaj + 33 Residential Architecture , Housing • Klaipėda, Lithuania Architects: arches Area Area of this architecture project Area: 13793 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Ruukki , ABC-Keramik, H & R Berentelg GmbH & Co. KG , Alucobond , Ejot Baltic , Hormann , +",
+      "published_at": "2026-12-04T23:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
       "meta": {
-        "area": "6,100 m²"
+        "photographer": "®Norbert Tukaj",
+        "image_count": 33,
+        "city": "Klaipėda",
+        "country": "Lithuania",
+        "architect": "arches",
+        "area": "13793 m²",
+        "year": "2026",
+        "brands": [
+          "Ruukki",
+          "ABC-Keramik",
+          "H & R Berentelg GmbH & Co. KG",
+          "Alucobond",
+          "Ejot Baltic",
+          "Hormann"
+        ]
       },
-      "strong_heat": true,
+      "strong_heat": false,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1569 次"
+        "ArchDaily 首页第 6 位"
       ],
-      "views": 1569,
-      "heat_rank": 12,
       "is_project": true,
-      "btype": "商业",
-      "region": "立陶宛",
-      "city": "",
-      "architect": "ZHA",
-      "heat_score": 23.2,
-      "quality_score": 33.4,
-      "score": 56.6,
+      "btype": "住宅",
+      "region": "Lithuania",
+      "city": "Klaipėda",
+      "architect": "arches",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
       "reasons": [
-        "热度 23.2：谷德 7 天最热 第 12 名 · 阅读 1569 次→23.2",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「立陶宛」+3；封面图+2"
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集33张+8；类型「住宅」+3；地域「Lithuania」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
@@ -295,10 +296,136 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Preñada House / FORarquitectura / FORarquitectura",
-      "url": "https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura",
+      "title": "House in Process / SOMAA",
+      "url": "https://www.archdaily.com/1189204/house-in-process-somaa",
+      "cover": "https://images.adsttc.com/media/images/6b06/9dde/94d7/ea00/019d/0b52/newsletter/ZB785-40.jpg?1795595782",
+      "summary": "December 04 © zooey braun FOTOGRAFIE + 14 Houses , Refurbishment • Ludwigsburg, Germany Architects: SOMAA Area Area of this architecture project Area: 785 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: VELUX Group , Bottone , Jan Kath , KLAFS , Modular Lighting Instruments , +1 Viabizzuno -1 https:",
+      "published_at": "2026-12-04T19:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
+      "meta": {
+        "photographer": "zooey braun FOTOGRAFIE",
+        "image_count": 14,
+        "city": "Ludwigsburg",
+        "country": "Germany",
+        "architect": "SOMAA",
+        "area": "785 m²",
+        "year": "2025",
+        "brands": [
+          "VELUX Group",
+          "Bottone",
+          "Jan Kath",
+          "KLAFS",
+          "Modular Lighting Instruments",
+          "+1 Viabizzuno -1"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "德国",
+      "city": "Ludwigsburg",
+      "architect": "SOMAA",
+      "heat_score": 11.0,
+      "quality_score": 40.0,
+      "score": 51.0,
+      "reasons": [
+        "热度 11.0：ArchDaily 首页第 13 位→11.0",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「住宅」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Al Fahidi Fort Museum / TheLoveTriangle + ATELIER BRÜCKNER",
+      "url": "https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b10/3fb5/85f0/4701/8a3d/c35c/slideshow/al-fahidi-fort-museum-thelovetriangle_1.jpg?1796227028&format=webp&width=640&height=580",
+      "summary": "December 04 Courtesy of Dubai Culture & Arts Authority + 13 Museums & Exhibit • Dubai, United Arab Emirates Architects: ATELIER BRÜCKNER , TheLoveTriangle Area Area of this architecture project Area: 6000 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner Miwa Negoro Read more »",
+      "published_at": "2026-12-04T20:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
+      "meta": {
+        "city": "Dubai",
+        "country": "United",
+        "architect": "ATELIER BRÜCKNER , TheLoveTriangle",
+        "area": "6000 m²",
+        "year": "2026",
+        "image_count": 4
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "United",
+      "city": "Dubai",
+      "architect": "ATELIER BRÜCKNER , TheLoveTriangle",
+      "heat_score": 14.7,
+      "quality_score": 36.0,
+      "score": 50.7,
+      "reasons": [
+        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「United」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "温采之家（Onchae House） / Patio Livity",
+      "url": "https://www.archdaily.cn/zh/1189553/wen-cai-zhi-jia-onchae-house-patio-livity",
+      "cover": "https://images.adsttc.com/media/images/6b0e/e14f/3a16/4b00/0109/3db1/newsletter/1.jpg?1796137351",
+      "summary": "十二月 04 © KIE + 27 • Bandung, 印度尼西亚 建筑师: Patio Livity 面积 该建筑项目的领域 面积: 670 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Tostem https://www.archdaily.cn/zh/1189553/wen-cai-zhi-jia-onchae-house-patio-livity Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-04T16:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
+      "alt_url": "https://www.archdaily.com/1189535/onchae-house-patio-livity",
+      "bilingual": true,
+      "meta": {
+        "photographer": "KIE",
+        "image_count": 27,
+        "city": "Bandung",
+        "country": "印度尼西亚",
+        "architect": "Patio Livity",
+        "area": "670 m²",
+        "year": "2025",
+        "brands": [
+          "Tostem"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "印度尼西亚",
+      "city": "Bandung",
+      "architect": "Patio Livity",
+      "heat_score": 8.6,
+      "quality_score": 40.0,
+      "score": 48.6,
+      "reasons": [
+        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集27张+8；类型「住宅」+3；地域「印度尼西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily中国",
+      "weight": 0.88,
+      "lang": "zh",
+      "title": "孕育之屋 / FORarquitectura / FORarquitectura",
+      "url": "https://www.archdaily.cn/zh/1189492/yun-yu-zhi-wu-forarquitectura-forarquitectura",
       "cover": "https://images.adsttc.com/media/images/6afd/b93a/eabd/2a00/0193/1d4f/newsletter/JL250613FORARQ-CASAPREN_ADA-31.jpg?1795012939",
-      "summary": "December 01 © Juanca Lagares + 25 Apartment Interiors • Málaga, Spain Architects: FORarquitectura Area Area of this architecture project Area: 89 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Flos https://www.archdaily.com/1189491/prenada-house-forarquitectura-forarquitectura Valentina Díaz Read m",
+      "summary": "十二月 01 © Juanca Lagares + 25 • Málaga, 西班牙 建筑师: FORarquitectura 面积 该建筑项目的领域 面积: 89 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Flos https://www.archdaily.cn/zh/1189492/yun-yu-zhi-wu-forarquitectura-forarquitectura Valentina Díaz 阅读更多 »",
       "published_at": "2026-12-01T08:00:00+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
       "last_seen": "2026-12-01T21:04:16+08:00",
@@ -306,7 +433,7 @@
         "photographer": "Juanca Lagares",
         "image_count": 25,
         "city": "Málaga",
-        "country": "Spain",
+        "country": "西班牙",
         "architect": "FORarquitectura",
         "area": "89 m²",
         "year": "2025",
@@ -317,201 +444,78 @@
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": "住宅",
+      "btype": null,
       "region": "西班牙",
       "city": "Málaga",
       "architect": "FORarquitectura",
-      "heat_score": 7.5,
-      "quality_score": 40.0,
-      "score": 47.5,
-      "reasons": [
-        "热度 7.5：2 家媒体报道+7.5",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2；含材料厂家+1"
-      ],
-      "rank": 5
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "zh",
-      "title": "树之屋（House AROUND a Tree） / PL.Architekci",
-      "url": "https://www.archdaily.cn/zh/1189627/shu-zhi-wu-house-around-a-tree-prchitekci",
-      "cover": "https://images.adsttc.com/media/images/6b0e/cc60/3a16/4b00/0109/3ce2/newsletter/Modern_minimalist_concrete_house_around_tree_plarchitekci___11_.jpg?1796132002",
-      "summary": "十二月 03 © Tom Kurek + 28 • Poznań, 波兰 建筑师: PL.Architekci 面积 该建筑项目的领域 面积: 355 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Focus , Sto , Arco , Vipp https://www.archdaily.cn/zh/1189627/shu-zhi-wu-house-around-a-tree-prchitekci Nina Vuga 阅读更多 »",
-      "published_at": "2026-12-03T19:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "alt_url": "https://www.archdaily.com/1189518/house-around-a-tree-prchitekci",
-      "bilingual": true,
-      "meta": {
-        "photographer": "Tom Kurek",
-        "image_count": 28,
-        "city": "Poznań",
-        "country": "波兰",
-        "architect": "PL.Architekci",
-        "area": "355 m²",
-        "year": "2025",
-        "brands": [
-          "Focus",
-          "Sto",
-          "Arco",
-          "Vipp"
-        ]
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "波兰",
-      "city": "Poznań",
-      "architect": "PL.Architekci",
-      "heat_score": 4.0,
-      "quality_score": 40.0,
-      "score": 44.0,
-      "reasons": [
-        "热度 4.0：中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；类型「住宅」+3；地域「波兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
-      ],
-      "rank": 6
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "zh",
-      "title": "龙野之住宅 / Akio Isshiki Architects",
-      "url": "https://www.archdaily.cn/zh/1189641/long-ye-zhi-zhu-zhai-akio-isshiki-architects",
-      "cover": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/medium_jpg/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
-      "summary": "十二月 03 © Benjamin Hosking + 29 • Tatsuno, 日本 建筑师: Akio Isshiki Architects 面积 该建筑项目的领域 面积: 144 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189641/long-ye-zhi-zhu-zhai-akio-isshiki-architects Miwa Negoro 阅读更多 »",
-      "published_at": "2026-12-03T16:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "alt_url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
-      "bilingual": true,
-      "meta": {
-        "photographer": "Benjamin Hosking",
-        "image_count": 29,
-        "city": "Tatsuno",
-        "country": "日本",
-        "architect": "Akio Isshiki Architects",
-        "area": "144 m²",
-        "year": "2026"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "日本",
-      "city": "Tatsuno",
-      "architect": "Akio Isshiki Architects",
-      "heat_score": 4.0,
-      "quality_score": 40.0,
-      "score": 44.0,
-      "reasons": [
-        "热度 4.0：中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2"
-      ],
-      "rank": 7
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "zh",
-      "title": "台地花园住宅 / Spaces Architects@ka",
-      "url": "https://www.archdaily.cn/zh/1189633/tai-di-hua-yuan-zhu-zhai-spaces-architects-at-ka",
-      "cover": "https://images.adsttc.com/media/images/6b0e/e8d7/3a16/4b00/0109/3ecf/newsletter/46._Aerial_View_of_Front_Elevation.jpg?1796139394",
-      "summary": "十二月 03 © Bharat Aggarwal + 25 • Kochi, 印度 建筑师: Spaces Architects@ka 面积 该建筑项目的领域 面积: 35000 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189633/tai-di-hua-yuan-zhu-zhai-spaces-architects-at-ka Miwa Negoro 阅读更多 »",
-      "published_at": "2026-12-03T15:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "alt_url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
-      "bilingual": true,
-      "meta": {
-        "photographer": "Bharat Aggarwal",
-        "image_count": 25,
-        "city": "Kochi",
-        "country": "印度",
-        "architect": "Spaces Architects@ka",
-        "year": "2026"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "印度",
-      "city": "Kochi",
-      "architect": "Spaces Architects@ka",
-      "heat_score": 4.0,
-      "quality_score": 40.0,
-      "score": 44.0,
-      "reasons": [
-        "热度 4.0：中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「印度」+3；封面图+2"
-      ],
-      "rank": 8
-    },
-    {
-      "source": "ArchDaily中国",
-      "weight": 0.88,
-      "lang": "zh",
-      "title": "Mareas 住宅 / K10 Studio",
-      "url": "https://www.archdaily.cn/zh/1189661/mareas-zhu-zhai-k10-studio",
-      "cover": "https://images.adsttc.com/media/images/6b10/4d1f/c1e6/c900/01d6/3dae/newsletter/Mareas_1-K10-Aicon-Hacienda_Pinilla_AlvaroFonseca_DepthLens-22.jpg?1796230588",
-      "summary": "十二月 02 © Alvaro Fonseca – Depth Lens + 27 • Tamarindo, 哥斯达黎加 建筑师: K10 Studio 面积 该建筑项目的领域 面积: 3500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189661/mareas-zhu-zhai-k10-studio Valentina Díaz 阅读更多 »",
-      "published_at": "2026-12-03T04:00:00+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T06:51:22+08:00",
-      "meta": {
-        "photographer": "Alvaro Fonseca – Depth Lens",
-        "image_count": 27,
-        "city": "Tamarindo",
-        "country": "哥斯达黎加",
-        "architect": "K10 Studio",
-        "area": "3500 m²",
-        "year": "2026"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "哥斯达黎加",
-      "city": "Tamarindo",
-      "architect": "K10 Studio",
       "heat_score": 0.0,
       "quality_score": 40.0,
       "score": 40.0,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 40.0：建成项目格式+18；站点权重0.88→7.0；图集27张+8；类型「住宅」+3；地域「哥斯达黎加」+3；封面图+2；含面积数据+2"
+        "质量 40.0：建成项目格式+18；站点权重0.88→7.0；图集25张+8；地域「西班牙」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
-      "source": "有方空间",
-      "weight": 0.8,
+      "source": "谷德设计网",
+      "weight": 0.92,
       "lang": "zh",
-      "title": "武汉麓洲生态城花园驿站，螺旋的绿意 / RAD+ar",
-      "url": "https://www.archiposition.com/items/d2282a2512",
-      "cover": "https://image.archiposition.com/2026/12/71796296974.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "建筑呈圆形，结合绿植向外悬挑延伸，实现景观内外一体，360度视觉连通。",
-      "published_at": "2026-12-03T19:40:15+08:00",
-      "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-04T20:03:56+08:00",
+      "title": "《Task Eternal 永恒任务》展览，澳大利亚 / OPEN建筑事务所",
+      "url": "https://www.gooood.cn/task-eternal-by-open-architecture.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/task-eternal-cover-472x303.jpg",
+      "summary": "建筑  “博物馆中的博物馆” 2026.12.02 收藏 分享",
+      "published_at": "2026-12-02T15:03:20+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
       "meta": {
-        "area": "40000 m²"
+        "area": "2,800 m²",
+        "year": "2026",
+        "photographer": "Katherine Lu（除单独标注外）"
       },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": "景观",
-      "region": "螺旋的绿意",
+      "btype": "文化",
+      "region": "澳大利亚",
       "city": "",
-      "architect": "RAD+ar",
+      "architect": "OPEN建筑事务所",
       "heat_score": 0.0,
-      "quality_score": 32.4,
-      "score": 32.4,
+      "quality_score": 39.4,
+      "score": 39.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；地域「螺旋的绿意」+3；封面图+2"
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「澳大利亚」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Steel columns and Japanese cedar form two-tone home in Gifu",
+      "url": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2-1024x1024.jpg",
+      "summary": "Architects Shota Koga and Nobuyasu Hattori have designed Awai no Ya, a timber home in central Japan with a two-toned facade and an open-plan interior surrounded by raised platforms. The striking home is positioned at the edge of a residential neighbourhood on a corner site close to woodland. Awai no Ya has a two-tone facade Drawings and exterior photographs This location in Mitake, Gifu, influence",
+      "published_at": "2026-12-04T19:30:00+08:00",
+      "first_seen": "2026-12-04T20:03:56+08:00",
+      "last_seen": "2026-12-05T11:30:16+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Gifu",
+      "city": "",
+      "architect": "",
+      "heat_score": 12.7,
+      "quality_score": 24.6,
+      "score": 37.3,
+      "reasons": [
+        "热度 12.7：Dezeen 首页第 6 位→12.7",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「住宅」+3；地域「Gifu」+3；封面图+2"
       ],
       "rank": 10
     }
