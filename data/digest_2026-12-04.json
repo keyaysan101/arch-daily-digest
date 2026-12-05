@@ -3,7 +3,7 @@
   "window_start": "2026-11-28",
   "window_end": "2026-12-04",
   "window_days": 7,
-  "generated_at": "2026-12-05T11:30:26+08:00",
+  "generated_at": "2026-12-05T13:13:52+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 320,
-  "new_stored": 41,
-  "store_total": 2801,
+  "new_stored": 2,
+  "store_total": 2803,
   "after_dedupe": 210,
   "noise_count": 12,
   "heat_signal_count": 123,
-  "heat_hit_count": 72,
+  "heat_hit_count": 70,
   "out_of_window_count": 2,
   "count": 10,
   "noise": [
@@ -190,24 +190,24 @@
       "summary": "建筑  以林与水营造城市清凉绿洲 2026.11.30 收藏 分享",
       "published_at": "2026-11-30T16:34:31+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1561 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1563 次"
       ],
-      "views": 1561,
+      "views": 1563,
       "heat_rank": 9,
       "is_project": true,
       "btype": "景观",
       "region": "北京",
       "city": "",
       "architect": "源树景观",
-      "heat_score": 26.3,
+      "heat_score": 26.2,
       "quality_score": 33.4,
-      "score": 59.7,
+      "score": 59.6,
       "reasons": [
-        "热度 26.3：谷德 7 天最热 第 9 名 · 阅读 1561 次→26.3",
+        "热度 26.2：谷德 7 天最热 第 9 名 · 阅读 1563 次→26.2",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「北京」+3；封面图+2"
       ],
       "rank": 2
@@ -222,26 +222,26 @@
       "summary": "建筑  关于“存在与投射”的哲学剧场，一场关于“真实的虚影”的完形游戏 2026.12.02 收藏 分享",
       "published_at": "2026-12-02T16:43:30+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {
         "year": "2025"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1519 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1532 次"
       ],
-      "views": 1519,
+      "views": 1532,
       "heat_rank": 11,
       "is_project": true,
       "btype": null,
       "region": "上海",
       "city": "",
       "architect": "泛域设计",
-      "heat_score": 25.6,
+      "heat_score": 25.7,
       "quality_score": 30.4,
-      "score": 56.0,
+      "score": 56.1,
       "reasons": [
-        "热度 25.6：谷德 7 天最热 第 11 名 · 阅读 1519 次→25.6",
+        "热度 25.7：谷德 7 天最热 第 11 名 · 阅读 1532 次→25.7",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「上海」+3；封面图+2"
       ],
       "rank": 3
@@ -256,7 +256,7 @@
       "summary": "December 04 © ®Norbert Tukaj + 33 Residential Architecture , Housing • Klaipėda, Lithuania Architects: arches Area Area of this architecture project Area: 13793 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Ruukki , ABC-Keramik, H & R Berentelg GmbH & Co. KG , Alucobond , Ejot Baltic , Hormann , +",
       "published_at": "2026-12-04T23:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {
         "photographer": "®Norbert Tukaj",
         "image_count": 33,
@@ -276,18 +276,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 6 位"
+        "ArchDaily 首页第 7 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "Lithuania",
       "city": "Klaipėda",
       "architect": "arches",
-      "heat_score": 17.4,
+      "heat_score": 16.5,
       "quality_score": 40.0,
-      "score": 57.4,
+      "score": 56.5,
       "reasons": [
-        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "热度 16.5：ArchDaily 首页第 7 位→16.5",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集33张+8；类型「住宅」+3；地域「Lithuania」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
@@ -302,7 +302,7 @@
       "summary": "December 04 © zooey braun FOTOGRAFIE + 14 Houses , Refurbishment • Ludwigsburg, Germany Architects: SOMAA Area Area of this architecture project Area: 785 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: VELUX Group , Bottone , Jan Kath , KLAFS , Modular Lighting Instruments , +1 Viabizzuno -1 https:",
       "published_at": "2026-12-04T19:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {
         "photographer": "zooey braun FOTOGRAFIE",
         "image_count": 14,
@@ -322,18 +322,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 13 位"
+        "ArchDaily 首页第 14 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "德国",
       "city": "Ludwigsburg",
       "architect": "SOMAA",
-      "heat_score": 11.0,
+      "heat_score": 10.1,
       "quality_score": 40.0,
-      "score": 51.0,
+      "score": 50.1,
       "reasons": [
-        "热度 11.0：ArchDaily 首页第 13 位→11.0",
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「住宅」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
@@ -348,7 +348,7 @@
       "summary": "December 04 Courtesy of Dubai Culture & Arts Authority + 13 Museums & Exhibit • Dubai, United Arab Emirates Architects: ATELIER BRÜCKNER , TheLoveTriangle Area Area of this architecture project Area: 6000 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner Miwa Negoro Read more »",
       "published_at": "2026-12-04T20:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {
         "city": "Dubai",
         "country": "United",
@@ -359,18 +359,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 9 位"
+        "ArchDaily 首页第 10 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "United",
       "city": "Dubai",
       "architect": "ATELIER BRÜCKNER , TheLoveTriangle",
-      "heat_score": 14.7,
+      "heat_score": 13.8,
       "quality_score": 36.0,
-      "score": 50.7,
+      "score": 49.8,
       "reasons": [
-        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
         "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「文化」+3；地域「United」+3；封面图+2；含面积数据+2"
       ],
       "rank": 6
@@ -385,7 +385,7 @@
       "summary": "十二月 04 © KIE + 27 • Bandung, 印度尼西亚 建筑师: Patio Livity 面积 该建筑项目的领域 面积: 670 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Tostem https://www.archdaily.cn/zh/1189553/wen-cai-zhi-jia-onchae-house-patio-livity Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-04T16:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "alt_url": "https://www.archdaily.com/1189535/onchae-house-patio-livity",
       "bilingual": true,
       "meta": {
@@ -402,18 +402,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 14 位"
+        "ArchDaily中国 首页第 15 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "印度尼西亚",
       "city": "Bandung",
       "architect": "Patio Livity",
-      "heat_score": 8.6,
+      "heat_score": 8.2,
       "quality_score": 40.0,
-      "score": 48.6,
+      "score": 48.2,
       "reasons": [
-        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集27张+8；类型「住宅」+3；地域「印度尼西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 7
@@ -467,7 +467,7 @@
       "summary": "建筑  “博物馆中的博物馆” 2026.12.02 收藏 分享",
       "published_at": "2026-12-02T15:03:20+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {
         "area": "2,800 m²",
         "year": "2026",
@@ -499,7 +499,7 @@
       "summary": "Architects Shota Koga and Nobuyasu Hattori have designed Awai no Ya, a timber home in central Japan with a two-toned facade and an open-plan interior surrounded by raised platforms. The striking home is positioned at the edge of a residential neighbourhood on a corner site close to woodland. Awai no Ya has a two-tone facade Drawings and exterior photographs This location in Mitake, Gifu, influence",
       "published_at": "2026-12-04T19:30:00+08:00",
       "first_seen": "2026-12-04T20:03:56+08:00",
-      "last_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-05T13:13:46+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
