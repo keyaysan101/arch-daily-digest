@@ -3,7 +3,7 @@
   "window_start": "2026-11-29",
   "window_end": "2026-12-05",
   "window_days": 7,
-  "generated_at": "2026-12-06T11:07:41+08:00",
+  "generated_at": "2026-12-06T12:52:55+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,7 +77,7 @@
     }
   ],
   "candidate_count": 318,
-  "new_stored": 22,
+  "new_stored": 0,
   "store_total": 2825,
   "after_dedupe": 201,
   "noise_count": 13,
@@ -163,13 +163,13 @@
       "summary": "景观  设计退后一步，山就上前一步 2026.11.27 收藏 分享",
       "published_at": "2026-11-27T16:56:35+08:00",
       "first_seen": "2026-11-28T11:48:53+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 1 名 · 阅读 2454 次"
+        "谷德 7 天最热 第 1 名 · 阅读 2462 次"
       ],
-      "views": 2454,
+      "views": 2462,
       "heat_rank": 1,
       "is_project": true,
       "btype": "酒店",
@@ -180,7 +180,7 @@
       "quality_score": 33.4,
       "score": 78.4,
       "reasons": [
-        "热度 45.0：谷德 7 天最热 第 1 名 · 阅读 2454 次→45.0",
+        "热度 45.0：谷德 7 天最热 第 1 名 · 阅读 2462 次→45.0",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「四川」+3；封面图+2"
       ],
       "rank": 1
@@ -195,7 +195,7 @@
       "summary": "建筑  聚能成环 2026.12.04 收藏 分享",
       "published_at": "2026-12-04T10:34:07+08:00",
       "first_seen": "2026-12-04T18:58:57+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {
         "area": "63540.40 m²",
         "photographer": "奥观建筑视觉AOGVISION / 阿刁",
@@ -206,20 +206,20 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1571 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1581 次"
       ],
-      "views": 1571,
+      "views": 1581,
       "heat_rank": 11,
       "is_project": true,
       "btype": "景观",
       "region": "金华",
       "city": "",
       "architect": "筑境设计",
-      "heat_score": 28.8,
+      "heat_score": 28.9,
       "quality_score": 33.4,
-      "score": 62.2,
+      "score": 62.3,
       "reasons": [
-        "热度 28.8：谷德 7 天最热 第 11 名 · 阅读 1571 次→28.8",
+        "热度 28.9：谷德 7 天最热 第 11 名 · 阅读 1581 次→28.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「金华」+3；封面图+2"
       ],
       "rank": 2
@@ -234,27 +234,27 @@
       "summary": "建筑  湖畔叠院 2026.12.01 收藏 分享",
       "published_at": "2026-12-01T14:57:35+08:00",
       "first_seen": "2026-12-01T18:34:47+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {
         "area": "36000 m²",
         "year": "2024"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1431 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1437 次"
       ],
-      "views": 1431,
+      "views": 1437,
       "heat_rank": 12,
       "is_project": true,
       "btype": "教育",
       "region": "长沙",
       "city": "",
       "architect": "Perform普泛建筑",
-      "heat_score": 26.2,
+      "heat_score": 26.3,
       "quality_score": 33.4,
-      "score": 59.6,
+      "score": 59.7,
       "reasons": [
-        "热度 26.2：谷德 7 天最热 第 12 名 · 阅读 1431 次→26.2",
+        "热度 26.3：谷德 7 天最热 第 12 名 · 阅读 1437 次→26.3",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「长沙」+3；封面图+2"
       ],
       "rank": 3
@@ -269,7 +269,7 @@
       "summary": "December 05 Videos © Jim Stephenson + 13 Sports Architecture • Dulwich, United Kingdom Architects: Andy Matthews Studio Area Area of this architecture project Area: 250 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio Nina Vuga Read more »",
       "published_at": "2026-12-05T19:00:00+08:00",
       "first_seen": "2026-12-06T11:07:30+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {
         "photographer": "Jim Stephenson",
         "image_count": 13,
@@ -307,7 +307,7 @@
       "summary": "December 05 © Rasmus Hjortshøj + 41 swimming pool , Sauna , Cultural Center • Copenhagen, Denmark Architects: Kengo Kuma and Associates Area Area of this architecture project Area: 5700 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates Miwa Negoro Read more »",
       "published_at": "2026-12-05T13:00:00+08:00",
       "first_seen": "2026-12-05T13:13:46+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {
         "photographer": "Rasmus Hjortshøj",
         "image_count": 41,
@@ -345,7 +345,7 @@
       "summary": "十二月 05 © Nicolas Herrero - 建筑摄影 + 15 • Bahía Blanca, 阿根廷 建筑师: MARTORANA Arquitectura 面积 该建筑项目的领域 面积: 306 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189812/la-huella-zhu-zhai-martorana-arquitectura Valentina Díaz 阅读更多 »",
       "published_at": "2026-12-05T08:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "alt_url": "https://www.archdaily.com/1189810/la-huella-house-martorana-arquitectura",
       "bilingual": true,
       "meta": {
@@ -385,7 +385,7 @@
       "summary": "十二月 04 © Manuel Sá + 25 • Belo Horizonte, 巴西 建筑师: Pedro Haruf 面积 该建筑项目的领域 面积: 280 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: AllMad Portas e Pisos , Celite , Deca , Docol , Eliane Revestimentos , +6 Marmoraria Pyrâmide , Mica Azulejos Decorados , Portobello , Ruy Pisos , Strufaldi , TJM Madeiras de Demolição e Marcenaria -6 https://www.archdaily.cn/zh/1189580/sheng-ben-tuo-zhi-wu-pedro-haruf",
       "published_at": "2026-12-05T06:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "alt_url": "https://www.archdaily.com/1189579/sao-bento-house-pedro-haruf",
       "bilingual": true,
       "meta": {
@@ -433,7 +433,7 @@
       "summary": "inside miami’s colorful new grotto baths &nbsp; Grotto Baths opens to the public on December 7th, 2026, in Miami ’s Wynwood Arts District with a playful take on the communal bathhouse . Designed by Antoinette Marie Johnson, founder of creative agency Cohere and a founding partner of Grotto, together with Stokes Architecture + Design, the 7,500-square-foot space draws inspiration from Brazilian mod",
       "published_at": "2026-12-05T09:04:48+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
@@ -463,7 +463,7 @@
       "summary": "BIG to design rome church shaped by two intersecting crosses &nbsp; BIG (Bjarke Ingels Group) and b15a architettura win the competition to design Sant’Anselmo Church and Parish Center in Cecchignola, southern Rome, Italy . Developed with artist Andrea Mastrovito and engineering firm Manens, the 980-square-meter proposal reinterprets the traditional cross-shaped church through a timber roof structu",
       "published_at": "2026-12-04T23:00:54+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {
         "area": "980 m²"
       },
@@ -495,7 +495,7 @@
       "summary": "Design studio Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission during the city's art week . Called Out of This World – A Field of Conditions, the installation features six sculptures spread along the pedestrianised zone of the district, which is lined with numerous luxury shops, trees and plazas. Photographs The studio ",
       "published_at": "2026-12-05T02:00:00+08:00",
       "first_seen": "2026-12-05T11:30:16+08:00",
-      "last_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T12:52:50+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
