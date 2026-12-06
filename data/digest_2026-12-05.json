@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-05",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-05",
+  "window_days": 7,
+  "generated_at": "2026-12-06T11:07:41+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-04",
+      "newest": "2026-12-06",
+      "hit": 91,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-03",
+      "newest": "2026-12-06",
+      "hit": 88,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-11-27",
+      "newest": "2026-12-06",
+      "hit": 51,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-11-29",
+      "newest": "2026-12-06",
+      "hit": 50,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-04",
+      "newest": "2026-12-05",
+      "hit": 16,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 15,
+      "oldest": "2026-12-01",
+      "newest": "2026-12-04",
+      "hit": 20,
+      "stale_days": 1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-26",
+      "newest": "2026-12-03",
+      "hit": 2,
+      "stale_days": 2,
+      "stale": false
+    }
+  ],
+  "candidate_count": 318,
+  "new_stored": 22,
+  "store_total": 2825,
+  "after_dedupe": 201,
+  "noise_count": 13,
+  "heat_signal_count": 124,
+  "heat_hit_count": 73,
+  "out_of_window_count": 2,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Eight home interiors that embrace the mood of Aqua Splash",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook"
+    },
+    {
+      "title": "This week Pantone revealed its Colour of the Year",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week"
+    },
+    {
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom"
+    },
+    {
+      "title": "Who is Ola Znad? Meet the architect Yasmeen Lari says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20"
+    },
+    {
+      "title": "Bukhara Biennial’s 2027 Theme and EAST Architecture Studio’s Lee Observatory in Beirut: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189694/bukhara-biennials-2027-theme-and-east-architecture-studios-lee-observatory-in-beirut-this-weeks-review"
+    },
+    {
+      "title": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto"
+    },
+    {
+      "title": "\"My Solutions Are Not Polite:\" Liam Young on Architecture in the Age of Polycrisis in Louisiana Channel Interview",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview"
+    },
+    {
+      "title": "Dezeen Showroom New Releases newsletter includes lamp with magnetic bulbs",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026"
+    },
+    {
+      "title": "Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup"
+    },
+    {
+      "title": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong"
+    },
+    {
+      "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20"
+    },
+    {
+      "title": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "峨眉山悦榕庄酒店景观设计，四川 / GVL怡境国际集团",
+      "url": "https://www.gooood.cn/banyan-tree-mount-emei-landscape-design-by-gvl.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-cwb-472x303.jpg",
+      "summary": "景观  设计退后一步，山就上前一步 2026.11.27 收藏 分享",
+      "published_at": "2026-11-27T16:56:35+08:00",
+      "first_seen": "2026-11-28T11:48:53+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 1 名 · 阅读 2454 次"
+      ],
+      "views": 2454,
+      "heat_rank": 1,
+      "is_project": true,
+      "btype": "酒店",
+      "region": "四川",
+      "city": "",
+      "architect": "",
+      "heat_score": 45.0,
+      "quality_score": 33.4,
+      "score": 78.4,
+      "reasons": [
+        "热度 45.0：谷德 7 天最热 第 1 名 · 阅读 2454 次→45.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「四川」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "浙中新能源汽车城市广场，金华 / 筑境设计",
+      "url": "https://www.gooood.cn/central-zhejiang-new-energy-vehicle-city-plaza-by-cctn-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-rgp-472x303.jpg",
+      "summary": "建筑  聚能成环 2026.12.04 收藏 分享",
+      "published_at": "2026-12-04T10:34:07+08:00",
+      "first_seen": "2026-12-04T18:58:57+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {
+        "area": "63540.40 m²",
+        "photographer": "奥观建筑视觉AOGVISION / 阿刁",
+        "brands": [
+          "Aluminum Panel: Xinlongtai",
+          "Jiangxi"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1571 次"
+      ],
+      "views": 1571,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "景观",
+      "region": "金华",
+      "city": "",
+      "architect": "筑境设计",
+      "heat_score": 28.8,
+      "quality_score": 33.4,
+      "score": 62.2,
+      "reasons": [
+        "热度 28.8：谷德 7 天最热 第 11 名 · 阅读 1571 次→28.8",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「金华」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "长沙麓山国际松湖小学 / Perform普泛建筑",
+      "url": "https://www.gooood.cn/changsha-lushan-international-songhu-primary-school-by-perform-design-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/001-ffk-472x303.jpg",
+      "summary": "建筑  湖畔叠院 2026.12.01 收藏 分享",
+      "published_at": "2026-12-01T14:57:35+08:00",
+      "first_seen": "2026-12-01T18:34:47+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {
+        "area": "36000 m²",
+        "year": "2024"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1431 次"
+      ],
+      "views": 1431,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "教育",
+      "region": "长沙",
+      "city": "",
+      "architect": "Perform普泛建筑",
+      "heat_score": 26.2,
+      "quality_score": 33.4,
+      "score": 59.6,
+      "reasons": [
+        "热度 26.2：谷德 7 天最热 第 12 名 · 阅读 1431 次→26.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「长沙」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Community Cricket Pavilion / Andy Matthews Studio",
+      "url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio",
+      "cover": "https://images.adsttc.com/media/images/6ae3/273e/3271/8400/01d0/fb35/newsletter/SMCC_Dulwich_19___Jim_Stephenson.jpg?1793271657",
+      "summary": "December 05 Videos © Jim Stephenson + 13 Sports Architecture • Dulwich, United Kingdom Architects: Andy Matthews Studio Area Area of this architecture project Area: 250 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio Nina Vuga Read more »",
+      "published_at": "2026-12-05T19:00:00+08:00",
+      "first_seen": "2026-12-06T11:07:30+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {
+        "photographer": "Jim Stephenson",
+        "image_count": 13,
+        "city": "Dulwich",
+        "country": "United",
+        "architect": "Andy Matthews Studio",
+        "area": "250 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "体育",
+      "region": "United",
+      "city": "Dulwich",
+      "architect": "Andy Matthews Studio",
+      "heat_score": 11.9,
+      "quality_score": 40.0,
+      "score": 51.9,
+      "reasons": [
+        "热度 11.9：ArchDaily 首页第 12 位→11.9",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「体育」+3；地域「United」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "KAI - Water Culture House / Kengo Kuma and Associates",
+      "url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+      "cover": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/newsletter/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
+      "summary": "December 05 © Rasmus Hjortshøj + 41 swimming pool , Sauna , Cultural Center • Copenhagen, Denmark Architects: Kengo Kuma and Associates Area Area of this architecture project Area: 5700 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates Miwa Negoro Read more »",
+      "published_at": "2026-12-05T13:00:00+08:00",
+      "first_seen": "2026-12-05T13:13:46+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {
+        "photographer": "Rasmus Hjortshøj",
+        "image_count": 41,
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "architect": "Kengo Kuma and Associates",
+        "area": "5700 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "丹麦",
+      "city": "Copenhagen",
+      "architect": "Kengo Kuma and Associates",
+      "heat_score": 11.0,
+      "quality_score": 40.0,
+      "score": 51.0,
+      "reasons": [
+        "热度 11.0：ArchDaily 首页第 13 位→11.0",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；知名事务所+6；类型「住宅」+3；地域「丹麦」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "La Huella 住宅 / MARTORANA Arquitectura",
+      "url": "https://www.archdaily.cn/zh/1189812/la-huella-zhu-zhai-martorana-arquitectura",
+      "cover": "https://images.adsttc.com/media/images/6b11/eda9/1c13/4b00/01b8/7a21/newsletter/Copia_de_07.jpg?1796337131",
+      "summary": "十二月 05 © Nicolas Herrero - 建筑摄影 + 15 • Bahía Blanca, 阿根廷 建筑师: MARTORANA Arquitectura 面积 该建筑项目的领域 面积: 306 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189812/la-huella-zhu-zhai-martorana-arquitectura Valentina Díaz 阅读更多 »",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "alt_url": "https://www.archdaily.com/1189810/la-huella-house-martorana-arquitectura",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Nicolas Herrero - 建筑摄影",
+        "image_count": 15,
+        "city": "Bahía Blanca",
+        "country": "阿根廷",
+        "architect": "MARTORANA Arquitectura",
+        "area": "306 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 11 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "阿根廷",
+      "city": "Bahía Blanca",
+      "architect": "MARTORANA Arquitectura",
+      "heat_score": 9.8,
+      "quality_score": 40.0,
+      "score": 49.8,
+      "reasons": [
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「住宅」+3；地域「阿根廷」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "圣本托之屋 / Pedro Haruf",
+      "url": "https://www.archdaily.cn/zh/1189580/sheng-ben-tuo-zhi-wu-pedro-haruf",
+      "cover": "https://images.adsttc.com/media/images/6b0e/ff49/c1e6/c900/01d6/35ff/newsletter/_08A8191-Pano-Edit_copyright_manuel_sa.jpg?1796145759",
+      "summary": "十二月 04 © Manuel Sá + 25 • Belo Horizonte, 巴西 建筑师: Pedro Haruf 面积 该建筑项目的领域 面积: 280 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: AllMad Portas e Pisos , Celite , Deca , Docol , Eliane Revestimentos , +6 Marmoraria Pyrâmide , Mica Azulejos Decorados , Portobello , Ruy Pisos , Strufaldi , TJM Madeiras de Demolição e Marcenaria -6 https://www.archdaily.cn/zh/1189580/sheng-ben-tuo-zhi-wu-pedro-haruf",
+      "published_at": "2026-12-05T06:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "alt_url": "https://www.archdaily.com/1189579/sao-bento-house-pedro-haruf",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Manuel Sá",
+        "image_count": 25,
+        "city": "Belo Horizonte",
+        "country": "巴西",
+        "architect": "Pedro Haruf",
+        "area": "280 m²",
+        "year": "2025",
+        "brands": [
+          "AllMad Portas e Pisos",
+          "Celite",
+          "Deca",
+          "Docol",
+          "Eliane Revestimentos",
+          "+6 Marmoraria Pyrâmide"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "巴西",
+      "city": "Belo Horizonte",
+      "architect": "Pedro Haruf",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；知名事务所+6；地域「巴西」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood",
+      "url": "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/grotto-baths-bathhouse-wynwood-miami-designboom-700-500x400-22b08q85r224.jpg",
+      "summary": "inside miami’s colorful new grotto baths &nbsp; Grotto Baths opens to the public on December 7th, 2026, in Miami ’s Wynwood Arts District with a playful take on the communal bathhouse . Designed by Antoinette Marie Johnson, founder of creative agency Cohere and a founding partner of Grotto, together with Stokes Architecture + Design, the 7,500-square-foot space draws inspiration from Brazilian mod",
+      "published_at": "2026-12-05T09:04:48+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Miami",
+      "city": "",
+      "architect": "",
+      "heat_score": 11.0,
+      "quality_score": 23.6,
+      "score": 34.6,
+      "reasons": [
+        "热度 11.0：Designboom 首页第 3 位→11.0",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；地域「Miami」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "bjarke ingels group wins competition to design new sant’anselmo church in rome",
+      "url": "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura-designboom-700-500x400-22b08q85r450.jpg",
+      "summary": "BIG to design rome church shaped by two intersecting crosses &nbsp; BIG (Bjarke Ingels Group) and b15a architettura win the competition to design Sant’Anselmo Church and Parish Center in Cecchignola, southern Rome, Italy . Developed with artist Andrea Mastrovito and engineering firm Manens, the 980-square-meter proposal reinterprets the traditional cross-shaped church through a timber roof structu",
+      "published_at": "2026-12-04T23:00:54+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {
+        "area": "980 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 4 位"
+      ],
+      "is_project": false,
+      "btype": "宗教",
+      "region": "意大利",
+      "city": "",
+      "architect": "",
+      "heat_score": 10.5,
+      "quality_score": 23.6,
+      "score": 34.1,
+      "reasons": [
+        "热度 10.5：Designboom 首页第 4 位→10.5",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「宗教」+3；地域「意大利」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Objects of Common Interest places sculptural \"phenomena\" in Miami Design District",
+      "url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg",
+      "summary": "Design studio Objects of Common Interest has created a series of resin-and-stone public works for the yearly Miami Design District commission during the city's art week . Called Out of This World – A Field of Conditions, the installation features six sculptures spread along the pedestrianised zone of the district, which is lined with numerous luxury shops, trees and plazas. Photographs The studio ",
+      "published_at": "2026-12-05T02:00:00+08:00",
+      "first_seen": "2026-12-05T11:30:16+08:00",
+      "last_seen": "2026-12-06T11:07:30+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "商业",
+      "region": "Miami Design",
+      "city": "",
+      "architect": "",
+      "heat_score": 14.7,
+      "quality_score": 18.6,
+      "score": 33.3,
+      "reasons": [
+        "热度 14.7：Dezeen 首页第 3 位→14.7",
+        "质量 18.6：站点权重0.95→7.6；类型「商业」+3；地域「Miami Design」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

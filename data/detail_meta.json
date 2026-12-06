@@ -2221,5 +2221,46 @@
   "area": "2,800 m²",
   "year": "2026",
   "photographer": "Katherine Lu（除单独标注外）"
+ },
+ "https://www.gooood.cn/central-zhejiang-new-energy-vehicle-city-plaza-by-cctn-design.htm": {
+  "area": "63540.40 m²",
+  "photographer": "奥观建筑视觉AOGVISION / 阿刁",
+  "brands": [
+   "Aluminum Panel: Xinlongtai",
+   "Jiangxi"
+  ]
+ },
+ "https://www.gooood.cn/changsha-lushan-international-songhu-primary-school-by-perform-design-studio.htm": {
+  "area": "36000 m²",
+  "year": "2024"
+ },
+ "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio": {
+  "year": "2026",
+  "image_count": 21
+ },
+ "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates": {
+  "year": "2026",
+  "image_count": 49
+ },
+ "https://www.archdaily.cn/zh/1189812/la-huella-zhu-zhai-martorana-arquitectura": {
+  "year": "2025",
+  "image_count": 22
+ },
+ "https://www.archdaily.cn/zh/1189580/sheng-ben-tuo-zhi-wu-pedro-haruf": {
+  "year": "2025",
+  "photographer": "Manuel Sá",
+  "brands": [
+   "AllMad Portas e Pisos",
+   "Celite",
+   "Deca",
+   "Docol",
+   "Eliane Revestimentos",
+   "Marmoraria Pyrâmide"
+  ],
+  "image_count": 32
+ },
+ "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse": {},
+ "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura": {
+  "area": "980 m²"
  }
 }
