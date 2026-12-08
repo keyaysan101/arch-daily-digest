@@ -3,12 +3,12 @@
   "window_start": "2026-12-01",
   "window_end": "2026-12-07",
   "window_days": 7,
-  "generated_at": "2026-12-08T15:30:37+08:00",
+  "generated_at": "2026-12-08T17:02:05+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 64,
+      "total": 66,
       "oldest": "2026-11-05",
       "newest": "2026-12-08",
       "hit": 102,
@@ -18,7 +18,7 @@
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 63,
+      "total": 64,
       "oldest": "2026-11-04",
       "newest": "2026-12-08",
       "hit": 97,
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 341,
-  "new_stored": 69,
-  "store_total": 2926,
+  "new_stored": 7,
+  "store_total": 2933,
   "after_dedupe": 205,
   "noise_count": 15,
-  "heat_signal_count": 125,
-  "heat_hit_count": 68,
+  "heat_signal_count": 126,
+  "heat_hit_count": 63,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
@@ -173,27 +173,27 @@
       "summary": "建筑  千年古村中的一次空间重组 2026.12.04 收藏 分享",
       "published_at": "2026-12-04T14:58:49+08:00",
       "first_seen": "2026-12-04T18:58:57+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "area": "862 m²",
         "photographer": "此间建筑摄影（赵奕龙）"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 5 名 · 阅读 2192 次"
+        "谷德 7 天最热 第 5 名 · 阅读 2229 次"
       ],
-      "views": 2192,
+      "views": 2229,
       "heat_rank": 5,
       "is_project": true,
       "btype": "改造",
       "region": "绩溪",
       "city": "",
       "architect": "",
-      "heat_score": 38.2,
+      "heat_score": 38.3,
       "quality_score": 33.4,
-      "score": 71.6,
+      "score": 71.7,
       "reasons": [
-        "热度 38.2：谷德 7 天最热 第 5 名 · 阅读 2192 次→38.2",
+        "热度 38.3：谷德 7 天最热 第 5 名 · 阅读 2229 次→38.3",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「绩溪」+3；封面图+2"
       ],
       "rank": 1
@@ -208,27 +208,27 @@
       "summary": "建筑  为公园里的小咖啡馆披上一件冰裂纹瓷外套 2026.12.04 收藏 分享",
       "published_at": "2026-12-04T10:57:21+08:00",
       "first_seen": "2026-12-04T18:58:57+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "area": "20 m²",
         "photographer": "Daily建筑摄影｜刘国威"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1878 次"
+        "谷德 7 天最热 第 7 名 · 阅读 1915 次"
       ],
-      "views": 1878,
+      "views": 1915,
       "heat_rank": 7,
       "is_project": true,
       "btype": "景观",
       "region": "上海",
       "city": "",
       "architect": "Wutopia Lab",
-      "heat_score": 32.8,
+      "heat_score": 32.9,
       "quality_score": 33.4,
-      "score": 66.2,
+      "score": 66.3,
       "reasons": [
-        "热度 32.8：谷德 7 天最热 第 7 名 · 阅读 1878 次→32.8",
+        "热度 32.9：谷德 7 天最热 第 7 名 · 阅读 1915 次→32.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
       ],
       "rank": 2
@@ -243,26 +243,26 @@
       "summary": "建筑  秩序与游赏——校际共享驱动下的高密度岭南游园式校园 2026.12.04 收藏 分享",
       "published_at": "2026-12-04T09:15:01+08:00",
       "first_seen": "2026-12-04T18:58:57+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "year": "2021"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1837 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1870 次"
       ],
-      "views": 1837,
+      "views": 1870,
       "heat_rank": 9,
       "is_project": true,
       "btype": "教育",
       "region": "东莞",
       "city": "",
       "architect": "",
-      "heat_score": 32.0,
+      "heat_score": 32.2,
       "quality_score": 33.4,
-      "score": 65.4,
+      "score": 65.6,
       "reasons": [
-        "热度 32.0：谷德 7 天最热 第 9 名 · 阅读 1837 次→32.0",
+        "热度 32.2：谷德 7 天最热 第 9 名 · 阅读 1870 次→32.2",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「东莞」+3；封面图+2"
       ],
       "rank": 3
@@ -277,15 +277,15 @@
       "summary": "建筑  两个油罐，一片大海，一座新的灯塔 2026.12.03 收藏 分享",
       "published_at": "2026-12-03T12:04:58+08:00",
       "first_seen": "2026-12-04T05:26:38+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "year": "2026"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1628 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1651 次"
       ],
-      "views": 1628,
+      "views": 1651,
       "heat_rank": 10,
       "is_project": true,
       "btype": "景观",
@@ -296,7 +296,7 @@
       "quality_score": 33.4,
       "score": 61.8,
       "reasons": [
-        "热度 28.4：谷德 7 天最热 第 10 名 · 阅读 1628 次→28.4",
+        "热度 28.4：谷德 7 天最热 第 10 名 · 阅读 1651 次→28.4",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「温州」+3；封面图+2"
       ],
       "rank": 4
@@ -311,24 +311,24 @@
       "summary": "建筑  兼顾建筑保留与面积扩容，向空中叠加的校园更新 2026.12.02 收藏 分享",
       "published_at": "2026-12-02T10:45:27+08:00",
       "first_seen": "2026-12-03T01:21:02+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1623 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1631 次"
       ],
-      "views": 1623,
+      "views": 1631,
       "heat_rank": 11,
       "is_project": true,
       "btype": "教育",
       "region": "东京",
       "city": "",
       "architect": "日建设计",
-      "heat_score": 28.3,
+      "heat_score": 28.1,
       "quality_score": 33.4,
-      "score": 61.7,
+      "score": 61.5,
       "reasons": [
-        "热度 28.3：谷德 7 天最热 第 11 名 · 阅读 1623 次→28.3",
+        "热度 28.1：谷德 7 天最热 第 11 名 · 阅读 1631 次→28.1",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「东京」+3；封面图+2"
       ],
       "rank": 5
@@ -343,7 +343,7 @@
       "summary": "December 07 © Dave Watts + 14 Residential Architecture , Houses • Babcary, United Kingdom Architects: Charles Gillespie Architecture Area Area of this architecture project Area: 230 m² Year Completion year of this architecture project Year: 2023 https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture Nina Vuga Read more »",
       "published_at": "2026-12-07T23:00:00+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "photographer": "Dave Watts",
         "image_count": 14,
@@ -355,18 +355,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 9 位"
+        "ArchDaily 首页第 12 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "United",
       "city": "Babcary",
       "architect": "Charles Gillespie Architecture",
-      "heat_score": 14.7,
+      "heat_score": 11.9,
       "quality_score": 40.0,
-      "score": 54.7,
+      "score": 51.9,
       "reasons": [
-        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "热度 11.9：ArchDaily 首页第 12 位→11.9",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「住宅」+3；地域「United」+3；封面图+2；含面积数据+2"
       ],
       "rank": 6
@@ -381,7 +381,7 @@
       "summary": "十二月 07 © Iwan Baan + 20 • Memphis, 美国 建筑师: 赫尔佐格 & 德梅隆 , archimania 面积 该建筑项目的领域 面积: 123500 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189868/meng-fei-si-mei-zhu-guan-he-er-zuo-ge-and-de-mei-long-plus-archimania Nina Vuga 阅读更多 »",
       "published_at": "2026-12-07T20:00:00+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "alt_url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
       "bilingual": true,
       "meta": {
@@ -394,18 +394,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 13 位"
+        "ArchDaily中国 首页第 15 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "美国",
       "city": "Memphis",
       "architect": "赫尔佐格 & 德梅隆 , archimania",
-      "heat_score": 9.0,
+      "heat_score": 8.2,
       "quality_score": 40.0,
-      "score": 49.0,
+      "score": 48.2,
       "reasons": [
-        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「文化」+3；地域「美国」+3；封面图+2"
       ],
       "rank": 7
@@ -420,7 +420,7 @@
       "summary": "十二月 07 有音频 Yeonhoji 媒体艺术馆 / OMA / Chris van Duijn. 图片由 OMA 提供 OMA / 克里斯·凡·杜恩（Chris van Duijn）公布了莲湖池媒体艺术馆（Yeonhoji Media Art Gallery）的设计方案。这是一座规划于 韩国 大邱 一处前农业水库周边的全新媒体艺术场馆。该项目由寿城区政府委托，并与当地建筑事务所 Atelier Bosquet 及策展合作伙伴 ZKM 共同开发，于2026年10月27日在寿城国际双年展上亮相。设计将周边景观融入展览空间，在数字装置、建筑与水库之间建立起紧密联系。项目预计将于2027年4月开工建设。 https://www.archdaily.cn/zh/1189890/oma-ke-li-si-star-fan-du-en-she-ji-han-guo-lian-hu-chi-mei-t",
       "published_at": "2026-12-07T19:30:00+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "alt_url": "https://www.archdaily.com/1189887/oma-chris-van-duijn-designs-yeonhoji-media-art-gallery-around-a-former-reservoir-in-south-korea",
       "bilingual": true,
       "meta": {
@@ -428,18 +428,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 14 位"
+        "ArchDaily中国 首页第 16 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "韩国",
       "city": "",
       "architect": "",
-      "heat_score": 8.6,
+      "heat_score": 7.8,
       "quality_score": 40.0,
-      "score": 48.6,
+      "score": 47.8,
       "reasons": [
-        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；知名事务所+6；类型「文化」+3；地域「韩国」+3；封面图+2"
       ],
       "rank": 8
@@ -454,7 +454,7 @@
       "summary": "December 07 © Iwan Baan + 20 Museum • Memphis, United States Architects: Herzog & de Meuron , archimania Area Area of this architecture project Area: 123500 ft² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania Nina Vuga Read more »",
       "published_at": "2026-12-07T20:00:00+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "photographer": "Iwan Baan",
         "image_count": 20,
@@ -465,18 +465,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 17 位"
+        "ArchDaily 首页第 20 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "United",
       "city": "Memphis",
       "architect": "Herzog & de Meuron , archimania",
-      "heat_score": 7.3,
+      "heat_score": 4.6,
       "quality_score": 40.0,
-      "score": 47.3,
+      "score": 44.6,
       "reasons": [
-        "热度 7.3：ArchDaily 首页第 17 位→7.3",
+        "热度 4.6：ArchDaily 首页第 20 位→4.6",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；知名事务所+6；类型「文化」+3；地域「United」+3；封面图+2"
       ],
       "rank": 9
@@ -491,7 +491,7 @@
       "summary": "01 从锦城文脉到乡村振兴：一座非遗文化空间的诞生 成都又名锦官城，是一座因锦而生，全国唯一以“锦”命名的历史文化名城。为更好保护、传承与发展国家级非遗——蜀锦织造技艺，四川省文化与旅游厅于成都市双流区黄水镇板桥村规划建设非遗文创基地“锦绣瞿上”，该项目集展示、研学、生产于一体，以“非遗+产业+文旅”的融合模式，打造一站式休闲体验空间，将文化流量有效转化为经济“留量”，为乡村振兴注入持续动能。 成都蜀锦文化馆处于该非遗文创园区的中心位置，正面面对着园区最大的草坪广场，周边分布着商业街区、蜀锦制造工坊等业态空间。 △ 建成后鸟瞰图摄影：存在建筑 基地原为废弃的农机厂房，面宽37.8米，进深60米，是两座并列的坡顶红砖建筑。改造前坡屋面已经被拆除，仅留下纵横交织的旧砖山墙。 设计目标将其改造为一座集蜀锦展览、文创研学、沙龙活动于一体的综合性文化馆。如何在彰显蜀锦文化特色的同时，延续旧建筑遗存所",
       "published_at": "2026-12-07T20:14:57+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T17:01:59+08:00",
       "meta": {
         "area": "3046 m²",
         "photographer": "存在建筑"
