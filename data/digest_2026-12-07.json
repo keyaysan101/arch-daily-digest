@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-07",
+  "window_start": "2026-12-01",
+  "window_end": "2026-12-07",
+  "window_days": 7,
+  "generated_at": "2026-12-08T15:30:37+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-05",
+      "newest": "2026-12-08",
+      "hit": 102,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 63,
+      "oldest": "2026-11-04",
+      "newest": "2026-12-08",
+      "hit": 97,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-01",
+      "newest": "2026-12-08",
+      "hit": 50,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-01",
+      "newest": "2026-12-08",
+      "hit": 51,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 3,
+      "oldest": "2026-12-06",
+      "newest": "2026-12-08",
+      "hit": 16,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 14,
+      "oldest": "2026-12-04",
+      "newest": "2026-12-08",
+      "hit": 23,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-27",
+      "newest": "2026-12-07",
+      "hit": 2,
+      "stale_days": 0,
+      "stale": false
+    }
+  ],
+  "candidate_count": 341,
+  "new_stored": 69,
+  "store_total": 2926,
+  "after_dedupe": 205,
+  "noise_count": 15,
+  "heat_signal_count": 125,
+  "heat_hit_count": 68,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    },
+    {
+      "title": "Six inside-out buildings that lay bare their bones",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup"
+    },
+    {
+      "title": "Eight home interiors that embrace the mood of Aqua Splash",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook"
+    },
+    {
+      "title": "This week Pantone revealed its Colour of the Year",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week"
+    },
+    {
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom"
+    },
+    {
+      "title": "Who is Ola Znad? Meet the architect Yasmeen Lari says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20"
+    },
+    {
+      "title": "Bukhara Biennial’s 2027 Theme and EAST Architecture Studio’s Lee Observatory in Beirut: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189694/bukhara-biennials-2027-theme-and-east-architecture-studios-lee-observatory-in-beirut-this-weeks-review"
+    },
+    {
+      "title": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto"
+    },
+    {
+      "title": "\"My Solutions Are Not Polite:\" Liam Young on Architecture in the Age of Polycrisis in Louisiana Channel Interview",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview"
+    },
+    {
+      "title": "Dezeen Showroom New Releases newsletter includes lamp with magnetic bulbs",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026"
+    },
+    {
+      "title": "Four key projects by Dezeen Awards emerging interior designer of the year YSG Studio",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/ysg-studio-yasmine-ghoniem-roundup"
+    },
+    {
+      "title": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong"
+    },
+    {
+      "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "徽派乡村建筑改造，绩溪 / 青微舍工作室",
+      "url": "https://www.gooood.cn/huizhou-style-rural-architecture-renovation-jixi-by-qing-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/8-duc-472x303.png",
+      "summary": "建筑  千年古村中的一次空间重组 2026.12.04 收藏 分享",
+      "published_at": "2026-12-04T14:58:49+08:00",
+      "first_seen": "2026-12-04T18:58:57+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "area": "862 m²",
+        "photographer": "此间建筑摄影（赵奕龙）"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 5 名 · 阅读 2192 次"
+      ],
+      "views": 2192,
+      "heat_rank": 5,
+      "is_project": true,
+      "btype": "改造",
+      "region": "绩溪",
+      "city": "",
+      "architect": "",
+      "heat_score": 38.2,
+      "quality_score": 33.4,
+      "score": 71.6,
+      "reasons": [
+        "热度 38.2：谷德 7 天最热 第 5 名 · 阅读 2192 次→38.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「绩溪」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "瓷房子咖啡，上海 / Wutopia Lab",
+      "url": "https://www.gooood.cn/the-glaze-cafe-by-wutopia-lab.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/2-u1g-472x303.png",
+      "summary": "建筑  为公园里的小咖啡馆披上一件冰裂纹瓷外套 2026.12.04 收藏 分享",
+      "published_at": "2026-12-04T10:57:21+08:00",
+      "first_seen": "2026-12-04T18:58:57+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "area": "20 m²",
+        "photographer": "Daily建筑摄影｜刘国威"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 7 名 · 阅读 1878 次"
+      ],
+      "views": 1878,
+      "heat_rank": 7,
+      "is_project": true,
+      "btype": "景观",
+      "region": "上海",
+      "city": "",
+      "architect": "Wutopia Lab",
+      "heat_score": 32.8,
+      "quality_score": 33.4,
+      "score": 66.2,
+      "reasons": [
+        "热度 32.8：谷德 7 天最热 第 7 名 · 阅读 1878 次→32.8",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "松山湖一中&松山湖三小，东莞 / 北京建院石华团队+北建院（深圳）",
+      "url": "https://www.gooood.cn/songshan-lake-no-1-middle-school-no-3-primary-school-by-biad-shi-hua-team-biad-shenzhen.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-ssh-59-472x303.jpg",
+      "summary": "建筑  秩序与游赏——校际共享驱动下的高密度岭南游园式校园 2026.12.04 收藏 分享",
+      "published_at": "2026-12-04T09:15:01+08:00",
+      "first_seen": "2026-12-04T18:58:57+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "year": "2021"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1837 次"
+      ],
+      "views": 1837,
+      "heat_rank": 9,
+      "is_project": true,
+      "btype": "教育",
+      "region": "东莞",
+      "city": "",
+      "architect": "",
+      "heat_score": 32.0,
+      "quality_score": 33.4,
+      "score": 65.4,
+      "reasons": [
+        "热度 32.0：谷德 7 天最热 第 9 名 · 阅读 1837 次→32.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「东莞」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "半屏岛油罐公园，温州 / 泛域设计",
+      "url": "https://www.gooood.cn/banping-island-oil-tank-park-by-fununit-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/2-sv6-472x303.png",
+      "summary": "建筑  两个油罐，一片大海，一座新的灯塔 2026.12.03 收藏 分享",
+      "published_at": "2026-12-03T12:04:58+08:00",
+      "first_seen": "2026-12-04T05:26:38+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "year": "2026"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1628 次"
+      ],
+      "views": 1628,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "景观",
+      "region": "温州",
+      "city": "",
+      "architect": "泛域设计",
+      "heat_score": 28.4,
+      "quality_score": 33.4,
+      "score": 61.8,
+      "reasons": [
+        "热度 28.4：谷德 7 天最热 第 10 名 · 阅读 1628 次→28.4",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「温州」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "早稻田大学西早稻田校区52号楼重建，东京 / 日建设计",
+      "url": "https://www.gooood.cn/waseda-university-nishi-waseda-campus-building-52-reconstruction-by-nikken-sekkei.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-aez-472x303.png",
+      "summary": "建筑  兼顾建筑保留与面积扩容，向空中叠加的校园更新 2026.12.02 收藏 分享",
+      "published_at": "2026-12-02T10:45:27+08:00",
+      "first_seen": "2026-12-03T01:21:02+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1623 次"
+      ],
+      "views": 1623,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "教育",
+      "region": "东京",
+      "city": "",
+      "architect": "日建设计",
+      "heat_score": 28.3,
+      "quality_score": 33.4,
+      "score": 61.7,
+      "reasons": [
+        "热度 28.3：谷德 7 天最热 第 11 名 · 阅读 1623 次→28.3",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「东京」+3；封面图+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "The Linhay / Charles Gillespie Architecture",
+      "url": "https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture",
+      "cover": "https://images.adsttc.com/media/images/6b07/f387/6c38/4800/0147/4275/newsletter/CGAJul26-6297_copy.jpg?1795683240",
+      "summary": "December 07 © Dave Watts + 14 Residential Architecture , Houses • Babcary, United Kingdom Architects: Charles Gillespie Architecture Area Area of this architecture project Area: 230 m² Year Completion year of this architecture project Year: 2023 https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture Nina Vuga Read more »",
+      "published_at": "2026-12-07T23:00:00+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "photographer": "Dave Watts",
+        "image_count": 14,
+        "city": "Babcary",
+        "country": "United",
+        "architect": "Charles Gillespie Architecture",
+        "area": "230 m²",
+        "year": "2023"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "United",
+      "city": "Babcary",
+      "architect": "Charles Gillespie Architecture",
+      "heat_score": 14.7,
+      "quality_score": 40.0,
+      "score": 54.7,
+      "reasons": [
+        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「住宅」+3；地域「United」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "孟菲斯美术馆 / 赫尔佐格 & 德梅隆 + archimania",
+      "url": "https://www.archdaily.cn/zh/1189868/meng-fei-si-mei-zhu-guan-he-er-zuo-ge-and-de-mei-long-plus-archimania",
+      "cover": "https://images.adsttc.com/media/images/6b15/93dc/205a/8d01/89a6/e975/newsletter/memphis-art-museum-herzog-and-de-meuron-plus-archimania_6.jpg?1796576335",
+      "summary": "十二月 07 © Iwan Baan + 20 • Memphis, 美国 建筑师: 赫尔佐格 & 德梅隆 , archimania 面积 该建筑项目的领域 面积: 123500 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189868/meng-fei-si-mei-zhu-guan-he-er-zuo-ge-and-de-mei-long-plus-archimania Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-07T20:00:00+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "alt_url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Iwan Baan",
+        "image_count": 20,
+        "city": "Memphis",
+        "country": "美国",
+        "architect": "赫尔佐格 & 德梅隆 , archimania",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "美国",
+      "city": "Memphis",
+      "architect": "赫尔佐格 & 德梅隆 , archimania",
+      "heat_score": 9.0,
+      "quality_score": 40.0,
+      "score": 49.0,
+      "reasons": [
+        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「文化」+3；地域「美国」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "OMA / 克里斯·范杜恩设计韩国莲湖池媒体艺术馆，环绕旧水库",
+      "url": "https://www.archdaily.cn/zh/1189890/oma-ke-li-si-star-fan-du-en-she-ji-han-guo-lian-hu-chi-mei-ti-yi-zhu-guan-huan-rao-jiu-shui-ku",
+      "cover": "https://images.adsttc.com/media/images/6b16/7c11/205a/8d2f/f2ba/438c/newsletter/oma-chris-van-duijn-designs-yeonhoji-media-art-gallery-around-a-former-reservoir-in-south-korea_2.jpg?1796635704",
+      "summary": "十二月 07 有音频 Yeonhoji 媒体艺术馆 / OMA / Chris van Duijn. 图片由 OMA 提供 OMA / 克里斯·凡·杜恩（Chris van Duijn）公布了莲湖池媒体艺术馆（Yeonhoji Media Art Gallery）的设计方案。这是一座规划于 韩国 大邱 一处前农业水库周边的全新媒体艺术场馆。该项目由寿城区政府委托，并与当地建筑事务所 Atelier Bosquet 及策展合作伙伴 ZKM 共同开发，于2026年10月27日在寿城国际双年展上亮相。设计将周边景观融入展览空间，在数字装置、建筑与水库之间建立起紧密联系。项目预计将于2027年4月开工建设。 https://www.archdaily.cn/zh/1189890/oma-ke-li-si-star-fan-du-en-she-ji-han-guo-lian-hu-chi-mei-t",
+      "published_at": "2026-12-07T19:30:00+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "alt_url": "https://www.archdaily.com/1189887/oma-chris-van-duijn-designs-yeonhoji-media-art-gallery-around-a-former-reservoir-in-south-korea",
+      "bilingual": true,
+      "meta": {
+        "image_count": 8
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "韩国",
+      "city": "",
+      "architect": "",
+      "heat_score": 8.6,
+      "quality_score": 40.0,
+      "score": 48.6,
+      "reasons": [
+        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；知名事务所+6；类型「文化」+3；地域「韩国」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Memphis Art Museum / Herzog & de Meuron + archimania",
+      "url": "https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania",
+      "cover": "https://images.adsttc.com/media/images/6b15/93dc/205a/8d01/89a6/e975/newsletter/memphis-art-museum-herzog-and-de-meuron-plus-archimania_6.jpg?1796576335",
+      "summary": "December 07 © Iwan Baan + 20 Museum • Memphis, United States Architects: Herzog & de Meuron , archimania Area Area of this architecture project Area: 123500 ft² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1189862/memphis-art-museum-herzog-and-de-meuron-plus-archimania Nina Vuga Read more »",
+      "published_at": "2026-12-07T20:00:00+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "photographer": "Iwan Baan",
+        "image_count": 20,
+        "city": "Memphis",
+        "country": "United",
+        "architect": "Herzog & de Meuron , archimania",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 17 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "United",
+      "city": "Memphis",
+      "architect": "Herzog & de Meuron , archimania",
+      "heat_score": 7.3,
+      "quality_score": 40.0,
+      "score": 47.3,
+      "reasons": [
+        "热度 7.3：ArchDaily 首页第 17 位→7.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；知名事务所+6；类型「文化」+3；地域「United」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "建筑学院",
+      "weight": 0.65,
+      "lang": "zh",
+      "title": "蜀锦文化馆 / 建筑营设计工作室",
+      "url": "https://www.archcollege.com/106219.html",
+      "cover": "https://www.archcollege.com/wp-content/uploads/2025/10/ArchCollege-建筑学院-缩略图-1.webp",
+      "summary": "01 从锦城文脉到乡村振兴：一座非遗文化空间的诞生 成都又名锦官城，是一座因锦而生，全国唯一以“锦”命名的历史文化名城。为更好保护、传承与发展国家级非遗——蜀锦织造技艺，四川省文化与旅游厅于成都市双流区黄水镇板桥村规划建设非遗文创基地“锦绣瞿上”，该项目集展示、研学、生产于一体，以“非遗+产业+文旅”的融合模式，打造一站式休闲体验空间，将文化流量有效转化为经济“留量”，为乡村振兴注入持续动能。 成都蜀锦文化馆处于该非遗文创园区的中心位置，正面面对着园区最大的草坪广场，周边分布着商业街区、蜀锦制造工坊等业态空间。 △ 建成后鸟瞰图摄影：存在建筑 基地原为废弃的农机厂房，面宽37.8米，进深60米，是两座并列的坡顶红砖建筑。改造前坡屋面已经被拆除，仅留下纵横交织的旧砖山墙。 设计目标将其改造为一座集蜀锦展览、文创研学、沙龙活动于一体的综合性文化馆。如何在彰显蜀锦文化特色的同时，延续旧建筑遗存所",
+      "published_at": "2026-12-07T20:14:57+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-08T15:30:28+08:00",
+      "meta": {
+        "area": "3046 m²",
+        "photographer": "存在建筑"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "建筑学院 首页第 1 位"
+      ],
+      "is_project": true,
+      "btype": "教育",
+      "region": "成都",
+      "city": "",
+      "architect": "",
+      "heat_score": 8.0,
+      "quality_score": 31.2,
+      "score": 39.2,
+      "reasons": [
+        "热度 8.0：建筑学院 首页第 1 位→8.0",
+        "质量 31.2：建成项目格式+18；站点权重0.65→5.2；类型「教育」+3；地域「成都」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
