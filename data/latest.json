@@ -3,13 +3,13 @@
   "window_start": "2026-12-03",
   "window_end": "2026-12-09",
   "window_days": 7,
-  "generated_at": "2026-12-10T18:16:46+08:00",
+  "generated_at": "2026-12-10T20:04:02+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
       "total": 65,
-      "oldest": "2026-11-09",
+      "oldest": "2026-11-10",
       "newest": "2026-12-10",
       "hit": 101,
       "stale_days": -1,
@@ -19,7 +19,7 @@
       "source": "ArchDaily中国",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-06",
+      "oldest": "2026-11-09",
       "newest": "2026-12-10",
       "hit": 98,
       "stale_days": -1,
@@ -49,7 +49,7 @@
       "source": "Designboom",
       "ok": true,
       "total": 3,
-      "oldest": "2026-12-09",
+      "oldest": "2026-12-10",
       "newest": "2026-12-10",
       "hit": 15,
       "stale_days": -1,
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 339,
-  "new_stored": 66,
-  "store_total": 3051,
+  "new_stored": 14,
+  "store_total": 3065,
   "after_dedupe": 184,
   "noise_count": 17,
   "heat_signal_count": 126,
-  "heat_hit_count": 59,
+  "heat_hit_count": 48,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
@@ -183,7 +183,7 @@
       "summary": "建筑  用工厂余料，在父亲建的老宅旁再造一座家 2026.12.08 收藏 分享",
       "published_at": "2026-12-08T12:19:03+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
       "meta": {
         "photographer": "吕晓斌/撒尼夫",
         "brands": [
@@ -192,9 +192,9 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 8 名 · 阅读 1767 次"
+        "谷德 7 天最热 第 8 名 · 阅读 1777 次"
       ],
-      "views": 1767,
+      "views": 1777,
       "heat_rank": 8,
       "is_project": true,
       "btype": "工业",
@@ -205,7 +205,7 @@
       "quality_score": 33.4,
       "score": 59.9,
       "reasons": [
-        "热度 26.5：谷德 7 天最热 第 8 名 · 阅读 1767 次→26.5",
+        "热度 26.5：谷德 7 天最热 第 8 名 · 阅读 1777 次→26.5",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「安徽」+3；封面图+2"
       ],
       "rank": 1
@@ -220,7 +220,7 @@
       "summary": "建筑  把“产业园”升级为“产业公园” 2026.12.04 收藏 分享",
       "published_at": "2026-12-04T15:26:55+08:00",
       "first_seen": "2026-12-04T18:58:57+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
       "meta": {
         "area": "155,390 m²",
         "year": "2026",
@@ -228,9 +228,9 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1616 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1620 次"
       ],
-      "views": 1616,
+      "views": 1620,
       "heat_rank": 10,
       "is_project": true,
       "btype": "景观",
@@ -241,7 +241,7 @@
       "quality_score": 33.4,
       "score": 57.6,
       "reasons": [
-        "热度 24.2：谷德 7 天最热 第 10 名 · 阅读 1616 次→24.2",
+        "热度 24.2：谷德 7 天最热 第 10 名 · 阅读 1620 次→24.2",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「河北」+3；封面图+2"
       ],
       "rank": 2
@@ -256,15 +256,15 @@
       "summary": "建筑  为风景作框，而非与之争胜。 2026.12.07 收藏 分享",
       "published_at": "2026-12-07T10:33:10+08:00",
       "first_seen": "2026-12-07T11:13:48+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
       "meta": {
         "year": "2025"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1609 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1616 次"
       ],
-      "views": 1609,
+      "views": 1616,
       "heat_rank": 11,
       "is_project": true,
       "btype": "文化",
@@ -275,7 +275,7 @@
       "quality_score": 39.4,
       "score": 63.5,
       "reasons": [
-        "热度 24.1：谷德 7 天最热 第 11 名 · 阅读 1609 次→24.1",
+        "热度 24.1：谷德 7 天最热 第 11 名 · 阅读 1616 次→24.1",
         "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「韩国」+3；封面图+2"
       ],
       "rank": 3
@@ -290,13 +290,13 @@
       "summary": "设计  探讨景观都市主义作为设计框架在中国大尺度城市项目中的应用潜力。 2026.12.07 收藏 分享",
       "published_at": "2026-12-07T10:34:34+08:00",
       "first_seen": "2026-12-07T11:13:48+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1574 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1578 次"
       ],
-      "views": 1574,
+      "views": 1578,
       "heat_rank": 12,
       "is_project": false,
       "btype": "景观",
@@ -307,7 +307,7 @@
       "quality_score": 18.4,
       "score": 42.0,
       "reasons": [
-        "热度 23.6：谷德 7 天最热 第 12 名 · 阅读 1574 次→23.6",
+        "热度 23.6：谷德 7 天最热 第 12 名 · 阅读 1578 次→23.6",
         "质量 18.4：站点权重0.92→7.4；类型「景观」+3；地域「中国」+3；封面图+2"
       ],
       "rank": 4
@@ -322,7 +322,7 @@
       "summary": "十二月 09 © Fabio Mantovani + 36 • Dakar, 塞内加尔 建筑师: Agence d’Architecture Bechu & Associés 面积 该建筑项目的领域 面积: 10000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189976/baobab-ism-agence-darchitecture-bechu-and-associes Nina Vuga 阅读更多 »",
       "published_at": "2026-12-09T23:00:00+08:00",
       "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
       "alt_url": "https://www.archdaily.com/1189125/baobab-ism-agence-darchitecture-bechu-and-associes",
       "bilingual": true,
       "meta": {
@@ -336,18 +336,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
       "btype": null,
       "region": "塞内加尔",
       "city": "Dakar",
       "architect": "Agence d’Architecture Bechu & Associés",
-      "heat_score": 9.4,
+      "heat_score": 7.3,
       "quality_score": 40.0,
-      "score": 49.4,
+      "score": 47.3,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集36张+8；地域「塞内加尔」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
@@ -383,62 +383,20 @@
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 17 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
       "region": "法国",
       "city": "Biarritz",
       "architect": "Atelier d'Architecture Gardera-Pastre",
-      "heat_score": 7.3,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 47.3,
+      "score": 44.0,
       "reasons": [
-        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集27张+8；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "zh",
-      "title": "阿弗斯之屋 / Valerio Olgiati",
-      "url": "https://www.archdaily.cn/zh/1190014/a-fu-si-zhi-wu-valerio-olgiati",
-      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b19/231b/205a/8d71/0ca2/1419/slideshow/house-in-avers-valerio-olgiati_1.jpg?1796809530&format=webp&width=640&height=580",
-      "summary": "十二月 09 © Archive Olgiati + 9 • Avers, 瑞士 建筑师: Valerio Olgiati 面积 该建筑项目的领域 面积: 280 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190014/a-fu-si-zhi-wu-valerio-olgiati Nina Vuga 阅读更多 »",
-      "published_at": "2026-12-09T20:00:00+08:00",
-      "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
-      "alt_url": "https://www.archdaily.com/1190009/house-in-avers-valerio-olgiati",
-      "bilingual": true,
-      "meta": {
-        "photographer": "Archive Olgiati",
-        "image_count": 9,
-        "city": "Avers",
-        "country": "瑞士",
-        "architect": "Valerio Olgiati",
-        "area": "280 m²",
-        "year": "2025"
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 14 位"
-      ],
-      "is_project": true,
-      "btype": null,
-      "region": "瑞士",
-      "city": "Avers",
-      "architect": "Valerio Olgiati",
-      "heat_score": 8.6,
-      "quality_score": 36.0,
-      "score": 44.6,
-      "reasons": [
-        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
-        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；图集9张+3；地域「瑞士」+3；封面图+2；含面积数据+2"
-      ],
-      "rank": 7
     },
     {
       "source": "ArchDaily",
@@ -480,65 +438,103 @@
         "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「景观」+3；地域「马来西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "南京陶谷创意广场改造 / 衡建筑",
+      "url": "https://www.archdaily.cn/zh/1189683/nan-jing-tao-gu-chuang-yi-yan-chang-gai-zao-heng-jian-zhu",
+      "cover": "https://images.adsttc.com/media/images/6aff/d412/eabd/2a00/0193/28b4/newsletter/04Overall_Facade_Liu_Guowei.jpg?1795150924",
+      "summary": "十二月 09 © 刘国威 + 22 • Nanjing, 中国 建筑师: 衡建筑 面积 该建筑项目的领域 面积: 250 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189683/nan-jing-tao-gu-chuang-yi-yan-chang-gai-zao-heng-jian-zhu Xiaoyin Kuang 阅读更多 »",
+      "published_at": "2026-12-09T13:00:00+08:00",
+      "first_seen": "2026-12-09T14:34:08+08:00",
+      "last_seen": "2026-12-09T16:35:52+08:00",
+      "alt_url": "https://www.archdaily.com/1188991/nanjing-taogu-hub-plaza-renovation-modum-atelier",
+      "bilingual": true,
+      "meta": {
+        "photographer": "刘国威",
+        "image_count": 22,
+        "city": "Nanjing",
+        "country": "中国",
+        "architect": "衡建筑",
+        "area": "250 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "中国",
+      "city": "Nanjing",
+      "architect": "衡建筑",
+      "heat_score": 4.0,
+      "quality_score": 40.0,
+      "score": 44.0,
+      "reasons": [
+        "热度 4.0：中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；知名事务所+6；类型「景观」+3；地域「中国」+3；封面图+2；含面积数据+2"
+      ],
       "rank": 8
     },
     {
-      "source": "Dezeen",
-      "weight": 0.95,
-      "lang": "en",
-      "title": "Kingdom Tower in Riyadh damaged by Houthi strike",
-      "url": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike",
-      "cover": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg",
-      "summary": "An attack by Yemen's Houthi group has damaged the 99-storey Kingdom Tower in Riyadh and reportedly injured at least 13 people. The glass skyscraper, distinguished by its inverted arched opening and skybridge, was damaged on Tuesday night by a projectile launched by Houthis. View this post on Instagram Damage to the 300-metre-tall tower is currently being assessed. It is unclear whether it was hit ",
-      "published_at": "2026-12-09T18:45:00+08:00",
-      "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
-      "meta": {},
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "城市“微更新”：香港观塘工业历史展亭 / 苏畅设计研究室",
+      "url": "https://www.archiposition.com/items/da881cff67",
+      "cover": "https://image.archiposition.com/2026/12/01796698500.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "城市更新十年后，“微更新”设计如何下沉至微观的日常社区场景？",
+      "published_at": "2026-12-08T11:51:42+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
+      "meta": {
+        "area": "500 m²"
+      },
       "strong_heat": false,
-      "heat_labels": [
-        "Dezeen 首页第 7 位"
-      ],
-      "is_project": false,
-      "btype": "商业",
-      "region": "Riyadh",
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "改造",
+      "region": "香港",
       "city": "",
-      "architect": "Houthi strike",
-      "heat_score": 12.0,
-      "quality_score": 24.6,
-      "score": 36.6,
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
-        "热度 12.0：Dezeen 首页第 7 位→12.0",
-        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「商业」+3；地域「Riyadh」+3；封面图+2"
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「香港」+3；封面图+2"
       ],
       "rank": 9
     },
     {
-      "source": "Dezeen",
-      "weight": 0.95,
-      "lang": "en",
-      "title": "Curving glass walls wrap minimalist cafe on Chinese lake by LZA",
-      "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china",
-      "cover": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg",
-      "summary": "Chinese architecture studio LZA has completed a cafe pavilion on a tree-filled lake island in Chengdu , using curving glass walls and mirrored surfaces to make the structure \"recede into the background\". Named Luner Coffee, the cafe sits on a small island in a lake in the Luxelakes Eco-City Development, a new district containing residential, business and recreational spaces. LZA designed the cafe ",
-      "published_at": "2026-12-09T19:30:00+08:00",
-      "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-10T18:16:33+08:00",
-      "meta": {},
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "日本“奈义之子”幼儿园，木屋顶交叠出一条街 / MOUNT FUJI ARCHITECTS STUDIO",
+      "url": "https://www.archiposition.com/items/877b7416d7",
+      "cover": "https://image.archiposition.com/2026/12/81796611677.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "形似双手、指尖轻轻交叠的建筑形态。",
+      "published_at": "2026-12-07T11:04:26+08:00",
+      "first_seen": "2026-12-07T13:13:42+08:00",
+      "last_seen": "2026-12-09T16:35:52+08:00",
+      "meta": {
+        "area": "2,636.19 m²"
+      },
       "strong_heat": false,
-      "heat_labels": [
-        "Dezeen 首页第 3 位"
-      ],
-      "is_project": false,
-      "btype": "住宅",
-      "region": "Chengdu",
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "教育",
+      "region": "木屋顶交叠出一条街",
       "city": "",
-      "architect": "LZA",
-      "heat_score": 14.7,
-      "quality_score": 18.6,
-      "score": 33.3,
+      "architect": "MOUNT FUJI ARCHITECTS STUDIO",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
-        "热度 14.7：Dezeen 首页第 3 位→14.7",
-        "质量 18.6：站点权重0.95→7.6；类型「住宅」+3；地域「Chengdu」+3；封面图+2"
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「教育」+3；地域「木屋顶交叠出一条街」+3；封面图+2"
       ],
       "rank": 10
     }
