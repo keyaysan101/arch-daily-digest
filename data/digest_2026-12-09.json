@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-09",
+  "window_start": "2026-12-03",
+  "window_end": "2026-12-09",
+  "window_days": 7,
+  "generated_at": "2026-12-10T18:16:46+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-09",
+      "newest": "2026-12-10",
+      "hit": 101,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-06",
+      "newest": "2026-12-10",
+      "hit": 98,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-03",
+      "newest": "2026-12-10",
+      "hit": 50,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-03",
+      "newest": "2026-12-10",
+      "hit": 52,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 3,
+      "oldest": "2026-12-09",
+      "newest": "2026-12-10",
+      "hit": 15,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 14,
+      "oldest": "2026-12-07",
+      "newest": "2026-12-10",
+      "hit": 21,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-27",
+      "newest": "2026-12-07",
+      "hit": 2,
+      "stale_days": 2,
+      "stale": false
+    }
+  ],
+  "candidate_count": 339,
+  "new_stored": 66,
+  "store_total": 3051,
+  "after_dedupe": 184,
+  "noise_count": 17,
+  "heat_signal_count": 126,
+  "heat_hit_count": 59,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin"
+    },
+    {
+      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom"
+    },
+    {
+      "title": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine"
+    },
+    {
+      "title": "\"Engaging\" Dezeen Weekly wins Podcast of the Year at International Building Press Awards",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards"
+    },
+    {
+      "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    },
+    {
+      "title": "Six inside-out buildings that lay bare their bones",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup"
+    },
+    {
+      "title": "Eight home interiors that embrace the mood of Aqua Splash",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook"
+    },
+    {
+      "title": "This week Pantone revealed its Colour of the Year",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week"
+    },
+    {
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom"
+    },
+    {
+      "title": "Who is Ola Znad? Meet the architect Yasmeen Lari says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20"
+    },
+    {
+      "title": "Bukhara Biennial’s 2027 Theme and EAST Architecture Studio’s Lee Observatory in Beirut: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189694/bukhara-biennials-2027-theme-and-east-architecture-studios-lee-observatory-in-beirut-this-weeks-review"
+    },
+    {
+      "title": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto"
+    },
+    {
+      "title": "\"My Solutions Are Not Polite:\" Liam Young on Architecture in the Age of Polycrisis in Louisiana Channel Interview",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1042237/my-solutions-are-not-polite-liam-young-on-architecture-in-the-age-of-polycrisis-in-louisiana-channel-interview"
+    },
+    {
+      "title": "Dezeen Showroom New Releases newsletter includes lamp with magnetic bulbs",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/02/dezeen-showroom-new-releases-autumn-2026"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "匠灯庐，安徽芜湖 / 是所SHISUO",
+      "url": "https://www.gooood.cn/jiang-deng-lu-by-shisuo.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-soa-472x303.png",
+      "summary": "建筑  用工厂余料，在父亲建的老宅旁再造一座家 2026.12.08 收藏 分享",
+      "published_at": "2026-12-08T12:19:03+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {
+        "photographer": "吕晓斌/撒尼夫",
+        "brands": [
+          "Koundian Stone"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 8 名 · 阅读 1767 次"
+      ],
+      "views": 1767,
+      "heat_rank": 8,
+      "is_project": true,
+      "btype": "工业",
+      "region": "安徽",
+      "city": "",
+      "architect": "是所SHISUO",
+      "heat_score": 26.5,
+      "quality_score": 33.4,
+      "score": 59.9,
+      "reasons": [
+        "热度 26.5：谷德 7 天最热 第 8 名 · 阅读 1767 次→26.5",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「安徽」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "唐山创智城（一期），河北 / 墨泰建筑",
+      "url": "https://www.gooood.cn/tangshan-innovation-intelligence-city-phase-i-by-m.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-2mk-472x303.jpg",
+      "summary": "建筑  把“产业园”升级为“产业公园” 2026.12.04 收藏 分享",
+      "published_at": "2026-12-04T15:26:55+08:00",
+      "first_seen": "2026-12-04T18:58:57+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {
+        "area": "155,390 m²",
+        "year": "2026",
+        "photographer": "照片（金伟琦）、视频（金伟琦、肖石明）"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1616 次"
+      ],
+      "views": 1616,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "景观",
+      "region": "河北",
+      "city": "",
+      "architect": "墨泰建筑",
+      "heat_score": 24.2,
+      "quality_score": 33.4,
+      "score": 57.6,
+      "reasons": [
+        "热度 24.2：谷德 7 天最热 第 10 名 · 阅读 1616 次→24.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「河北」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "莲湖池媒体艺术馆方案，韩国 / OMA",
+      "url": "https://www.gooood.cn/yeonhoji-media-art-gallery-by-oma.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-6dq-472x303.jpg",
+      "summary": "建筑  为风景作框，而非与之争胜。 2026.12.07 收藏 分享",
+      "published_at": "2026-12-07T10:33:10+08:00",
+      "first_seen": "2026-12-07T11:13:48+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {
+        "year": "2025"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1609 次"
+      ],
+      "views": 1609,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "文化",
+      "region": "韩国",
+      "city": "",
+      "architect": "OMA",
+      "heat_score": 24.1,
+      "quality_score": 39.4,
+      "score": 63.5,
+      "reasons": [
+        "热度 24.1：谷德 7 天最热 第 11 名 · 阅读 1609 次→24.1",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「韩国」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "重塑地面：reMIX的景观都市主义实践",
+      "url": "https://www.gooood.cn/grounded-practicing-landscape-urbanism-in-china-remix.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/yulin-remix-20261206-cover-472x303.jpg",
+      "summary": "设计  探讨景观都市主义作为设计框架在中国大尺度城市项目中的应用潜力。 2026.12.07 收藏 分享",
+      "published_at": "2026-12-07T10:34:34+08:00",
+      "first_seen": "2026-12-07T11:13:48+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1574 次"
+      ],
+      "views": 1574,
+      "heat_rank": 12,
+      "is_project": false,
+      "btype": "景观",
+      "region": "中国",
+      "city": "",
+      "architect": "",
+      "heat_score": 23.6,
+      "quality_score": 18.4,
+      "score": 42.0,
+      "reasons": [
+        "热度 23.6：谷德 7 天最热 第 12 名 · 阅读 1574 次→23.6",
+        "质量 18.4：站点权重0.92→7.4；类型「景观」+3；地域「中国」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Baobab - ISM / Agence d’Architecture Bechu & Associés",
+      "url": "https://www.archdaily.cn/zh/1189976/baobab-ism-agence-darchitecture-bechu-and-associes",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b18/1988/205a/8d2b/3d81/e1a9/slideshow/baobab-ism-agence-darchitecture-bechu-and-associes_9.jpg?1796741566&format=webp&width=640&height=580",
+      "summary": "十二月 09 © Fabio Mantovani + 36 • Dakar, 塞内加尔 建筑师: Agence d’Architecture Bechu & Associés 面积 该建筑项目的领域 面积: 10000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189976/baobab-ism-agence-darchitecture-bechu-and-associes Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-09T23:00:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "alt_url": "https://www.archdaily.com/1189125/baobab-ism-agence-darchitecture-bechu-and-associes",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Fabio Mantovani",
+        "image_count": 36,
+        "city": "Dakar",
+        "country": "塞内加尔",
+        "architect": "Agence d’Architecture Bechu & Associés",
+        "area": "10000 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "塞内加尔",
+      "city": "Dakar",
+      "architect": "Agence d’Architecture Bechu & Associés",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集36张+8；地域「塞内加尔」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "比亚里茨湖畔住宅（La Maison du Lac, Biarritz） / Atelier d'Architecture Gardera-Pastre",
+      "url": "https://www.archdaily.cn/zh/1189969/bi-ya-li-ci-hu-pan-zhu-zhai-la-maison-du-lac-biarritz-atelier-darchitecture-gardera-pastre",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b11/5cce/1c13/4b00/01b8/765d/slideshow/20_MG_3435_HD__emmymartens.jpg?1796300019&format=webp&width=640&height=580",
+      "summary": "十二月 09 视频 © Emmy Martens + 27 • Biarritz, 法国 建筑师: Atelier d'Architecture Gardera-Pastre 面积 该建筑项目的领域 面积: 239 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Louis Poulsen , B&B Italia , Alice Lahana Studio , Ardex , Atelier 365 , +9 BLUNT , BassamFellows , Flos , Hans Brattrud , Heerenhuis Manufactuur , Juniper Design , Lambert & fils , Pelle Design Store , Viabizzuno -9 https://www.archdaily.cn/z",
+      "published_at": "2026-12-09T19:00:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "alt_url": "https://www.archdaily.com/1189701/la-maison-du-lac-biarritz-atelier-darchitecture-gardera-pastre",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Emmy Martens",
+        "image_count": 27,
+        "city": "Biarritz",
+        "country": "法国",
+        "architect": "Atelier d'Architecture Gardera-Pastre",
+        "area": "239 m²",
+        "year": "2023",
+        "brands": [
+          "Louis Poulsen",
+          "B&B Italia",
+          "Alice Lahana Studio",
+          "Ardex",
+          "Atelier 365",
+          "+9 BLUNT"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 17 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "法国",
+      "city": "Biarritz",
+      "architect": "Atelier d'Architecture Gardera-Pastre",
+      "heat_score": 7.3,
+      "quality_score": 40.0,
+      "score": 47.3,
+      "reasons": [
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集27张+8；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "阿弗斯之屋 / Valerio Olgiati",
+      "url": "https://www.archdaily.cn/zh/1190014/a-fu-si-zhi-wu-valerio-olgiati",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b19/231b/205a/8d71/0ca2/1419/slideshow/house-in-avers-valerio-olgiati_1.jpg?1796809530&format=webp&width=640&height=580",
+      "summary": "十二月 09 © Archive Olgiati + 9 • Avers, 瑞士 建筑师: Valerio Olgiati 面积 该建筑项目的领域 面积: 280 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190014/a-fu-si-zhi-wu-valerio-olgiati Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-09T20:00:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "alt_url": "https://www.archdaily.com/1190009/house-in-avers-valerio-olgiati",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Archive Olgiati",
+        "image_count": 9,
+        "city": "Avers",
+        "country": "瑞士",
+        "architect": "Valerio Olgiati",
+        "area": "280 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "瑞士",
+      "city": "Avers",
+      "architect": "Valerio Olgiati",
+      "heat_score": 8.6,
+      "quality_score": 36.0,
+      "score": 44.6,
+      "reasons": [
+        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；图集9张+3；地域「瑞士」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Detura Park (Taman Kejiranan PPR Desa Tun Razak) / Eleena Jamil Architect",
+      "url": "https://www.archdaily.cn/zh/1189985/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect",
+      "cover": "https://images.adsttc.com/media/images/6b18/4ba9/1c13/4b00/01b8/89a5/newsletter/PPR_Desa_Tun_Razak_13.jpg?1796754535",
+      "summary": "十二月 09 © Zakee Man + 13 • Kuala Lumpur, 马来西亚 建筑师: Eleena Jamil Architect 面积 该建筑项目的领域 面积: 2440 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Ecopeal Recycled Roofing , Shamrock Arena (M) Sdn. Bhd https://www.archdaily.cn/zh/1189985/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-09T16:00:00+08:00",
+      "first_seen": "2026-12-09T16:35:52+08:00",
+      "last_seen": "2026-12-09T16:35:52+08:00",
+      "alt_url": "https://www.archdaily.com/1189983/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Zakee Man",
+        "image_count": 13,
+        "city": "Kuala Lumpur",
+        "country": "马来西亚",
+        "architect": "Eleena Jamil Architect",
+        "area": "2440 m²",
+        "year": "2026",
+        "brands": [
+          "Ecopeal Recycled Roofing",
+          "Shamrock Arena (M) Sdn. Bhd"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "马来西亚",
+      "city": "Kuala Lumpur",
+      "architect": "Eleena Jamil Architect",
+      "heat_score": 4.0,
+      "quality_score": 40.0,
+      "score": 44.0,
+      "reasons": [
+        "热度 4.0：中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「景观」+3；地域「马来西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Kingdom Tower in Riyadh damaged by Houthi strike",
+      "url": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "summary": "An attack by Yemen's Houthi group has damaged the 99-storey Kingdom Tower in Riyadh and reportedly injured at least 13 people. The glass skyscraper, distinguished by its inverted arched opening and skybridge, was damaged on Tuesday night by a projectile launched by Houthis. View this post on Instagram Damage to the 300-metre-tall tower is currently being assessed. It is unclear whether it was hit ",
+      "published_at": "2026-12-09T18:45:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "商业",
+      "region": "Riyadh",
+      "city": "",
+      "architect": "Houthi strike",
+      "heat_score": 12.0,
+      "quality_score": 24.6,
+      "score": 36.6,
+      "reasons": [
+        "热度 12.0：Dezeen 首页第 7 位→12.0",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「商业」+3；地域「Riyadh」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Curving glass walls wrap minimalist cafe on Chinese lake by LZA",
+      "url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg",
+      "summary": "Chinese architecture studio LZA has completed a cafe pavilion on a tree-filled lake island in Chengdu , using curving glass walls and mirrored surfaces to make the structure \"recede into the background\". Named Luner Coffee, the cafe sits on a small island in a lake in the Luxelakes Eco-City Development, a new district containing residential, business and recreational spaces. LZA designed the cafe ",
+      "published_at": "2026-12-09T19:30:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T18:16:33+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Chengdu",
+      "city": "",
+      "architect": "LZA",
+      "heat_score": 14.7,
+      "quality_score": 18.6,
+      "score": 33.3,
+      "reasons": [
+        "热度 14.7：Dezeen 首页第 3 位→14.7",
+        "质量 18.6：站点权重0.95→7.6；类型「住宅」+3；地域「Chengdu」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
