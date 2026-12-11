@@ -3,12 +3,12 @@
   "window_start": "2026-12-04",
   "window_end": "2026-12-10",
   "window_days": 7,
-  "generated_at": "2026-12-11T19:29:20+08:00",
+  "generated_at": "2026-12-11T20:50:20+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 64,
+      "total": 65,
       "oldest": "2026-11-11",
       "newest": "2026-12-11",
       "hit": 102,
@@ -18,7 +18,7 @@
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 63,
+      "total": 64,
       "oldest": "2026-11-10",
       "newest": "2026-12-11",
       "hit": 98,
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 338,
-  "new_stored": 52,
-  "store_total": 3117,
+  "new_stored": 12,
+  "store_total": 3129,
   "after_dedupe": 182,
   "noise_count": 14,
   "heat_signal_count": 126,
-  "heat_hit_count": 48,
+  "heat_hit_count": 41,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
@@ -168,24 +168,24 @@
       "summary": "景观  告别旧门庭，桂语山房满觉陇店毗邻重启 2026.12.09 收藏 分享",
       "published_at": "2026-12-09T16:31:49+08:00",
       "first_seen": "2026-12-09T16:35:52+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 5 名 · 阅读 1876 次"
+        "谷德 7 天最热 第 5 名 · 阅读 1884 次"
       ],
-      "views": 1876,
+      "views": 1884,
       "heat_rank": 5,
       "is_project": true,
       "btype": "景观",
       "region": "杭州",
       "city": "",
       "architect": "七月合作社",
-      "heat_score": 31.1,
+      "heat_score": 30.8,
       "quality_score": 33.4,
-      "score": 64.5,
+      "score": 64.2,
       "reasons": [
-        "热度 31.1：谷德 7 天最热 第 5 名 · 阅读 1876 次→31.1",
+        "热度 30.8：谷德 7 天最热 第 5 名 · 阅读 1884 次→30.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「杭州」+3；封面图+2"
       ],
       "rank": 1
@@ -200,27 +200,27 @@
       "summary": "景观  城江双向赋能的复合型公共节点 2026.12.08 收藏 分享",
       "published_at": "2026-12-08T08:56:42+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {
         "area": "2700 m²",
         "photographer": "章鱼见筑"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1840 次"
+        "谷德 7 天最热 第 6 名 · 阅读 1848 次"
       ],
-      "views": 1840,
+      "views": 1848,
       "heat_rank": 6,
       "is_project": true,
       "btype": "景观",
       "region": "台州",
       "city": "",
       "architect": "",
-      "heat_score": 30.5,
+      "heat_score": 30.2,
       "quality_score": 33.4,
-      "score": 63.9,
+      "score": 63.6,
       "reasons": [
-        "热度 30.5：谷德 7 天最热 第 6 名 · 阅读 1840 次→30.5",
+        "热度 30.2：谷德 7 天最热 第 6 名 · 阅读 1848 次→30.2",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「台州」+3；封面图+2"
       ],
       "rank": 2
@@ -235,27 +235,27 @@
       "summary": "建筑  坂田之丘 2026.12.08 收藏 分享",
       "published_at": "2026-12-08T15:05:27+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {
         "area": "73,592 m²",
         "year": "2020"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1827 次"
+        "谷德 7 天最热 第 7 名 · 阅读 1831 次"
       ],
-      "views": 1827,
+      "views": 1831,
       "heat_rank": 7,
       "is_project": true,
       "btype": "文化",
       "region": "深圳",
       "city": "",
       "architect": "",
-      "heat_score": 30.3,
+      "heat_score": 29.9,
       "quality_score": 33.4,
-      "score": 63.7,
+      "score": 63.3,
       "reasons": [
-        "热度 30.3：谷德 7 天最热 第 7 名 · 阅读 1827 次→30.3",
+        "热度 29.9：谷德 7 天最热 第 7 名 · 阅读 1831 次→29.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「深圳」+3；封面图+2"
       ],
       "rank": 3
@@ -270,24 +270,24 @@
       "summary": "建筑  关于场地、视线与时间的空间隐现 2026.12.08 收藏 分享",
       "published_at": "2026-12-08T14:42:32+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1677 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1686 次"
       ],
-      "views": 1677,
+      "views": 1686,
       "heat_rank": 10,
       "is_project": true,
       "btype": "住宅",
       "region": "无锡",
       "city": "",
       "architect": "上瑞元筑",
-      "heat_score": 27.8,
+      "heat_score": 27.6,
       "quality_score": 33.4,
-      "score": 61.2,
+      "score": 61.0,
       "reasons": [
-        "热度 27.8：谷德 7 天最热 第 10 名 · 阅读 1677 次→27.8",
+        "热度 27.6：谷德 7 天最热 第 10 名 · 阅读 1686 次→27.6",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「无锡」+3；封面图+2"
       ],
       "rank": 4
@@ -302,26 +302,26 @@
       "summary": "建筑  山水之间，“办公”亦可纵情 2026.12.07 收藏 分享",
       "published_at": "2026-12-07T14:48:08+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {
         "photographer": "直角建筑摄影"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1579 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1581 次"
       ],
-      "views": 1579,
+      "views": 1581,
       "heat_rank": 11,
       "is_project": true,
       "btype": "办公",
       "region": "杭州",
       "city": "",
       "architect": "九米设计",
-      "heat_score": 26.2,
+      "heat_score": 25.9,
       "quality_score": 33.4,
-      "score": 59.6,
+      "score": 59.3,
       "reasons": [
-        "热度 26.2：谷德 7 天最热 第 11 名 · 阅读 1579 次→26.2",
+        "热度 25.9：谷德 7 天最热 第 11 名 · 阅读 1581 次→25.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「办公」+3；地域「杭州」+3；封面图+2"
       ],
       "rank": 5
@@ -336,7 +336,7 @@
       "summary": "十二月 10 © Lars Gruber + 19 • Giessen, 德国 建筑师: Snøhetta , Studio AW 面积 该建筑项目的领域 面积: 25000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1190080/heyligenstaedt-shang-wu-yuan-qu-snohetta-plus-studio-aw Pilar Caballero 阅读更多 »",
       "published_at": "2026-12-10T23:00:00+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "alt_url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
       "bilingual": true,
       "meta": {
@@ -350,18 +350,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
       "btype": null,
       "region": "德国",
       "city": "Giessen",
       "architect": "Snøhetta , Studio AW",
-      "heat_score": 9.4,
+      "heat_score": 7.3,
       "quality_score": 40.0,
-      "score": 49.4,
+      "score": 47.3,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；知名事务所+6；地域「德国」+3；封面图+2；含面积数据+2"
       ],
       "rank": 6
@@ -376,7 +376,7 @@
       "summary": "十二月 10 © Sebastian van Damme + 17 • Amsterdam, 尼德兰 建筑师: Powerhouse Company 面积 该建筑项目的领域 面积: 39000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189989/this-powerhouse-company Nina Vuga 阅读更多 »",
       "published_at": "2026-12-10T20:00:00+08:00",
       "first_seen": "2026-12-10T20:03:55+08:00",
-      "last_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "alt_url": "https://www.archdaily.com/1189982/this-powerhouse-company",
       "bilingual": true,
       "meta": {
@@ -390,18 +390,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 13 位"
+        "ArchDaily中国 首页第 18 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "尼德兰",
       "city": "Amsterdam",
       "architect": "Powerhouse Company",
-      "heat_score": 9.0,
+      "heat_score": 6.9,
       "quality_score": 40.0,
-      "score": 49.0,
+      "score": 46.9,
       "reasons": [
-        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "热度 6.9：ArchDaily中国 首页第 18 位→2.9；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「尼德兰」+3；封面图+2；含面积数据+2"
       ],
       "rank": 7
@@ -437,19 +437,17 @@
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 16 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "住宅",
       "region": "法国",
       "city": "Saint-Germain-en-Laye",
       "architect": "SAME architectes",
-      "heat_score": 7.8,
+      "heat_score": 4.0,
       "quality_score": 40.0,
-      "score": 47.8,
+      "score": 44.0,
       "reasons": [
-        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
+        "热度 4.0：中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 8
@@ -493,34 +491,32 @@
       "rank": 9
     },
     {
-      "source": "Designboom",
-      "weight": 0.82,
-      "lang": "en",
-      "title": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension",
-      "url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki",
-      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-700-500x400-22b08q85r363.jpg",
-      "summary": "circular museum pavilion completes in Helsinki &nbsp; The National Museum of Finland in Helsinki is set to reopen on April 3rd, 2027, following a three-year renovation and expansion that introduces a circular glass pavilion by JKMM Architects . Seven years after the Finnish studio won the international design competition with its proposal titled ‘Atlas,’ the building now stands alongside the museu",
-      "published_at": "2026-12-10T05:35:48+08:00",
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "雅礼中学体育馆拆除重建，方舟叠构 / 中机国际工程设计研究院",
+      "url": "https://www.archiposition.com/items/cbd3c4a963",
+      "cover": "https://image.archiposition.com/2026/12/81796874696.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将大尺度的比赛场馆置于上部，小尺度的日常空间留在下部并向学生敞开。",
+      "published_at": "2026-12-10T14:19:33+08:00",
       "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-10T20:03:55+08:00",
+      "last_seen": "2026-12-11T20:50:15+08:00",
       "meta": {
-        "area": "6,000 m²"
+        "area": "60031 m²"
       },
       "strong_heat": false,
-      "heat_labels": [
-        "Designboom 首页第 7 位"
-      ],
-      "is_project": false,
-      "btype": "文化",
-      "region": "芬兰",
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "体育",
+      "region": "方舟叠构",
       "city": "",
       "architect": "",
-      "heat_score": 9.0,
-      "quality_score": 23.6,
-      "score": 32.6,
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
-        "热度 9.0：Designboom 首页第 7 位→9.0",
-        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；地域「芬兰」+3；封面图+2"
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「体育」+3；地域「方舟叠构」+3；封面图+2"
       ],
       "rank": 10
     }
