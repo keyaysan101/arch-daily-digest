@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-10",
+  "window_start": "2026-12-04",
+  "window_end": "2026-12-10",
+  "window_days": 7,
+  "generated_at": "2026-12-11T19:29:20+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-11",
+      "newest": "2026-12-11",
+      "hit": 102,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 63,
+      "oldest": "2026-11-10",
+      "newest": "2026-12-11",
+      "hit": 98,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-04",
+      "newest": "2026-12-11",
+      "hit": 51,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-05",
+      "newest": "2026-12-11",
+      "hit": 50,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-10",
+      "newest": "2026-12-11",
+      "hit": 16,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 13,
+      "oldest": "2026-12-10",
+      "newest": "2026-12-11",
+      "hit": 20,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-27",
+      "newest": "2026-12-07",
+      "hit": 1,
+      "stale_days": 3,
+      "stale": false
+    }
+  ],
+  "candidate_count": 338,
+  "new_stored": 52,
+  "store_total": 3117,
+  "after_dedupe": 182,
+  "noise_count": 14,
+  "heat_signal_count": 126,
+  "heat_hit_count": 48,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "A Former Prison Transformed into a Cathedral and a Pavilion Addressing the Water Crisis: This Week's Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190072/a-former-prison-transformed-into-a-cathedral-and-a-pavilion-addressing-the-water-crisis-this-weeks-review"
+    },
+    {
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin"
+    },
+    {
+      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom"
+    },
+    {
+      "title": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine"
+    },
+    {
+      "title": "\"Engaging\" Dezeen Weekly wins Podcast of the Year at International Building Press Awards",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards"
+    },
+    {
+      "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    },
+    {
+      "title": "Six inside-out buildings that lay bare their bones",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup"
+    },
+    {
+      "title": "Eight home interiors that embrace the mood of Aqua Splash",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook"
+    },
+    {
+      "title": "This week Pantone revealed its Colour of the Year",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week"
+    },
+    {
+      "title": "Nine illuminating lighting designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/illuminating-lighting-designs-dezeen-showroom"
+    },
+    {
+      "title": "Who is Ola Znad? Meet the architect Yasmeen Lari says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/04/ola-znad-interview-yasmeen-lari-20x20"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "桂语山房满觉陇店，杭州 / 七月合作社",
+      "url": "https://www.gooood.cn/guiyu-shanfang-manjuelong-by-july-design-group.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/guiyu-manjuelong-july-20261208-cover-472x303.jpg",
+      "summary": "景观  告别旧门庭，桂语山房满觉陇店毗邻重启 2026.12.09 收藏 分享",
+      "published_at": "2026-12-09T16:31:49+08:00",
+      "first_seen": "2026-12-09T16:35:52+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 5 名 · 阅读 1876 次"
+      ],
+      "views": 1876,
+      "heat_rank": 5,
+      "is_project": true,
+      "btype": "景观",
+      "region": "杭州",
+      "city": "",
+      "architect": "七月合作社",
+      "heat_score": 31.1,
+      "quality_score": 33.4,
+      "score": 64.5,
+      "reasons": [
+        "热度 31.1：谷德 7 天最热 第 5 名 · 阅读 1876 次→31.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "永宁塔桥，台州 / 同济原作工作室",
+      "url": "https://www.gooood.cn/yongning-tower-bridge-by-original-design-studio-tjad.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/yongning-tower-bridge-cover-472x303.jpg",
+      "summary": "景观  城江双向赋能的复合型公共节点 2026.12.08 收藏 分享",
+      "published_at": "2026-12-08T08:56:42+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "meta": {
+        "area": "2700 m²",
+        "photographer": "章鱼见筑"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 6 名 · 阅读 1840 次"
+      ],
+      "views": 1840,
+      "heat_rank": 6,
+      "is_project": true,
+      "btype": "景观",
+      "region": "台州",
+      "city": "",
+      "architect": "",
+      "heat_score": 30.5,
+      "quality_score": 33.4,
+      "score": 63.9,
+      "reasons": [
+        "热度 30.5：谷德 7 天最热 第 6 名 · 阅读 1840 次→30.5",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「台州」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "坂田文体中心，深圳 / BCCI多线建筑工作室",
+      "url": "https://www.gooood.cn/bantian-cultural-and-sports-center-by-bcci.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-6y0-472x303.png",
+      "summary": "建筑  坂田之丘 2026.12.08 收藏 分享",
+      "published_at": "2026-12-08T15:05:27+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "meta": {
+        "area": "73,592 m²",
+        "year": "2020"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 7 名 · 阅读 1827 次"
+      ],
+      "views": 1827,
+      "heat_rank": 7,
+      "is_project": true,
+      "btype": "文化",
+      "region": "深圳",
+      "city": "",
+      "architect": "",
+      "heat_score": 30.3,
+      "quality_score": 33.4,
+      "score": 63.7,
+      "reasons": [
+        "热度 30.3：谷德 7 天最热 第 7 名 · 阅读 1827 次→30.3",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「深圳」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "瑞舍：江南民居语境中传统与现代的层次性对话，无锡 / 上瑞元筑",
+      "url": "https://www.gooood.cn/ruishe-by-s5-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/1-ksg-472x303.png",
+      "summary": "建筑  关于场地、视线与时间的空间隐现 2026.12.08 收藏 分享",
+      "published_at": "2026-12-08T14:42:32+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1677 次"
+      ],
+      "views": 1677,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "无锡",
+      "city": "",
+      "architect": "上瑞元筑",
+      "heat_score": 27.8,
+      "quality_score": 33.4,
+      "score": 61.2,
+      "reasons": [
+        "热度 27.8：谷德 7 天最热 第 10 名 · 阅读 1677 次→27.8",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「无锡」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "杭州象山印 / 九米设计",
+      "url": "https://www.gooood.cn/xiangshan-yin-hangzhou-by-9m-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/1-cp1-472x303.png",
+      "summary": "建筑  山水之间，“办公”亦可纵情 2026.12.07 收藏 分享",
+      "published_at": "2026-12-07T14:48:08+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "meta": {
+        "photographer": "直角建筑摄影"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1579 次"
+      ],
+      "views": 1579,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "办公",
+      "region": "杭州",
+      "city": "",
+      "architect": "九米设计",
+      "heat_score": 26.2,
+      "quality_score": 33.4,
+      "score": 59.6,
+      "reasons": [
+        "热度 26.2：谷德 7 天最热 第 11 名 · 阅读 1579 次→26.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「办公」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Heyligenstaedt 商务园区 / Snøhetta + Studio AW",
+      "url": "https://www.archdaily.cn/zh/1190080/heyligenstaedt-shang-wu-yuan-qu-snohetta-plus-studio-aw",
+      "cover": "https://images.adsttc.com/media/images/6b19/80cf/1c72/c96d/fef3/be78/newsletter/heyligenstaedt-business-park-snohetta_3.jpg?1796833586",
+      "summary": "十二月 10 © Lars Gruber + 19 • Giessen, 德国 建筑师: Snøhetta , Studio AW 面积 该建筑项目的领域 面积: 25000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1190080/heyligenstaedt-shang-wu-yuan-qu-snohetta-plus-studio-aw Pilar Caballero 阅读更多 »",
+      "published_at": "2026-12-10T23:00:00+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "alt_url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Lars Gruber",
+        "image_count": 19,
+        "city": "Giessen",
+        "country": "德国",
+        "architect": "Snøhetta , Studio AW",
+        "area": "25000 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "德国",
+      "city": "Giessen",
+      "architect": "Snøhetta , Studio AW",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；知名事务所+6；地域「德国」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "THIS. / Powerhouse Company",
+      "url": "https://www.archdaily.cn/zh/1189989/this-powerhouse-company",
+      "cover": "https://images.adsttc.com/media/images/6b18/4fb8/205a/8d68/2046/adf5/newsletter/this-powerhouse-company_5.jpg?1796755395",
+      "summary": "十二月 10 © Sebastian van Damme + 17 • Amsterdam, 尼德兰 建筑师: Powerhouse Company 面积 该建筑项目的领域 面积: 39000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1189989/this-powerhouse-company Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-10T20:00:00+08:00",
+      "first_seen": "2026-12-10T20:03:55+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "alt_url": "https://www.archdaily.com/1189982/this-powerhouse-company",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Sebastian van Damme",
+        "image_count": 17,
+        "city": "Amsterdam",
+        "country": "尼德兰",
+        "architect": "Powerhouse Company",
+        "area": "39000 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "尼德兰",
+      "city": "Amsterdam",
+      "architect": "Powerhouse Company",
+      "heat_score": 9.0,
+      "quality_score": 40.0,
+      "score": 49.0,
+      "reasons": [
+        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「尼德兰」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Les Attiques 学生公寓 / SAME architectes",
+      "url": "https://www.archdaily.cn/zh/1190031/les-attiques-xue-sheng-gong-yu-same-architectes",
+      "cover": "https://images.adsttc.com/media/images/6b18/b588/1c72/c96d/fef3/bb3d/newsletter/les-attiques-student-housing-same-architectes_1.jpg?1796781509",
+      "summary": "十二月 10 © 11H45 + 18 • Saint-Germain-en-Laye, 法国 建筑师: SAME architectes 面积 该建筑项目的领域 面积: 1200 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Algo , Bahnostrase , Charme Ossature , Cynéo , Kircaldy , +2 Méo , Piveteau bois -2 https://www.archdaily.cn/zh/1190031/les-attiques-xue-sheng-gong-yu-same-architectes Pilar Caballero 阅读更多 »",
+      "published_at": "2026-12-10T19:00:00+08:00",
+      "first_seen": "2026-12-10T20:03:55+08:00",
+      "last_seen": "2026-12-11T19:29:11+08:00",
+      "alt_url": "https://www.archdaily.com/1190001/les-attiques-student-housing-same-architectes",
+      "bilingual": true,
+      "meta": {
+        "photographer": "11H45",
+        "image_count": 18,
+        "city": "Saint-Germain-en-Laye",
+        "country": "法国",
+        "architect": "SAME architectes",
+        "area": "1200 m²",
+        "year": "2026",
+        "brands": [
+          "Algo",
+          "Bahnostrase",
+          "Charme Ossature",
+          "Cynéo",
+          "Kircaldy",
+          "+2 Méo"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 16 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "法国",
+      "city": "Saint-Germain-en-Laye",
+      "architect": "SAME architectes",
+      "heat_score": 7.8,
+      "quality_score": 40.0,
+      "score": 47.8,
+      "reasons": [
+        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "凌家滩遗址博物馆 / 杰地设计集团",
+      "url": "https://www.archdaily.cn/zh/1189943/ling-jia-tan-yi-zhi-bo-wu-guan-gad-architecture",
+      "cover": "https://images.adsttc.com/media/images/6b17/a72f/1c13/4b00/01b8/8617/newsletter/11.jpg?1796712277",
+      "summary": "十二月 10 © 奥观建筑视觉 + 15 • Maanshan, 中国 建筑师: 杰地设计集团 面积 该建筑项目的领域 面积: 23980 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1189943/ling-jia-tan-yi-zhi-bo-wu-guan-gad-architecture Xiaoyin Kuang 阅读更多 »",
+      "published_at": "2026-12-10T13:00:00+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
+      "alt_url": "https://www.archdaily.com/1189942/lingjiatan-archaeological-site-museum-gad-architecture",
+      "bilingual": true,
+      "meta": {
+        "photographer": "奥观建筑视觉",
+        "image_count": 15,
+        "city": "Maanshan",
+        "country": "中国",
+        "architect": "杰地设计集团",
+        "area": "23980 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "文化",
+      "region": "中国",
+      "city": "Maanshan",
+      "architect": "杰地设计集团",
+      "heat_score": 4.0,
+      "quality_score": 40.0,
+      "score": 44.0,
+      "reasons": [
+        "热度 4.0：中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「文化」+3；地域「中国」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension",
+      "url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-700-500x400-22b08q85r363.jpg",
+      "summary": "circular museum pavilion completes in Helsinki &nbsp; The National Museum of Finland in Helsinki is set to reopen on April 3rd, 2027, following a three-year renovation and expansion that introduces a circular glass pavilion by JKMM Architects . Seven years after the Finnish studio won the international design competition with its proposal titled ‘Atlas,’ the building now stands alongside the museu",
+      "published_at": "2026-12-10T05:35:48+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-10T20:03:55+08:00",
+      "meta": {
+        "area": "6,000 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": "芬兰",
+      "city": "",
+      "architect": "",
+      "heat_score": 9.0,
+      "quality_score": 23.6,
+      "score": 32.6,
+      "reasons": [
+        "热度 9.0：Designboom 首页第 7 位→9.0",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；地域「芬兰」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

@@ -2435,5 +2435,49 @@
  },
  "https://www.archiposition.com/items/877b7416d7": {
   "area": "2,636.19 m²"
+ },
+ "https://www.gooood.cn/guiyu-shanfang-manjuelong-by-july-design-group.htm": {},
+ "https://www.gooood.cn/yongning-tower-bridge-by-original-design-studio-tjad.htm": {
+  "area": "2700 m²",
+  "photographer": "章鱼见筑"
+ },
+ "https://www.gooood.cn/bantian-cultural-and-sports-center-by-bcci.htm": {
+  "area": "73,592 m²",
+  "year": "2020"
+ },
+ "https://www.gooood.cn/ruishe-by-s5-design.htm": {},
+ "https://www.gooood.cn/xiangshan-yin-hangzhou-by-9m-design.htm": {
+  "photographer": "直角建筑摄影"
+ },
+ "https://www.archdaily.cn/zh/1190080/heyligenstaedt-shang-wu-yuan-qu-snohetta-plus-studio-aw": {
+  "year": "2026",
+  "photographer": "Lars Gruber",
+  "image_count": 27
+ },
+ "https://www.archdaily.cn/zh/1189989/this-powerhouse-company": {
+  "year": "2026",
+  "photographer": "Sebastian van Damme",
+  "image_count": 25
+ },
+ "https://www.archdaily.cn/zh/1190031/les-attiques-xue-sheng-gong-yu-same-architectes": {
+  "year": "2026",
+  "photographer": "11H45 , Schnepp Renou",
+  "brands": [
+   "Algo",
+   "Bahnostrase",
+   "Charme Ossature",
+   "Cynéo",
+   "Kircaldy",
+   "Méo"
+  ],
+  "image_count": 26
+ },
+ "https://www.archdaily.cn/zh/1189943/ling-jia-tan-yi-zhi-bo-wu-guan-gad-architecture": {
+  "year": "2025",
+  "photographer": "奥观建筑视觉",
+  "image_count": 22
+ },
+ "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki": {
+  "area": "6,000 m²"
  }
 }
