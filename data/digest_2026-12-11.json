@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-11",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
+  "window_days": 7,
+  "generated_at": "2026-12-12T19:47:45+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-12",
+      "newest": "2026-12-12",
+      "hit": 103,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 63,
+      "oldest": "2026-11-11",
+      "newest": "2026-12-12",
+      "hit": 101,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-04",
+      "newest": "2026-12-12",
+      "hit": 52,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-06",
+      "newest": "2026-12-12",
+      "hit": 54,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 5,
+      "oldest": "2026-12-11",
+      "newest": "2026-12-12",
+      "hit": 15,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 13,
+      "oldest": "2026-12-10",
+      "newest": "2026-12-11",
+      "hit": 24,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-30",
+      "newest": "2026-12-11",
+      "hit": 2,
+      "stale_days": 0,
+      "stale": false
+    }
+  ],
+  "candidate_count": 351,
+  "new_stored": 27,
+  "store_total": 3156,
+  "after_dedupe": 194,
+  "noise_count": 14,
+  "heat_signal_count": 126,
+  "heat_hit_count": 64,
+  "out_of_window_count": 3,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview"
+    },
+    {
+      "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom"
+    },
+    {
+      "title": "A Former Prison Transformed into a Cathedral and a Pavilion Addressing the Water Crisis: This Week's Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190072/a-former-prison-transformed-into-a-cathedral-and-a-pavilion-addressing-the-water-crisis-this-weeks-review"
+    },
+    {
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin"
+    },
+    {
+      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom"
+    },
+    {
+      "title": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine"
+    },
+    {
+      "title": "\"Engaging\" Dezeen Weekly wins Podcast of the Year at International Building Press Awards",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards"
+    },
+    {
+      "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    },
+    {
+      "title": "Six inside-out buildings that lay bare their bones",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup"
+    },
+    {
+      "title": "Eight home interiors that embrace the mood of Aqua Splash",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/aqua-splash-interiors-pantone-lookbook"
+    },
+    {
+      "title": "This week Pantone revealed its Colour of the Year",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week"
+    }
+  ],
+  "items": [
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Dezeen launches 20x20 project to identify the architects and designers to watch over the next 20 years",
+      "url": "https://www.dezeen.com/2026/11/17/dezeen-20x20-birthday",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/11/20x20-series-dezeen_dezeen_2364_col_0-1024x1024.jpg",
+      "summary": "Today is Dezeen's 20th birthday, and to celebrate we launch our 20x20 project in partnership with Kohler. For the series we've asked 20 architects and designers who have had a major impact over the past 20 years to each select an architect or designer that they believe will have the biggest impact over the next 20 years. Called 20x20, the project aims to celebrate the past 20 years of Dezeen while",
+      "published_at": "2026-11-17T20:26:29+08:00",
+      "first_seen": "2026-11-18T11:33:00+08:00",
+      "last_seen": "2026-11-24T15:37:32+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "Dezeen 热门榜 第 1 名",
+        "Dezeen 首页第 23 位"
+      ],
+      "heat_rank": 1,
+      "is_project": false,
+      "btype": null,
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 36.3,
+      "quality_score": 18.6,
+      "score": 54.9,
+      "reasons": [
+        "热度 36.3：Dezeen 热门榜 第 1 名、Dezeen 首页第 23 位→36.3",
+        "质量 18.6：站点权重0.95→7.6；知名事务所+6；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "松树岛度假屋，加拿大 / Thom Fougere & Bureau Tempo",
+      "url": "https://www.gooood.cn/pine-island-cottage-by-thom-fougere-bureau-tempo.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/09/01-pine-island-cottage-by-thom-fougere-bureau-tempo-472x303.jpg",
+      "summary": "建筑  丰富人与空间之间的感官交流 2026.12.08 收藏 分享",
+      "published_at": "2026-12-08T08:30:26+08:00",
+      "first_seen": "2026-12-08T15:30:28+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1552 次"
+      ],
+      "views": 1552,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "酒店",
+      "region": "加拿大",
+      "city": "",
+      "architect": "Thom Fougere & Bureau Tempo",
+      "heat_score": 24.0,
+      "quality_score": 33.4,
+      "score": 57.4,
+      "reasons": [
+        "热度 24.0：谷德 7 天最热 第 12 名 · 阅读 1552 次→24.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「加拿大」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Pembroke Mill Lane / Haworth Tompkins",
+      "url": "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b19/5b1a/205a/8d71/0ca2/1568/slideshow/pembroke-mill-lane-haworth-tompkins_34.jpg?1796823884&format=webp&width=640&height=580",
+      "summary": "December 11 © Fred Howarth + 41 Campus , University , Refurbishment • United Kingdom Architects: Haworth Tompkins Area Area of this architecture project Area: 7617 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Artisan of Devizes , Domus , Eurban , FS Windows , Hakwood , +5 IdealCombi , NA , Piteq ",
+      "published_at": "2026-12-11T23:00:00+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {
+        "photographer": "Fred Howarth",
+        "image_count": 41,
+        "architect": "Haworth Tompkins",
+        "area": "7617 m²",
+        "year": "2025",
+        "brands": [
+          "Artisan of Devizes",
+          "Domus",
+          "Eurban",
+          "FS Windows",
+          "Hakwood",
+          "+5 IdealCombi"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "教育",
+      "region": "英国",
+      "city": "",
+      "architect": "Haworth Tompkins",
+      "heat_score": 15.6,
+      "quality_score": 40.0,
+      "score": 55.6,
+      "reasons": [
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；类型「教育」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "威力传动主齿轮箱智慧工厂 / ZZT工业建筑",
+      "url": "https://www.archdaily.cn/zh/1189949/wei-li-chuan-dong-zhu-chi-lun-xiang-zhi-hui-gong-han-zztgong-ye-jian-zhu",
+      "cover": "https://images.adsttc.com/media/images/6b17/b157/1c13/4b00/01b8/864c/newsletter/18.jpg?1796714965",
+      "summary": "十二月 11 © schranimage + 36 • Yin Chuan Shi, 中国 建筑师: ZZT工业建筑 面积 该建筑项目的领域 面积: 295710 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Butler Manufacturing https://www.archdaily.cn/zh/1189949/wei-li-chuan-dong-zhu-chi-lun-xiang-zhi-hui-gong-han-zztgong-ye-jian-zhu Xiaoyin Kuang 阅读更多 »",
+      "published_at": "2026-12-11T13:00:00+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "alt_url": "https://www.archdaily.com/1189946/weili-transmission-main-gearbox-smart-factory-zzt-industrial-buildings",
+      "bilingual": true,
+      "meta": {
+        "photographer": "schranimage",
+        "image_count": 36,
+        "city": "Yin Chuan Shi",
+        "country": "中国",
+        "architect": "ZZT工业建筑",
+        "area": "295710 m²",
+        "year": "2026",
+        "brands": [
+          "Butler Manufacturing"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 18 位"
+      ],
+      "is_project": true,
+      "btype": "工业",
+      "region": "中国",
+      "city": "Yin Chuan Shi",
+      "architect": "ZZT工业建筑",
+      "heat_score": 14.4,
+      "quality_score": 40.0,
+      "score": 54.4,
+      "reasons": [
+        "热度 14.4：ArchDaily中国 首页第 18 位→2.9；2 家媒体报道+7.5；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集36张+8；类型「工业」+3；地域「中国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Laguna Bay 住宅 / SAOTA",
+      "url": "https://www.archdaily.cn/zh/1190062/laguna-bay-zhu-zhai-saota",
+      "cover": "https://images.adsttc.com/media/images/6b19/bc3e/205a/8d52/a6f6/f34e/newsletter/laguna-bay-residence-saota_12.jpg?1796848724",
+      "summary": "十二月 11 © Adam Letch + 19 • Abidjan, 象牙海岸 建筑师: SAOTA 面积 该建筑项目的领域 面积: 55972 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190062/laguna-bay-zhu-zhai-saota Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-11T16:00:00+08:00",
+      "first_seen": "2026-12-11T20:50:15+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "alt_url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Adam Letch",
+        "image_count": 19,
+        "city": "Abidjan",
+        "country": "象牙海岸",
+        "architect": "SAOTA",
+        "area": "55972 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 16 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "象牙海岸",
+      "city": "Abidjan",
+      "architect": "SAOTA",
+      "heat_score": 7.8,
+      "quality_score": 40.0,
+      "score": 47.8,
+      "reasons": [
+        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；类型「住宅」+3；地域「象牙海岸」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Turku Music Centre Fuuga / PES-Architects",
+      "url": "https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects",
+      "cover": "https://images.adsttc.com/media/images/6b19/54e7/1c72/c96d/fef3/bcbb/newsletter/turku-music-centre-fuuga-pes-architects_1.jpg?1796822273",
+      "summary": "December 11 © Marc Goodwin + 41 Music Venue • Turku, Finland Architects: PES-Architects Area Area of this architecture project Area: 15300 m² Year Completion year of this architecture project Year: 2026 Professionals: Akukon, Kahle Acoustics , Hartela , WSP Finland , Laidun-design https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects Andreas Luco Read more »",
+      "published_at": "2026-12-11T19:00:00+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {
+        "photographer": "Marc Goodwin",
+        "image_count": 41,
+        "city": "Turku",
+        "country": "Finland",
+        "architect": "PES-Architects",
+        "area": "15300 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 17 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "芬兰",
+      "city": "Turku",
+      "architect": "PES-Architects",
+      "heat_score": 7.3,
+      "quality_score": 40.0,
+      "score": 47.3,
+      "reasons": [
+        "热度 7.3：ArchDaily 首页第 17 位→7.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；地域「芬兰」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "南京陶谷聚场改造 / 衡建筑",
+      "url": "https://www.gooood.cn/nanjing-taogu-hub-renovation-by-modum-atelier.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/11-5zg-472x303.jpg",
+      "summary": "景观  社区里的粉色记忆：一次微观的城市织补 2026.12.11 收藏 分享",
+      "published_at": "2026-12-11T10:55:13+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {
+        "photographer": "刘国威"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "南京",
+      "city": "",
+      "architect": "衡建筑",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「景观」+3；地域「南京」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "建筑学院",
+      "weight": 0.65,
+      "lang": "zh",
+      "title": "The Glaze Cafe瓷房子咖啡 / Wutopia Lab",
+      "url": "https://www.archcollege.com/106271.html",
+      "cover": "https://www.archcollege.com/wp-content/uploads/2025/10/ArchCollege-建筑学院-缩略图-1.webp",
+      "summary": "It walked out of the light. Anne Carson, &#8220;The Glass Essay&#8221; 01 为现有的房子穿上一件瓷外套 项目位于上海大宁绿地公园，紧邻Lake House，2025年正式运行。 受规范要求限制，设计不能对咖啡馆既有的气候边界进行改造。建筑师因此决定在现有气候边界之外，为它造一个视觉的外壳。 在甲方的建议下，建筑师尝试采用瓷砖幕墙。幕墙仿中国传统汝窑的冰裂纹。中国瓷器在宋代追求的是玉一般的效果，烧制难度非常大。 这层幕墙罩在原来的气候边界之外，带来两个直接结果：一是可以保证施工速度；二是不改变原来的建筑面积，也不触动建筑已经形成的保温与防水系统。因此，整个瓷砖幕墙被设计为开放幕墙。 02 十二天 这层瓷砖外壳只用了12天，就罩在了原来20平方米的房子外面，彻底改变了这座房子在竹林与绿化环绕中的视觉形象。 03 内部的两条",
+      "published_at": "2026-12-11T22:06:50+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {
+        "area": "20 m²",
+        "photographer": "Daily建筑摄影｜刘国威"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "建筑学院 首页第 1 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "上海",
+      "city": "",
+      "architect": "Wutopia Lab",
+      "heat_score": 8.0,
+      "quality_score": 31.2,
+      "score": 39.2,
+      "reasons": [
+        "热度 8.0：建筑学院 首页第 1 位→8.0",
+        "质量 31.2：建成项目格式+18；站点权重0.65→5.2；类型「住宅」+3；地域「上海」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Foomann Architects carries out Victorian cottage revamp like a \"good car restoration\"",
+      "url": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_3-1024x1024.jpg",
+      "summary": "Melbourne studio Foomann Architects has completed its restoration of Haines II, a 19th-century weatherboard cottage , and added a contemporary extension concealed behind its original roofline. Situated on a 234-square-metre block in Melbourne's Hawthorn suburb, the Victorian home was updated with contemporary building practices and aesthetics, while its original character was preserved. According ",
+      "published_at": "2026-12-11T19:30:00+08:00",
+      "first_seen": "2026-12-11T20:50:15+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": "改造",
+      "region": "Melbourne",
+      "city": "",
+      "architect": "",
+      "heat_score": 12.7,
+      "quality_score": 24.6,
+      "score": 37.3,
+      "reasons": [
+        "热度 12.7：Dezeen 首页第 6 位→12.7",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「改造」+3；地域「Melbourne」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "AB住宅，澳大利亚 / Office MI—JI",
+      "url": "https://www.gooood.cn/ab-house-by-office-mi-ji.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-b1a-472x303.png",
+      "summary": "建筑  在分隔与连接之间灵活切换的海滨度假住宅 2026.12.11 收藏 分享",
+      "published_at": "2026-12-11T16:05:44+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-12T19:47:34+08:00",
+      "meta": {
+        "photographer": "Ben Hosking"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "澳大利亚",
+      "city": "",
+      "architect": "Office MI—JI",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「澳大利亚」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
