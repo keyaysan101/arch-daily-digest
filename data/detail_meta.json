@@ -2522,5 +2522,30 @@
  },
  "https://www.gooood.cn/ab-house-by-office-mi-ji.htm": {
   "photographer": "Ben Hosking"
+ },
+ "https://www.archdaily.cn/zh/1190148/pembroke-mill-lane-haworth-tompkins": {
+  "year": "2025",
+  "photographer": "Fred Howarth",
+  "brands": [
+   "Artisan of Devizes",
+   "Domus",
+   "Eurban",
+   "FS Windows",
+   "Hakwood",
+   "IdealCombi"
+  ],
+  "image_count": 48
+ },
+ "https://www.archdaily.cn/zh/1190100/knm-zhu-zhai-ken-workshop": {
+  "year": "2026",
+  "photographer": "Ernest Theofilus",
+  "brands": [
+   "Kohler",
+   "Astral Pipes",
+   "Bottega Artisan",
+   "Duravit",
+   "Quadra"
+  ],
+  "image_count": 23
  }
 }

@@ -3,7 +3,7 @@
   "window_start": "2026-12-05",
   "window_end": "2026-12-11",
   "window_days": 7,
-  "generated_at": "2026-12-12T19:47:45+08:00",
+  "generated_at": "2026-12-12T20:59:01+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 351,
-  "new_stored": 27,
-  "store_total": 3156,
+  "new_stored": 1,
+  "store_total": 3157,
   "after_dedupe": 194,
   "noise_count": 14,
   "heat_signal_count": 126,
-  "heat_hit_count": 64,
+  "heat_hit_count": 62,
   "out_of_window_count": 3,
   "count": 10,
   "noise": [
@@ -200,13 +200,13 @@
       "summary": "建筑  丰富人与空间之间的感官交流 2026.12.08 收藏 分享",
       "published_at": "2026-12-08T08:30:26+08:00",
       "first_seen": "2026-12-08T15:30:28+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1552 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1555 次"
       ],
-      "views": 1552,
+      "views": 1555,
       "heat_rank": 12,
       "is_project": true,
       "btype": "酒店",
@@ -217,54 +217,10 @@
       "quality_score": 33.4,
       "score": 57.4,
       "reasons": [
-        "热度 24.0：谷德 7 天最热 第 12 名 · 阅读 1552 次→24.0",
+        "热度 24.0：谷德 7 天最热 第 12 名 · 阅读 1555 次→24.0",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「加拿大」+3；封面图+2"
       ],
       "rank": 2
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Pembroke Mill Lane / Haworth Tompkins",
-      "url": "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins",
-      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b19/5b1a/205a/8d71/0ca2/1568/slideshow/pembroke-mill-lane-haworth-tompkins_34.jpg?1796823884&format=webp&width=640&height=580",
-      "summary": "December 11 © Fred Howarth + 41 Campus , University , Refurbishment • United Kingdom Architects: Haworth Tompkins Area Area of this architecture project Area: 7617 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Artisan of Devizes , Domus , Eurban , FS Windows , Hakwood , +5 IdealCombi , NA , Piteq ",
-      "published_at": "2026-12-11T23:00:00+08:00",
-      "first_seen": "2026-12-12T19:47:34+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
-      "meta": {
-        "photographer": "Fred Howarth",
-        "image_count": 41,
-        "architect": "Haworth Tompkins",
-        "area": "7617 m²",
-        "year": "2025",
-        "brands": [
-          "Artisan of Devizes",
-          "Domus",
-          "Eurban",
-          "FS Windows",
-          "Hakwood",
-          "+5 IdealCombi"
-        ]
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily 首页第 8 位"
-      ],
-      "is_project": true,
-      "btype": "教育",
-      "region": "英国",
-      "city": "",
-      "architect": "Haworth Tompkins",
-      "heat_score": 15.6,
-      "quality_score": 40.0,
-      "score": 55.6,
-      "reasons": [
-        "热度 15.6：ArchDaily 首页第 8 位→15.6",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；类型「教育」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
-      ],
-      "rank": 3
     },
     {
       "source": "ArchDaily",
@@ -292,20 +248,64 @@
         ]
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 18 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
       "btype": "工业",
       "region": "中国",
       "city": "Yin Chuan Shi",
       "architect": "ZZT工业建筑",
-      "heat_score": 14.4,
+      "heat_score": 11.5,
       "quality_score": 40.0,
-      "score": 54.4,
+      "score": 51.5,
       "reasons": [
-        "热度 14.4：ArchDaily中国 首页第 18 位→2.9；2 家媒体报道+7.5；中英双版+4",
+        "热度 11.5：2 家媒体报道+7.5；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集36张+8；类型「工业」+3；地域「中国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Pembroke Mill Lane / Haworth Tompkins",
+      "url": "https://www.archdaily.cn/zh/1190148/pembroke-mill-lane-haworth-tompkins",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b19/5b1a/205a/8d71/0ca2/1568/slideshow/pembroke-mill-lane-haworth-tompkins_34.jpg?1796823884&format=webp&width=640&height=580",
+      "summary": "十二月 11 © Fred Howarth + 41 • 英国 建筑师: Haworth Tompkins 面积 该建筑项目的领域 面积: 7617 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Artisan of Devizes , Domus , Eurban , FS Windows , Hakwood , +5 IdealCombi , NA , Piteq GenieMat FIT70 , Vandersander , Vobster -5 https://www.archdaily.cn/zh/1190148/pembroke-mill-lane-haworth-tompkins Andreas Luco 阅读更多 »",
+      "published_at": "2026-12-11T23:00:00+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
+      "alt_url": "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Fred Howarth",
+        "image_count": 41,
+        "architect": "Haworth Tompkins",
+        "area": "7617 m²",
+        "year": "2025",
+        "brands": [
+          "Artisan of Devizes",
+          "Domus",
+          "Eurban",
+          "FS Windows",
+          "Hakwood",
+          "+5 IdealCombi"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "英国",
+      "city": "",
+      "architect": "Haworth Tompkins",
+      "heat_score": 11.1,
+      "quality_score": 40.0,
+      "score": 51.1,
+      "reasons": [
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
@@ -319,7 +319,7 @@
       "summary": "十二月 11 © Adam Letch + 19 • Abidjan, 象牙海岸 建筑师: SAOTA 面积 该建筑项目的领域 面积: 55972 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190062/laguna-bay-zhu-zhai-saota Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-11T16:00:00+08:00",
       "first_seen": "2026-12-11T20:50:15+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "alt_url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
       "bilingual": true,
       "meta": {
@@ -333,18 +333,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 16 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "象牙海岸",
       "city": "Abidjan",
       "architect": "SAOTA",
-      "heat_score": 7.8,
+      "heat_score": 7.3,
       "quality_score": 40.0,
-      "score": 47.8,
+      "score": 47.3,
       "reasons": [
-        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；类型「住宅」+3；地域「象牙海岸」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
@@ -352,38 +352,47 @@
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "en",
-      "title": "Turku Music Centre Fuuga / PES-Architects",
-      "url": "https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects",
-      "cover": "https://images.adsttc.com/media/images/6b19/54e7/1c72/c96d/fef3/bcbb/newsletter/turku-music-centre-fuuga-pes-architects_1.jpg?1796822273",
-      "summary": "December 11 © Marc Goodwin + 41 Music Venue • Turku, Finland Architects: PES-Architects Area Area of this architecture project Area: 15300 m² Year Completion year of this architecture project Year: 2026 Professionals: Akukon, Kahle Acoustics , Hartela , WSP Finland , Laidun-design https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects Andreas Luco Read more »",
-      "published_at": "2026-12-11T19:00:00+08:00",
+      "lang": "zh",
+      "title": "KNM 住宅 / Ken Workshop",
+      "url": "https://www.archdaily.cn/zh/1190100/knm-zhu-zhai-ken-workshop",
+      "cover": "https://images.adsttc.com/media/images/6b1a/d8ec/1c72/c96d/fef3/c323/medium_jpg/knm-house-ken-workshop_17.jpg?1796921682",
+      "summary": "十二月 11 © Ernest Theofilus + 16 • Palembang, 印度尼西亚 建筑师: Ken Workshop 面积 该建筑项目的领域 面积: 550 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Kohler , Astral Pipes , Bottega Artisan , Duravit , Quadra https://www.archdaily.cn/zh/1190100/knm-zhu-zhai-ken-workshop Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-11T15:00:00+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
+      "alt_url": "https://www.archdaily.com/1190048/knm-house-ken-workshop",
+      "bilingual": true,
       "meta": {
-        "photographer": "Marc Goodwin",
-        "image_count": 41,
-        "city": "Turku",
-        "country": "Finland",
-        "architect": "PES-Architects",
-        "area": "15300 m²",
-        "year": "2026"
+        "photographer": "Ernest Theofilus",
+        "image_count": 16,
+        "city": "Palembang",
+        "country": "印度尼西亚",
+        "architect": "Ken Workshop",
+        "area": "550 m²",
+        "year": "2026",
+        "brands": [
+          "Kohler",
+          "Astral Pipes",
+          "Bottega Artisan",
+          "Duravit",
+          "Quadra"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 17 位"
+        "ArchDaily中国 首页第 18 位"
       ],
       "is_project": true,
-      "btype": null,
-      "region": "芬兰",
-      "city": "Turku",
-      "architect": "PES-Architects",
-      "heat_score": 7.3,
+      "btype": "住宅",
+      "region": "印度尼西亚",
+      "city": "Palembang",
+      "architect": "Ken Workshop",
+      "heat_score": 6.9,
       "quality_score": 40.0,
-      "score": 47.3,
+      "score": 46.9,
       "reasons": [
-        "热度 7.3：ArchDaily 首页第 17 位→7.3",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集41张+8；地域「芬兰」+3；封面图+2；含面积数据+2"
+        "热度 6.9：ArchDaily中国 首页第 18 位→2.9；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；类型「住宅」+3；地域「印度尼西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
@@ -397,7 +406,7 @@
       "summary": "景观  社区里的粉色记忆：一次微观的城市织补 2026.12.11 收藏 分享",
       "published_at": "2026-12-11T10:55:13+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "meta": {
         "photographer": "刘国威"
       },
@@ -427,7 +436,7 @@
       "summary": "It walked out of the light. Anne Carson, &#8220;The Glass Essay&#8221; 01 为现有的房子穿上一件瓷外套 项目位于上海大宁绿地公园，紧邻Lake House，2025年正式运行。 受规范要求限制，设计不能对咖啡馆既有的气候边界进行改造。建筑师因此决定在现有气候边界之外，为它造一个视觉的外壳。 在甲方的建议下，建筑师尝试采用瓷砖幕墙。幕墙仿中国传统汝窑的冰裂纹。中国瓷器在宋代追求的是玉一般的效果，烧制难度非常大。 这层幕墙罩在原来的气候边界之外，带来两个直接结果：一是可以保证施工速度；二是不改变原来的建筑面积，也不触动建筑已经形成的保温与防水系统。因此，整个瓷砖幕墙被设计为开放幕墙。 02 十二天 这层瓷砖外壳只用了12天，就罩在了原来20平方米的房子外面，彻底改变了这座房子在竹林与绿化环绕中的视觉形象。 03 内部的两条",
       "published_at": "2026-12-11T22:06:50+08:00",
       "first_seen": "2026-12-12T19:47:34+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "meta": {
         "area": "20 m²",
         "photographer": "Daily建筑摄影｜刘国威"
@@ -460,7 +469,7 @@
       "summary": "Melbourne studio Foomann Architects has completed its restoration of Haines II, a 19th-century weatherboard cottage , and added a contemporary extension concealed behind its original roofline. Situated on a 234-square-metre block in Melbourne's Hawthorn suburb, the Victorian home was updated with contemporary building practices and aesthetics, while its original character was preserved. According ",
       "published_at": "2026-12-11T19:30:00+08:00",
       "first_seen": "2026-12-11T20:50:15+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
@@ -490,7 +499,7 @@
       "summary": "建筑  在分隔与连接之间灵活切换的海滨度假住宅 2026.12.11 收藏 分享",
       "published_at": "2026-12-11T16:05:44+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-12T20:58:54+08:00",
       "meta": {
         "photographer": "Ben Hosking"
       },
