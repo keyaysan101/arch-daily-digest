@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-12",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-12",
+  "window_days": 7,
+  "generated_at": "2026-12-13T17:31:46+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-12",
+      "newest": "2026-12-13",
+      "hit": 104,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-11",
+      "newest": "2026-12-13",
+      "hit": 100,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-04",
+      "newest": "2026-12-13",
+      "hit": 52,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-07",
+      "newest": "2026-12-13",
+      "hit": 53,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-11",
+      "newest": "2026-12-12",
+      "hit": 16,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 13,
+      "oldest": "2026-12-10",
+      "newest": "2026-12-11",
+      "hit": 23,
+      "stale_days": 1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-08-30",
+      "newest": "2026-12-11",
+      "hit": 2,
+      "stale_days": 1,
+      "stale": false
+    }
+  ],
+  "candidate_count": 350,
+  "new_stored": 13,
+  "store_total": 3170,
+  "after_dedupe": 194,
+  "noise_count": 14,
+  "heat_signal_count": 126,
+  "heat_hit_count": 71,
+  "out_of_window_count": 2,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Six Bluetooth speakers aimed at design lovers",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup"
+    },
+    {
+      "title": "This week Frank Gehry's Guggenheim Abu Dhabi opened to the public",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week"
+    },
+    {
+      "title": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview"
+    },
+    {
+      "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom"
+    },
+    {
+      "title": "A Former Prison Transformed into a Cathedral and a Pavilion Addressing the Water Crisis: This Week's Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190072/a-former-prison-transformed-into-a-cathedral-and-a-pavilion-addressing-the-water-crisis-this-weeks-review"
+    },
+    {
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin"
+    },
+    {
+      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom"
+    },
+    {
+      "title": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine"
+    },
+    {
+      "title": "\"Engaging\" Dezeen Weekly wins Podcast of the Year at International Building Press Awards",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards"
+    },
+    {
+      "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    },
+    {
+      "title": "Six inside-out buildings that lay bare their bones",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/06/inside-out-buildings-exoskeleton-roundup"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "OFFICE真相专辑 NO.67 - 大星吉子工作室",
+      "url": "https://www.gooood.cn/office-fact-daxing-jizi.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/%E6%96%87%E7%AB%A0%E5%B0%81%E9%9D%A2-472x303.png",
+      "summary": "专辑  停下来，玩一会 2026.12.09 收藏 分享",
+      "published_at": "2026-12-09T09:00:37+08:00",
+      "first_seen": "2026-12-09T14:34:08+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {
+        "photographer": "朱雨蒙 点击这里查看更多，Click HERE for details"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1620 次"
+      ],
+      "views": 1620,
+      "heat_rank": 12,
+      "is_project": false,
+      "btype": "办公",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 24.2,
+      "quality_score": 15.4,
+      "score": 39.6,
+      "reasons": [
+        "热度 24.2：谷德 7 天最热 第 12 名 · 阅读 1620 次→24.2",
+        "质量 15.4：站点权重0.92→7.4；类型「办公」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Oborishte 26 / NiMa Design",
+      "url": "https://www.archdaily.com/1189056/oborishte-26-nima-design",
+      "cover": "https://images.adsttc.com/media/images/6b04/35c6/94d7/ea00/019d/0113/newsletter/AENMOB-0030.jpg?1795438058",
+      "summary": "December 12 © Assen Emilov + 11 Residential Architecture , Housing • Sofia, Bulgaria Architects: NiMa Design Area Area of this architecture project Area: 6634 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Nelissen https://www.archdaily.com/1189056/oborishte-26-nima-design Nina Vuga Read more »",
+      "published_at": "2026-12-12T23:00:00+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {
+        "photographer": "Assen Emilov",
+        "image_count": 11,
+        "city": "Sofia",
+        "country": "Bulgaria",
+        "architect": "NiMa Design",
+        "area": "6634 m²",
+        "year": "2026",
+        "brands": [
+          "Nelissen"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 5 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "Bulgaria",
+      "city": "Sofia",
+      "architect": "NiMa Design",
+      "heat_score": 18.3,
+      "quality_score": 40.0,
+      "score": 58.3,
+      "reasons": [
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集11张+5；类型「住宅」+3；地域「Bulgaria」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "律动谷仓 / Julius Taminiau Architects T.A.O.",
+      "url": "https://www.archdaily.cn/zh/1190153/lu-dong-gu-cang-julius-taminiau-architects-tao",
+      "cover": "https://images.adsttc.com/media/images/6af7/d2fe/eabd/2a00/0192/f23b/newsletter/Julius-Taminiau-Architects-Rhythm-Barn-84.jpg?1794626334",
+      "summary": "十二月 12 © Norbert Wunderling & Julius Taminiau Architects + 16 • Nieuwkoop, 尼德兰 建筑师: Julius Taminiau Architects T.A.O. 面积 该建筑项目的领域 面积: 400 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Interfaca https://www.archdaily.cn/zh/1190153/lu-dong-gu-cang-julius-taminiau-architects-tao Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-12T19:00:00+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "alt_url": "https://www.archdaily.com/1188646/rhythm-barns-julius-taminiau-architects-tao",
+      "bilingual": true,
+      "meta": {
+        "city": "Nieuwkoop",
+        "country": "尼德兰",
+        "architect": "Julius Taminiau Architects T.A.O.",
+        "area": "400 m²",
+        "year": "2026",
+        "brands": [
+          "Interfaca"
+        ],
+        "image_count": 22
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 7 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "尼德兰",
+      "city": "Nieuwkoop",
+      "architect": "Julius Taminiau Architects T.A.O.",
+      "heat_score": 11.5,
+      "quality_score": 40.0,
+      "score": 51.5,
+      "reasons": [
+        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；知名事务所+6；地域「尼德兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "阿尔斯公寓 / Fallone Studio",
+      "url": "https://www.archdaily.cn/zh/1189880/a-er-si-gong-yu-fallone-studio",
+      "cover": "https://images.adsttc.com/media/images/6b15/666f/1c13/4b00/01b8/7f9f/newsletter/ALB_5758.jpg?1796564632",
+      "summary": "十二月 12 视频 © Albano García + 33 • San Pedro, 阿根廷 建筑师: Fallone Studio 面积 该建筑项目的领域 面积: 140 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 https://www.archdaily.cn/zh/1189880/a-er-si-gong-yu-fallone-studio Valentina Díaz 阅读更多 »",
+      "published_at": "2026-12-12T08:00:00+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "alt_url": "https://www.archdaily.com/1189843/arce-apartment-fallone-studio",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Albano García",
+        "image_count": 33,
+        "city": "San Pedro",
+        "country": "阿根廷",
+        "architect": "Fallone Studio",
+        "area": "140 m²",
+        "year": "2024"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "阿根廷",
+      "city": "San Pedro",
+      "architect": "Fallone Studio",
+      "heat_score": 11.1,
+      "quality_score": 40.0,
+      "score": 51.1,
+      "reasons": [
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集33张+8；类型「住宅」+3；地域「阿根廷」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Casa Praia Brava / Studio Arthur Casas",
+      "url": "https://www.archdaily.cn/zh/1190118/casa-praia-brava-studio-arthur-casas",
+      "cover": "https://images.adsttc.com/media/images/6b1a/f09c/1c13/4b00/01b8/9d7b/newsletter/Praia_Brava_House__24_.jpg?1796928543",
+      "summary": "十二月 11 © César Béjar + 26 • Itajaí, 巴西 建筑师: Studio Arthur Casas 面积 该建筑项目的领域 面积: 1072 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190118/casa-praia-brava-studio-arthur-casas Susanna Moreira 阅读更多 »",
+      "published_at": "2026-12-12T06:00:00+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "alt_url": "https://www.archdaily.com/1190117/praia-brava-house-studio-arthur-casas",
+      "bilingual": true,
+      "meta": {
+        "photographer": "César Béjar",
+        "image_count": 26,
+        "city": "Itajaí",
+        "country": "巴西",
+        "architect": "Studio Arthur Casas",
+        "area": "1072 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "巴西",
+      "city": "Itajaí",
+      "architect": "Studio Arthur Casas",
+      "heat_score": 10.7,
+      "quality_score": 40.0,
+      "score": 50.7,
+      "reasons": [
+        "热度 10.7：ArchDaily中国 首页第 9 位→6.7；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集26张+8；地域「巴西」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design",
+      "url": "https://www.dezeen.com/2026/12/11/mccrery-war-on-terror-memorial-washington-dc",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/09/washington-dc-skyline-general_dezeen_2364_sq-1-411x411.jpg",
+      "summary": "According to reports, architect James McCrery is to take over from Japanese architect Kengo Kuma on a monument to the National Global War on Terrorism memorial in Washington DC . The change was decided after people close to president Donald Trump complained about Kuma's design, according to reporting by the Washington Post earlier this week. According to the report, Kuma's design has been pushed \"",
+      "published_at": "2026-12-12T01:43:40+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Washington DC",
+      "city": "",
+      "architect": "",
+      "heat_score": 12.0,
+      "quality_score": 24.6,
+      "score": 36.6,
+      "reasons": [
+        "热度 12.0：Dezeen 首页第 7 位→12.0",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「住宅」+3；地域「Washington DC」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "阶梯花园住宅，印度 / Spaces Architects @KA",
+      "url": "https://www.gooood.cn/house-of-stepped-gardens-by-spaces-architects-ka.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/002-crc-472x303.jpg",
+      "summary": "建筑  由地形与景观塑造的科钦住宅 2026.12.12 收藏 分享",
+      "published_at": "2026-12-12T08:30:24+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {
+        "photographer": "Bharat Aggarwal"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "印度",
+      "city": "",
+      "architect": "Spaces Architects @KA",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「印度」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "岩石之家，葡萄牙 / HPA Arquitetura",
+      "url": "https://www.gooood.cn/the-rock-house-by-hpa-arquitetura.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/rock-house-cover-472x303.jpg",
+      "summary": "建筑  沿山坡蜿蜒，向河谷悬伸 2026.12.11 收藏 分享",
+      "published_at": "2026-12-11T14:43:23+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {
+        "area": "220 m²",
+        "year": "2026",
+        "photographer": "Ivo Tavares Studio"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "葡萄牙",
+      "city": "",
+      "architect": "HPA Arquitetura",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「葡萄牙」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "杭州易美术馆：油库新生 / JK DESIGN OFFICE",
+      "url": "https://www.archiposition.com/items/b7efa2ce88",
+      "cover": "https://image.archiposition.com/2026/12/91796866364.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将有马鞍形混凝土屋顶的老厂房，从“工业容器”改造为“文化场域”。",
+      "published_at": "2026-12-10T13:59:50+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {
+        "area": "960 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "文化",
+      "region": "杭州",
+      "city": "",
+      "architect": "JK DESIGN OFFICE",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「文化」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Habitats begin to grow on Reefline's sunken sculptures in Miami",
+      "url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
+      "summary": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart, as the project begins to show signs of life. Dezeen dived with the team to find out more during Miami art week . Led by art curator Ximena Caminos, Reefline is an ongoing 7-mile-long \"artificial reef\" just off the coast of Miami Beach that is set to enco",
+      "published_at": "2026-12-12T04:41:40+08:00",
+      "first_seen": "2026-12-12T19:47:34+08:00",
+      "last_seen": "2026-12-13T17:31:37+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": "景观",
+      "region": "Miami",
+      "city": "",
+      "architect": "",
+      "heat_score": 12.7,
+      "quality_score": 18.6,
+      "score": 31.3,
+      "reasons": [
+        "热度 12.7：Dezeen 首页第 6 位→12.7",
+        "质量 18.6：站点权重0.95→7.6；类型「景观」+3；地域「Miami」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
