@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-13",
+  "window_start": "2026-12-07",
+  "window_end": "2026-12-13",
+  "window_days": 7,
+  "generated_at": "2026-12-14T17:56:35+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-12",
+      "newest": "2026-12-14",
+      "hit": 101,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-11",
+      "newest": "2026-12-14",
+      "hit": 97,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-07",
+      "newest": "2026-12-14",
+      "hit": 49,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-07",
+      "newest": "2026-12-14",
+      "hit": 53,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-11",
+      "newest": "2026-12-14",
+      "hit": 15,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 14,
+      "oldest": "2026-12-10",
+      "newest": "2026-12-14",
+      "hit": 23,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-09",
+      "newest": "2026-12-13",
+      "hit": 3,
+      "stale_days": 0,
+      "stale": false
+    }
+  ],
+  "candidate_count": 341,
+  "new_stored": 37,
+  "store_total": 3208,
+  "after_dedupe": 185,
+  "noise_count": 13,
+  "heat_signal_count": 126,
+  "heat_hit_count": 65,
+  "out_of_window_count": 0,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Six Bluetooth speakers aimed at design lovers",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/12/bluetooth-speakers-designer-roundup"
+    },
+    {
+      "title": "This week Frank Gehry's Guggenheim Abu Dhabi opened to the public",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/12/frank-gehry-guggenheim-abu-dhabi-this-week"
+    },
+    {
+      "title": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview"
+    },
+    {
+      "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom"
+    },
+    {
+      "title": "A Former Prison Transformed into a Cathedral and a Pavilion Addressing the Water Crisis: This Week's Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190072/a-former-prison-transformed-into-a-cathedral-and-a-pavilion-addressing-the-water-crisis-this-weeks-review"
+    },
+    {
+      "title": "Who is Ibby Njoya? Introducing Es Devlin’s pick for the most influential designer of the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/09/libby-njoya-interview-20x20-es-devlin"
+    },
+    {
+      "title": "Groove pedestal by Aeropick among six products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/groove-pedestal-aeropick-furniture-products-lighting-dezeen-showroom"
+    },
+    {
+      "title": "Stone surfaces and products among Antolini's designs on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/antolini-stone-surfaces-speakers-products-dezeen-showroom"
+    },
+    {
+      "title": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine"
+    },
+    {
+      "title": "\"Engaging\" Dezeen Weekly wins Podcast of the Year at International Building Press Awards",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/08/dezeen-weekly-podcast-of-the-year-ibp-awards"
+    },
+    {
+      "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview"
+    },
+    {
+      "title": "Meta's Muse Charm goes on sale as design team seeks to \"build trust in the model\"",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview"
+    },
+    {
+      "title": "ArchDaily Student Project Awards 2027: Meet the Jury",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189250/archdaily-student-project-awards-2027-meet-the-jury"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Folding New York概念方案，美国 / Atelier BXW",
+      "url": "https://www.gooood.cn/folding-new-york-by-atelier-bxw.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-8wc-472x303.png",
+      "summary": "建筑  重新构想摩天大楼：作为城市景观 2026.12.11 收藏 分享",
+      "published_at": "2026-12-11T11:49:03+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 4 名 · 阅读 2238 次"
+      ],
+      "views": 2238,
+      "heat_rank": 4,
+      "is_project": true,
+      "btype": "景观",
+      "region": "美国",
+      "city": "",
+      "architect": "Atelier BXW",
+      "heat_score": 30.4,
+      "quality_score": 33.4,
+      "score": 63.8,
+      "reasons": [
+        "热度 30.4：谷德 7 天最热 第 4 名 · 阅读 2238 次→30.4",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「美国」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "礁岸书店与海边咖啡厅，烟台 / B.L.U.E.建筑设计事务所",
+      "url": "https://www.gooood.cn/reef-shore-bookstore-and-cafe-by-the-sea-by-b-l-u-e-architecture-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-v2u-472x303.jpg",
+      "summary": "建筑  以礁石为灵感，讲述海的故事 2026.12.10 收藏 分享",
+      "published_at": "2026-12-10T16:34:20+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {
+        "photographer": "DONG、bpi"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 8 名 · 阅读 2009 次"
+      ],
+      "views": 2009,
+      "heat_rank": 8,
+      "is_project": true,
+      "btype": "商业",
+      "region": "烟台",
+      "city": "",
+      "architect": "",
+      "heat_score": 27.2,
+      "quality_score": 33.4,
+      "score": 60.6,
+      "reasons": [
+        "热度 27.2：谷德 7 天最热 第 8 名 · 阅读 2009 次→27.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「烟台」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "侯北人美术馆改造，昆山 / 中国建筑设计研究院本土设计研究中心",
+      "url": "https://www.gooood.cn/hou-beiren-art-museum-renovation-by-land-based-rationalism-drc-cadg.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/1-6hi-472x303.jpg",
+      "summary": "建筑  经纬叠影：侯北人美术馆的时空叙事 2026.12.10 收藏 分享",
+      "published_at": "2026-12-10T11:47:14+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {
+        "area": "3,286 m²",
+        "photographer": "李季、喻弢、高廷军、曹洋、昆山城投"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1920 次"
+      ],
+      "views": 1920,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "文化",
+      "region": "昆山",
+      "city": "",
+      "architect": "",
+      "heat_score": 26.0,
+      "quality_score": 33.4,
+      "score": 59.4,
+      "reasons": [
+        "热度 26.0：谷德 7 天最热 第 10 名 · 阅读 1920 次→26.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「昆山」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "VegNonVeg海得拉巴店，印度 / AIM恺慕建筑设计",
+      "url": "https://www.gooood.cn/vegnonveg-hyderabad-by-aim-architecture.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-wni-472x303.png",
+      "summary": "建筑  为街头而生的舞台 2026.12.09 收藏 分享",
+      "published_at": "2026-12-09T17:06:23+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {
+        "area": "500 m²",
+        "photographer": "Syam Sreesylam, VegNonVeg 撰文：AIM恺慕建筑设计"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1649 次"
+      ],
+      "views": 1649,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": null,
+      "region": "印度",
+      "city": "",
+      "architect": "",
+      "heat_score": 22.4,
+      "quality_score": 30.4,
+      "score": 52.8,
+      "reasons": [
+        "热度 22.4：谷德 7 天最热 第 12 名 · 阅读 1649 次→22.4",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「印度」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Sunset Apartment / Atelier d'Architecture Gardera-Pastre",
+      "url": "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b11/914e/1c13/4b00/01b8/776f/slideshow/_MG_0410-HD__emmymartens.jpg?1796313491&format=webp&width=640&height=580",
+      "summary": "December 13 © Emmy Martens + 13 Residential Architecture , Apartments , Apartment Interiors • Biarritz, France Architects: Atelier d'Architecture Gardera-Pastre Area Area of this architecture project Area: 57 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Fritz Hansen , &Tradition , Agnès Thurnauer",
+      "published_at": "2026-12-13T23:00:00+08:00",
+      "first_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {
+        "photographer": "Emmy Martens",
+        "image_count": 13,
+        "city": "Biarritz",
+        "country": "France",
+        "architect": "Atelier d'Architecture Gardera-Pastre",
+        "area": "57 m²",
+        "year": "2026",
+        "brands": [
+          "Fritz Hansen",
+          "&Tradition",
+          "Agnès Thurnauer"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "法国",
+      "city": "Biarritz",
+      "architect": "Atelier d'Architecture Gardera-Pastre",
+      "heat_score": 15.6,
+      "quality_score": 40.0,
+      "score": 55.6,
+      "reasons": [
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Guest House Ericsson / DinellJohansson",
+      "url": "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson",
+      "cover": "https://images.adsttc.com/media/images/6b06/afbf/94d7/ea00/019d/0be7/newsletter/15.jpg?1795600346",
+      "summary": "December 13 © Åke E:son Lindman + 13 Residential Architecture , Small Scale • Abbekås, Sweden Architects: DinellJohansson Area Area of this architecture project Area: 70 m² Year Completion year of this architecture project Year: 2023 https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson Nina Vuga Read more »",
+      "published_at": "2026-12-13T19:00:00+08:00",
+      "first_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {
+        "photographer": "Åke E:son Lindman",
+        "image_count": 13,
+        "city": "Abbekås",
+        "country": "Sweden",
+        "architect": "DinellJohansson",
+        "area": "70 m²",
+        "year": "2023"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "瑞典",
+      "city": "Abbekås",
+      "architect": "DinellJohansson",
+      "heat_score": 10.1,
+      "quality_score": 40.0,
+      "score": 50.1,
+      "reasons": [
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Socar 济州航站楼 / BOUNDLESS Architects",
+      "url": "https://www.archdaily.cn/zh/1190168/socar-ji-zhou-hang-zhan-lou-boundless-architects",
+      "cover": "https://images.adsttc.com/media/images/6b16/d783/1c13/4b00/01b8/84c4/newsletter/BOUNDLESS_SOCAR_JEJU__3_.jpg?1796659099",
+      "summary": "十二月 13 © texture on texture + 21 • Jeju, 韩国 建筑师: BOUNDLESS Architects 面积 该建筑项目的领域 面积: 7149 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Sto , Sixinch https://www.archdaily.cn/zh/1190168/socar-ji-zhou-hang-zhan-lou-boundless-architects Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-13T10:00:00+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "alt_url": "https://www.archdaily.com/1189924/socar-terminal-jeju-boundless-architects",
+      "bilingual": true,
+      "meta": {
+        "photographer": "texture on texture",
+        "image_count": 21,
+        "city": "Jeju",
+        "country": "韩国",
+        "architect": "BOUNDLESS Architects",
+        "area": "7149 m²",
+        "year": "2025",
+        "brands": [
+          "Sto",
+          "Sixinch"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 11 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "韩国",
+      "city": "Jeju",
+      "architect": "BOUNDLESS Architects",
+      "heat_score": 9.8,
+      "quality_score": 40.0,
+      "score": 49.8,
+      "reasons": [
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；地域「韩国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "野地住宅 / Barchan Architecture",
+      "url": "https://www.archdaily.cn/zh/1190166/ye-di-zhu-zhai-barchan-architecture",
+      "cover": "https://images.adsttc.com/media/images/6af4/6d41/eabd/2a00/0192/c57a/newsletter/1EXT_A.jpg?1794403714",
+      "summary": "十二月 12 视频 © Bayani Dela Pasion + 26 • 菲律宾 建筑师: Barchan Architecture 面积 该建筑项目的领域 面积: 3500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Duravit , Gerflor , Cibes , Falper , Kawajun , +6 Kömmerling Germany , NewTechWood , Parklex , Unilamp , Vasari , WAC Lighting -6 https://www.archdaily.cn/zh/1190166/ye-di-zhu-zhai-barchan-architecture Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-13T06:00:00+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "alt_url": "https://www.archdaily.com/1188493/field-house-barchan-architecture",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Bayani Dela Pasion",
+        "image_count": 26,
+        "architect": "Barchan Architecture",
+        "area": "3500 m²",
+        "year": "2026",
+        "brands": [
+          "Duravit",
+          "Gerflor",
+          "Cibes",
+          "Falper",
+          "Kawajun",
+          "+6 Kömmerling Germany"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "德国",
+      "city": "",
+      "architect": "Barchan Architecture",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集26张+8；类型「住宅」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
+      "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1-1024x1024.jpg",
+      "summary": "Danish designer Kristina Dam has mixed Scandinavian style with fast food at Jabr Chicken, a fried-chicken restaurant in south Copenhagen . Copenhagen-based Kristina Dam Studio oversaw the branding and interior design for the eat-in and take-out restaurant in Amager. With duo-tone graphics and furniture made from oak and stainless steel, Jabr Chicken 's design is distinctly different from the typic",
+      "published_at": "2026-12-13T14:00:00+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 2 位"
+      ],
+      "is_project": false,
+      "btype": "商业",
+      "region": "Copenhagen",
+      "city": "",
+      "architect": "",
+      "heat_score": 15.3,
+      "quality_score": 24.6,
+      "score": 39.9,
+      "reasons": [
+        "热度 15.3：Dezeen 首页第 2 位→15.3",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「商业」+3；地域「Copenhagen」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+      "url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
+      "summary": "Mexican studio Espacio 18 Arquitectura has completed a hotel in the state of Oaxaca made up of four lime-coated concrete blocks, built around courtyards and a pool . Located in the coastal city of Puerto Escondido , the Damajuana hotel was designed by Espacio 18 Arquitectura with a material palette of exposed concrete, green-pigmented lime plaster and accents of macuil wood. Drawings and photograp",
+      "published_at": "2026-12-13T19:00:00+08:00",
+      "first_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T17:56:25+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 4 位"
+      ],
+      "is_project": false,
+      "btype": "酒店",
+      "region": "墨西哥",
+      "city": "",
+      "architect": "Espacio 18 Arquitectura",
+      "heat_score": 14.0,
+      "quality_score": 24.6,
+      "score": 38.6,
+      "reasons": [
+        "热度 14.0：Dezeen 首页第 4 位→14.0",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「酒店」+3；地域「墨西哥」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

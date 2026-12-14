@@ -2585,5 +2585,55 @@
  },
  "https://www.archiposition.com/items/b7efa2ce88": {
   "area": "960 m²"
+ },
+ "https://www.gooood.cn/folding-new-york-by-atelier-bxw.htm": {},
+ "https://www.gooood.cn/reef-shore-bookstore-and-cafe-by-the-sea-by-b-l-u-e-architecture-studio.htm": {
+  "photographer": "DONG、bpi"
+ },
+ "https://www.gooood.cn/hou-beiren-art-museum-renovation-by-land-based-rationalism-drc-cadg.htm": {
+  "area": "3,286 m²",
+  "photographer": "李季、喻弢、高廷军、曹洋、昆山城投"
+ },
+ "https://www.gooood.cn/vegnonveg-hyderabad-by-aim-architecture.htm": {
+  "area": "500 m²",
+  "photographer": "Syam Sreesylam, VegNonVeg 撰文：AIM恺慕建筑设计"
+ },
+ "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre": {
+  "year": "2026",
+  "brands": [
+   "Fritz Hansen",
+   "&Tradition",
+   "Agnès Thurnauer",
+   "Artek",
+   "Baccaris",
+   "Faro Barcelona"
+  ],
+  "image_count": 21
+ },
+ "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson": {
+  "year": "2023",
+  "image_count": 21
+ },
+ "https://www.archdaily.cn/zh/1190168/socar-ji-zhou-hang-zhan-lou-boundless-architects": {
+  "year": "2025",
+  "photographer": "texture on texture",
+  "brands": [
+   "Sto",
+   "Sixinch"
+  ],
+  "image_count": 29
+ },
+ "https://www.archdaily.cn/zh/1190166/ye-di-zhu-zhai-barchan-architecture": {
+  "year": "2026",
+  "photographer": "Bayani Dela Pasion",
+  "brands": [
+   "Duravit",
+   "Gerflor",
+   "Cibes",
+   "Falper",
+   "Kawajun",
+   "Kömmerling Germany"
+  ],
+  "image_count": 34
  }
 }
