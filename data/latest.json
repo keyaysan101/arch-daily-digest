@@ -3,13 +3,13 @@
   "window_start": "2026-12-07",
   "window_end": "2026-12-13",
   "window_days": 7,
-  "generated_at": "2026-12-14T17:56:35+08:00",
+  "generated_at": "2026-12-14T19:35:24+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 66,
-      "oldest": "2026-11-12",
+      "total": 64,
+      "oldest": "2026-11-13",
       "newest": "2026-12-14",
       "hit": 101,
       "stale_days": -1,
@@ -18,8 +18,8 @@
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 66,
-      "oldest": "2026-11-11",
+      "total": 64,
+      "oldest": "2026-11-12",
       "newest": "2026-12-14",
       "hit": 97,
       "stale_days": -1,
@@ -48,8 +48,8 @@
     {
       "source": "Designboom",
       "ok": true,
-      "total": 4,
-      "oldest": "2026-12-11",
+      "total": 3,
+      "oldest": "2026-12-12",
       "newest": "2026-12-14",
       "hit": 15,
       "stale_days": -1,
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 341,
-  "new_stored": 37,
-  "store_total": 3208,
+  "new_stored": 12,
+  "store_total": 3220,
   "after_dedupe": 185,
   "noise_count": 13,
-  "heat_signal_count": 126,
-  "heat_hit_count": 65,
+  "heat_signal_count": 124,
+  "heat_hit_count": 57,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
@@ -163,24 +163,24 @@
       "summary": "建筑  重新构想摩天大楼：作为城市景观 2026.12.11 收藏 分享",
       "published_at": "2026-12-11T11:49:03+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 4 名 · 阅读 2238 次"
+        "谷德 7 天最热 第 4 名 · 阅读 2264 次"
       ],
-      "views": 2238,
+      "views": 2264,
       "heat_rank": 4,
       "is_project": true,
       "btype": "景观",
       "region": "美国",
       "city": "",
       "architect": "Atelier BXW",
-      "heat_score": 30.4,
+      "heat_score": 30.6,
       "quality_score": 33.4,
-      "score": 63.8,
+      "score": 64.0,
       "reasons": [
-        "热度 30.4：谷德 7 天最热 第 4 名 · 阅读 2238 次→30.4",
+        "热度 30.6：谷德 7 天最热 第 4 名 · 阅读 2264 次→30.6",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「美国」+3；封面图+2"
       ],
       "rank": 1
@@ -195,26 +195,26 @@
       "summary": "建筑  以礁石为灵感，讲述海的故事 2026.12.10 收藏 分享",
       "published_at": "2026-12-10T16:34:20+08:00",
       "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {
         "photographer": "DONG、bpi"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 8 名 · 阅读 2009 次"
+        "谷德 7 天最热 第 8 名 · 阅读 2029 次"
       ],
-      "views": 2009,
+      "views": 2029,
       "heat_rank": 8,
       "is_project": true,
       "btype": "商业",
       "region": "烟台",
       "city": "",
       "architect": "",
-      "heat_score": 27.2,
+      "heat_score": 27.4,
       "quality_score": 33.4,
-      "score": 60.6,
+      "score": 60.8,
       "reasons": [
-        "热度 27.2：谷德 7 天最热 第 8 名 · 阅读 2009 次→27.2",
+        "热度 27.4：谷德 7 天最热 第 8 名 · 阅读 2029 次→27.4",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「烟台」+3；封面图+2"
       ],
       "rank": 2
@@ -229,27 +229,27 @@
       "summary": "建筑  经纬叠影：侯北人美术馆的时空叙事 2026.12.10 收藏 分享",
       "published_at": "2026-12-10T11:47:14+08:00",
       "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {
         "area": "3,286 m²",
         "photographer": "李季、喻弢、高廷军、曹洋、昆山城投"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1920 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1930 次"
       ],
-      "views": 1920,
+      "views": 1930,
       "heat_rank": 10,
       "is_project": true,
       "btype": "文化",
       "region": "昆山",
       "city": "",
       "architect": "",
-      "heat_score": 26.0,
+      "heat_score": 26.1,
       "quality_score": 33.4,
-      "score": 59.4,
+      "score": 59.5,
       "reasons": [
-        "热度 26.0：谷德 7 天最热 第 10 名 · 阅读 1920 次→26.0",
+        "热度 26.1：谷德 7 天最热 第 10 名 · 阅读 1930 次→26.1",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「昆山」+3；封面图+2"
       ],
       "rank": 3
@@ -264,27 +264,27 @@
       "summary": "建筑  为街头而生的舞台 2026.12.09 收藏 分享",
       "published_at": "2026-12-09T17:06:23+08:00",
       "first_seen": "2026-12-10T18:16:33+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {
         "area": "500 m²",
         "photographer": "Syam Sreesylam, VegNonVeg 撰文：AIM恺慕建筑设计"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1649 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1666 次"
       ],
-      "views": 1649,
+      "views": 1666,
       "heat_rank": 12,
       "is_project": true,
       "btype": null,
       "region": "印度",
       "city": "",
       "architect": "",
-      "heat_score": 22.4,
+      "heat_score": 22.5,
       "quality_score": 30.4,
-      "score": 52.8,
+      "score": 52.9,
       "reasons": [
-        "热度 22.4：谷德 7 天最热 第 12 名 · 阅读 1649 次→22.4",
+        "热度 22.5：谷德 7 天最热 第 12 名 · 阅读 1666 次→22.5",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「印度」+3；封面图+2"
       ],
       "rank": 4
@@ -299,7 +299,7 @@
       "summary": "December 13 © Emmy Martens + 13 Residential Architecture , Apartments , Apartment Interiors • Biarritz, France Architects: Atelier d'Architecture Gardera-Pastre Area Area of this architecture project Area: 57 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Fritz Hansen , &Tradition , Agnès Thurnauer",
       "published_at": "2026-12-13T23:00:00+08:00",
       "first_seen": "2026-12-14T17:56:25+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {
         "photographer": "Emmy Martens",
         "image_count": 13,
@@ -316,59 +316,21 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 8 位"
+        "ArchDaily 首页第 12 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "法国",
       "city": "Biarritz",
       "architect": "Atelier d'Architecture Gardera-Pastre",
-      "heat_score": 15.6,
+      "heat_score": 11.9,
       "quality_score": 40.0,
-      "score": 55.6,
+      "score": 51.9,
       "reasons": [
-        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "热度 11.9：ArchDaily 首页第 12 位→11.9",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「住宅」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
-    },
-    {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Guest House Ericsson / DinellJohansson",
-      "url": "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson",
-      "cover": "https://images.adsttc.com/media/images/6b06/afbf/94d7/ea00/019d/0be7/newsletter/15.jpg?1795600346",
-      "summary": "December 13 © Åke E:son Lindman + 13 Residential Architecture , Small Scale • Abbekås, Sweden Architects: DinellJohansson Area Area of this architecture project Area: 70 m² Year Completion year of this architecture project Year: 2023 https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson Nina Vuga Read more »",
-      "published_at": "2026-12-13T19:00:00+08:00",
-      "first_seen": "2026-12-14T17:56:25+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
-      "meta": {
-        "photographer": "Åke E:son Lindman",
-        "image_count": 13,
-        "city": "Abbekås",
-        "country": "Sweden",
-        "architect": "DinellJohansson",
-        "area": "70 m²",
-        "year": "2023"
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily 首页第 14 位"
-      ],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "瑞典",
-      "city": "Abbekås",
-      "architect": "DinellJohansson",
-      "heat_score": 10.1,
-      "quality_score": 40.0,
-      "score": 50.1,
-      "reasons": [
-        "热度 10.1：ArchDaily 首页第 14 位→10.1",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2"
-      ],
-      "rank": 6
     },
     {
       "source": "ArchDaily",
@@ -380,7 +342,7 @@
       "summary": "十二月 13 © texture on texture + 21 • Jeju, 韩国 建筑师: BOUNDLESS Architects 面积 该建筑项目的领域 面积: 7149 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Sto , Sixinch https://www.archdaily.cn/zh/1190168/socar-ji-zhou-hang-zhan-lou-boundless-architects Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-13T10:00:00+08:00",
       "first_seen": "2026-12-13T17:31:37+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "alt_url": "https://www.archdaily.com/1189924/socar-terminal-jeju-boundless-architects",
       "bilingual": true,
       "meta": {
@@ -398,21 +360,21 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 11 位"
+        "ArchDaily中国 首页第 15 位"
       ],
       "is_project": true,
       "btype": null,
       "region": "韩国",
       "city": "Jeju",
       "architect": "BOUNDLESS Architects",
-      "heat_score": 9.8,
+      "heat_score": 8.2,
       "quality_score": 40.0,
-      "score": 49.8,
+      "score": 48.2,
       "reasons": [
-        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；地域「韩国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "source": "ArchDaily",
@@ -424,7 +386,7 @@
       "summary": "十二月 12 视频 © Bayani Dela Pasion + 26 • 菲律宾 建筑师: Barchan Architecture 面积 该建筑项目的领域 面积: 3500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Duravit , Gerflor , Cibes , Falper , Kawajun , +6 Kömmerling Germany , NewTechWood , Parklex , Unilamp , Vasari , WAC Lighting -6 https://www.archdaily.cn/zh/1190166/ye-di-zhu-zhai-barchan-architecture Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-13T06:00:00+08:00",
       "first_seen": "2026-12-13T17:31:37+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "alt_url": "https://www.archdaily.com/1188493/field-house-barchan-architecture",
       "bilingual": true,
       "meta": {
@@ -444,51 +406,66 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
+        "ArchDaily中国 首页第 16 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "德国",
       "city": "",
       "architect": "Barchan Architecture",
-      "heat_score": 9.4,
+      "heat_score": 7.8,
       "quality_score": 40.0,
-      "score": 49.4,
+      "score": 47.8,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "热度 7.8：ArchDaily中国 首页第 16 位→3.8；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集26张+8；类型「住宅」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
-      "source": "Dezeen",
-      "weight": 0.95,
-      "lang": "en",
-      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
-      "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr",
-      "cover": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1-1024x1024.jpg",
-      "summary": "Danish designer Kristina Dam has mixed Scandinavian style with fast food at Jabr Chicken, a fried-chicken restaurant in south Copenhagen . Copenhagen-based Kristina Dam Studio oversaw the branding and interior design for the eat-in and take-out restaurant in Amager. With duo-tone graphics and furniture made from oak and stainless steel, Jabr Chicken 's design is distinctly different from the typic",
-      "published_at": "2026-12-13T14:00:00+08:00",
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "YM住宅 / Leo Romano",
+      "url": "https://www.archdaily.cn/zh/1189733/ymzhu-zhai-leo-romano",
+      "cover": "https://images.adsttc.com/media/images/6b0f/2921/c1e6/c900/01d6/3865/newsletter/260706_Casa_YM_0259.jpg?1796155707",
+      "summary": "十二月 12 © Joana França + 14 • Goiânia, 巴西 建筑师: Leo Romano 面积 该建筑项目的领域 面积: 560 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 厂家 该项目中使用产品的品牌 厂家: ARMAZÉM DA DECORAÇÃO , INTERPAM LUZ , Movelaria Brasileira https://www.archdaily.cn/zh/1189733/ymzhu-zhai-leo-romano Susanna Moreira 阅读更多 »",
+      "published_at": "2026-12-13T02:00:00+08:00",
       "first_seen": "2026-12-13T17:31:37+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
-      "meta": {},
+      "last_seen": "2026-12-14T19:35:19+08:00",
+      "alt_url": "https://www.archdaily.com/1189731/ym-house-leo-romano",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Joana França",
+        "image_count": 14,
+        "city": "Goiânia",
+        "country": "巴西",
+        "architect": "Leo Romano",
+        "area": "560 m²",
+        "year": "2024",
+        "brands": [
+          "ARMAZÉM DA DECORAÇÃO",
+          "INTERPAM LUZ",
+          "Movelaria Brasileira"
+        ]
+      },
       "strong_heat": false,
       "heat_labels": [
-        "Dezeen 首页第 2 位"
+        "ArchDaily中国 首页第 18 位"
       ],
-      "is_project": false,
-      "btype": "商业",
-      "region": "Copenhagen",
-      "city": "",
-      "architect": "",
-      "heat_score": 15.3,
-      "quality_score": 24.6,
-      "score": 39.9,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "巴西",
+      "city": "Goiânia",
+      "architect": "Leo Romano",
+      "heat_score": 6.9,
+      "quality_score": 40.0,
+      "score": 46.9,
       "reasons": [
-        "热度 15.3：Dezeen 首页第 2 位→15.3",
-        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「商业」+3；地域「Copenhagen」+3；封面图+2"
+        "热度 6.9：ArchDaily中国 首页第 18 位→2.9；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「住宅」+3；地域「巴西」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "source": "Dezeen",
@@ -500,23 +477,53 @@
       "summary": "Mexican studio Espacio 18 Arquitectura has completed a hotel in the state of Oaxaca made up of four lime-coated concrete blocks, built around courtyards and a pool . Located in the coastal city of Puerto Escondido , the Damajuana hotel was designed by Espacio 18 Arquitectura with a material palette of exposed concrete, green-pigmented lime plaster and accents of macuil wood. Drawings and photograp",
       "published_at": "2026-12-13T19:00:00+08:00",
       "first_seen": "2026-12-14T17:56:25+08:00",
-      "last_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
-        "Dezeen 首页第 4 位"
+        "Dezeen 首页第 3 位"
       ],
       "is_project": false,
       "btype": "酒店",
       "region": "墨西哥",
       "city": "",
       "architect": "Espacio 18 Arquitectura",
-      "heat_score": 14.0,
+      "heat_score": 14.7,
       "quality_score": 24.6,
-      "score": 38.6,
+      "score": 39.3,
       "reasons": [
-        "热度 14.0：Dezeen 首页第 4 位→14.0",
+        "热度 14.7：Dezeen 首页第 3 位→14.7",
         "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「酒店」+3；地域「墨西哥」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Dezeen",
+      "weight": 0.95,
+      "lang": "en",
+      "title": "Kristina Dam unveils \"refined and distinctive\" chicken shop in Copenhagen",
+      "url": "https://www.dezeen.com/2026/12/13/kristina-dam-chicken-shop-copenhagen-jabr",
+      "cover": "https://static-2026.dezeen.com/uploads/2026/12/jabr-chicken-shop-kristina-dam_dezeen_2364_sq_1-1024x1024.jpg",
+      "summary": "Danish designer Kristina Dam has mixed Scandinavian style with fast food at Jabr Chicken, a fried-chicken restaurant in south Copenhagen . Copenhagen-based Kristina Dam Studio oversaw the branding and interior design for the eat-in and take-out restaurant in Amager. With duo-tone graphics and furniture made from oak and stainless steel, Jabr Chicken 's design is distinctly different from the typic",
+      "published_at": "2026-12-13T14:00:00+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-14T19:35:19+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Dezeen 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "商业",
+      "region": "Copenhagen",
+      "city": "",
+      "architect": "",
+      "heat_score": 12.0,
+      "quality_score": 24.6,
+      "score": 36.6,
+      "reasons": [
+        "热度 12.0：Dezeen 首页第 7 位→12.0",
+        "质量 24.6：站点权重0.95→7.6；知名事务所+6；类型「商业」+3；地域「Copenhagen」+3；封面图+2"
       ],
       "rank": 10
     }
