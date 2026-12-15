@@ -2698,5 +2698,37 @@
  },
  "https://www.archiposition.com/items/627ee5a699": {
   "area": "600 m²"
+ },
+ "https://www.archdaily.com/1023787/pets-and-human-positive-house-studio-ruizvelazquez": {
+  "year": "2023",
+  "brands": [
+   "AXOR",
+   "Cement Design",
+   "Geberit",
+   "ABB",
+   "Saloni",
+   "BANG & OLUFSEN"
+  ],
+  "image_count": 21
+ },
+ "https://www.archdaily.com/1190254/the-dream-library-the-maak": {
+  "year": "2026",
+  "image_count": 33
+ },
+ "https://www.archdaily.cn/zh/1190226/giyo-shang-ye-da-sha-cho-and-partners": {
+  "year": "2023",
+  "photographer": "Yousub Song",
+  "image_count": 22
+ },
+ "https://www.archdaily.cn/zh/1190224/bei-lu-zhu-zhai-5-hao-hokuriku-residence-n-chidori-studio": {
+  "year": "2025",
+  "photographer": "Yasuhiro Nakayama",
+  "image_count": 16
+ },
+ "https://www.gooood.cn/taikang-financial-centre-facade-installation-completed-in-wuhan-by-zaha-hadid-architects.htm": {
+  "photographer": "©Xue Liang"
+ },
+ "https://www.archcollege.com/106304.html": {
+  "year": "2025"
  }
 }
