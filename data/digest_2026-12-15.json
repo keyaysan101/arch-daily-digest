@@ -3,16 +3,16 @@
   "window_start": "2026-12-09",
   "window_end": "2026-12-15",
   "window_days": 7,
-  "generated_at": "2026-12-16T01:39:49+08:00",
+  "generated_at": "2026-12-16T17:45:13+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
       "total": 64,
       "oldest": "2026-11-16",
-      "newest": "2026-12-15",
+      "newest": "2026-12-16",
       "hit": 97,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -20,49 +20,49 @@
       "ok": true,
       "total": 64,
       "oldest": "2026-11-13",
-      "newest": "2026-12-15",
+      "newest": "2026-12-16",
       "hit": 95,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-08",
-      "newest": "2026-12-15",
-      "hit": 51,
-      "stale_days": 0,
+      "oldest": "2026-12-09",
+      "newest": "2026-12-16",
+      "hit": 49,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-12-08",
-      "newest": "2026-12-15",
+      "oldest": "2026-12-09",
+      "newest": "2026-12-16",
       "hit": 50,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
       "total": 2,
-      "oldest": "2026-12-15",
-      "newest": "2026-12-15",
+      "oldest": "2026-12-16",
+      "newest": "2026-12-16",
       "hit": 16,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "有方空间",
       "ok": true,
-      "total": 16,
+      "total": 17,
       "oldest": "2026-12-11",
-      "newest": "2026-12-15",
+      "newest": "2026-12-16",
       "hit": 23,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -76,14 +76,14 @@
       "stale": false
     }
   ],
-  "candidate_count": 335,
-  "new_stored": 2,
-  "store_total": 3285,
+  "candidate_count": 333,
+  "new_stored": 37,
+  "store_total": 3322,
   "after_dedupe": 189,
   "noise_count": 11,
-  "heat_signal_count": 125,
-  "heat_hit_count": 84,
-  "out_of_window_count": 3,
+  "heat_signal_count": 126,
+  "heat_hit_count": 64,
+  "out_of_window_count": 1,
   "count": 10,
   "noise": [
     {
@@ -162,23 +162,92 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 2 名 · 阅读 2772 次"
+        "谷德 7 天最热 第 7 名 · 阅读 1844 次"
       ],
-      "views": 2772,
-      "heat_rank": 2,
+      "views": 1844,
+      "heat_rank": 7,
       "is_project": true,
       "btype": null,
       "region": "杭州",
       "city": "",
       "architect": "K1Y Design",
-      "heat_score": 44.9,
+      "heat_score": 27.7,
       "quality_score": 30.4,
-      "score": 75.3,
+      "score": 58.1,
       "reasons": [
-        "热度 44.9：谷德 7 天最热 第 2 名 · 阅读 2772 次→44.9",
+        "热度 27.7：谷德 7 天最热 第 7 名 · 阅读 1844 次→27.7",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「杭州」+3；封面图+2"
       ],
       "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Eliva住宅，韩国大田 / Archirie",
+      "url": "https://www.gooood.cn/eliva-house-by-archirie.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-qhb-472x303.png",
+      "summary": "建筑  以庭院与材料层次引光入宅 2026.12.10 收藏 分享",
+      "published_at": "2026-12-10T10:10:01+08:00",
+      "first_seen": "2026-12-10T18:16:33+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
+      "meta": {
+        "area": "330.75 m²",
+        "photographer": "Mongsang"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1626 次"
+      ],
+      "views": 1626,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "韩国",
+      "city": "",
+      "architect": "Archirie",
+      "heat_score": 24.5,
+      "quality_score": 33.4,
+      "score": 57.9,
+      "reasons": [
+        "热度 24.5：谷德 7 天最热 第 10 名 · 阅读 1626 次→24.5",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「韩国」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "北气盐池工厂智慧中心，宁夏 / waa未觉建筑",
+      "url": "https://www.gooood.cn/cenn-factory-the-hub-by-waa.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/ycwaa261213-cover-472x303.jpg",
+      "summary": "建筑  有生命的基建 2026.12.14 收藏 分享",
+      "published_at": "2026-12-14T09:07:34+08:00",
+      "first_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
+      "meta": {
+        "area": "25,249 m²"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1605 次"
+      ],
+      "views": 1605,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "工业",
+      "region": "宁夏",
+      "city": "",
+      "architect": "waa未觉建筑",
+      "heat_score": 24.1,
+      "quality_score": 33.4,
+      "score": 57.5,
+      "reasons": [
+        "热度 24.1：谷德 7 天最热 第 12 名 · 阅读 1605 次→24.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「宁夏」+3；封面图+2"
+      ],
+      "rank": 3
     },
     {
       "source": "ArchDaily",
@@ -190,7 +259,7 @@
       "summary": "December 15 © Nacho Uribe Salazar + 15 Houses , Residential Interiors • Madrid, Spain Architects: Studio ruizvelazquez Area Area of this architecture project Area: 291 ft² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: AXOR , Cement Design , Geberit , ABB , Saloni , +5 BANG & OLUFSEN , Drypets , Ecocl",
       "published_at": "2026-12-15T23:00:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
       "meta": {
         "photographer": "Nacho Uribe Salazar",
         "image_count": 15,
@@ -209,59 +278,61 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 1 位"
+        "ArchDaily 首页第 10 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "西班牙",
       "city": "Madrid",
       "architect": "Studio ruizvelazquez",
-      "heat_score": 22.0,
+      "heat_score": 13.8,
       "quality_score": 40.0,
-      "score": 62.0,
+      "score": 53.8,
       "reasons": [
-        "热度 22.0：ArchDaily 首页第 1 位→22.0",
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；知名事务所+6；类型「住宅」+3；地域「西班牙」+3；封面图+2；含材料厂家+1"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "en",
-      "title": "The Dream Library / The MAAK",
-      "url": "https://www.archdaily.com/1190254/the-dream-library-the-maak",
+      "lang": "zh",
+      "title": "梦境图书馆 / The MAAK",
+      "url": "https://www.archdaily.cn/zh/1190279/meng-jing-tu-shu-guan-the-maak",
       "cover": "https://images.adsttc.com/media/images/6b20/de2f/8038/6a01/8894/0a14/newsletter/the-dream-library-the-maak_23.jpg?1797316154",
-      "summary": "December 15 © Kent Andreasen + 25 Library , Elementary & Middle school • Cape Town, South Africa Architects: The MAAK Area Area of this architecture project Area: 70 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190254/the-dream-library-the-maak Pilar Caballero Read more »",
+      "summary": "十二月 15 © Kent Andreasen + 25 • Cape Town, 南非 建筑师: The MAAK 面积 该建筑项目的领域 面积: 70 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1190279/meng-jing-tu-shu-guan-the-maak Pilar Caballero 阅读更多 »",
       "published_at": "2026-12-15T20:00:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
+      "alt_url": "https://www.archdaily.com/1190254/the-dream-library-the-maak",
+      "bilingual": true,
       "meta": {
         "photographer": "Kent Andreasen",
         "image_count": 25,
         "city": "Cape Town",
-        "country": "South",
+        "country": "南非",
         "architect": "The MAAK",
         "area": "70 m²",
         "year": "2026"
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 6 位"
+        "ArchDaily中国 首页第 11 位"
       ],
       "is_project": true,
       "btype": "文化",
-      "region": "South",
+      "region": "南非",
       "city": "Cape Town",
       "architect": "The MAAK",
-      "heat_score": 17.4,
+      "heat_score": 9.8,
       "quality_score": 40.0,
-      "score": 57.4,
+      "score": 49.8,
       "reasons": [
-        "热度 17.4：ArchDaily 首页第 6 位→17.4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「文化」+3；地域「South」+3；封面图+2；含面积数据+2"
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「文化」+3；地域「南非」+3；封面图+2；含面积数据+2"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "source": "ArchDaily",
@@ -273,7 +344,7 @@
       "summary": "十二月 15 © Yousub Song + 16 • Seoul, 韩国 建筑师: Cho and Partners 面积 该建筑项目的领域 面积: 520 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 https://www.archdaily.cn/zh/1190226/giyo-shang-ye-da-sha-cho-and-partners Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-15T15:00:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
       "alt_url": "https://www.archdaily.com/1189897/giyo-commercial-building-cho-and-partners",
       "bilingual": true,
       "meta": {
@@ -287,21 +358,21 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 9 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
       "btype": "商业",
       "region": "韩国",
       "city": "Seoul",
       "architect": "Cho and Partners",
-      "heat_score": 10.7,
+      "heat_score": 7.3,
       "quality_score": 40.0,
-      "score": 50.7,
+      "score": 47.3,
       "reasons": [
-        "热度 10.7：ArchDaily中国 首页第 9 位→6.7；中英双版+4",
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；类型「商业」+3；地域「韩国」+3；封面图+2；含面积数据+2"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "source": "ArchDaily",
@@ -313,7 +384,7 @@
       "summary": "十二月 15 © Yasuhiro Nakayama + 8 • Kanazawa, 日本 建筑师: Chidori Studio 面积 该建筑项目的领域 面积: 79 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190224/bei-lu-zhu-zhai-5-hao-hokuriku-residence-n-chidori-studio Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-15T16:00:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
       "alt_url": "https://www.archdaily.com/1190046/hokuriku-residence-n-chidori-studio",
       "bilingual": true,
       "meta": {
@@ -327,51 +398,21 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 7 位"
+        "ArchDaily中国 首页第 15 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "日本",
       "city": "Kanazawa",
       "architect": "Chidori Studio",
-      "heat_score": 11.5,
+      "heat_score": 8.2,
       "quality_score": 39.0,
-      "score": 50.5,
+      "score": 47.2,
       "reasons": [
-        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
         "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集8张+3；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2"
       ],
-      "rank": 5
-    },
-    {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "“城市峡谷”：武汉泰康金融中心即将竣工 / Zaha Hadid Architects",
-      "url": "https://www.gooood.cn/taikang-financial-centre-facade-installation-completed-in-wuhan-by-zaha-hadid-architects.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/zaha-wuhan-tower-472x303.jpg",
-      "summary": "建筑  三座塔楼围合出一条向上延伸的“城市峡谷” 2026.12.15 收藏 分享",
-      "published_at": "2026-12-15T08:41:23+08:00",
-      "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
-      "meta": {
-        "photographer": "©Xue Liang"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "展览",
-      "region": "武汉",
-      "city": "",
-      "architect": "Zaha Hadid Architects",
-      "heat_score": 0.0,
-      "quality_score": 39.4,
-      "score": 39.4,
-      "reasons": [
-        "热度 0.0：无信号",
-        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「展览」+3；地域「武汉」+3；封面图+2"
-      ],
-      "rank": 6
+      "rank": 7
     },
     {
       "source": "建筑学院",
@@ -383,7 +424,7 @@
       "summary": "01 陶土饰面的校园矗立于达喀尔之上 在塞内加尔达喀尔的街道之上，一座鲜红橙色的建筑拔地而起，建筑事务所Bechu &amp; Associés在此为Institut Supérieur de Management（ISM）完成了Baobab校园。这座九层建筑被多孔的陶土表皮包裹，被构想为一个垂直村落，其中悬于城市之上的户外社交空间相互连通。 项目于2025年竣工，与当地建筑事务所Oscare Afrique合作完成，整合了该机构的管理、法律、工程和政治学各学院。由于城市用地紧张，又需要容纳3000多名学生，团队思考如何在一座建筑内重现广阔大学校园的集体生活体验。 陶土饰面的Baobab校园矗立于塞内加尔达喀尔之上 | 所有图片© Fabio Mantovani 02 bechu &amp; associés从塞内加尔村落中汲取灵感 Baobab之名源自西非的“议事树”传统——据说人们会聚",
       "published_at": "2026-12-15T21:52:11+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
       "meta": {
         "year": "2025"
       },
@@ -403,7 +444,7 @@
         "热度 8.0：建筑学院 首页第 1 位→8.0",
         "质量 28.2：建成项目格式+18；站点权重0.65→5.2；类型「教育」+3；封面图+2"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "source": "Dezeen",
@@ -415,83 +456,55 @@
       "summary": "German studio The Love Triangle has overhauled Dubai 's Al Fahidi Fort museum, the city's oldest standing building, adding six subterranean galleries crowned with a pool of water. Located on the edge of Dubai Creek, Al Fahidi Fort was originally built in approximately 1787 as a defence structure, and transformed into a museum in 1971. Its revamp was commissioned by the Dubai Culture and Arts Autho",
       "published_at": "2026-12-15T19:30:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
+      "last_seen": "2026-12-16T17:44:58+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
-        "Dezeen 首页第 4 位"
+        "Dezeen 首页第 7 位"
       ],
       "is_project": false,
       "btype": "文化",
       "region": null,
       "city": "",
       "architect": "",
-      "heat_score": 14.0,
+      "heat_score": 12.0,
       "quality_score": 21.6,
-      "score": 35.6,
+      "score": 33.6,
       "reasons": [
-        "热度 14.0：Dezeen 首页第 4 位→14.0",
+        "热度 12.0：Dezeen 首页第 7 位→12.0",
         "质量 21.6：站点权重0.95→7.6；知名事务所+6；类型「文化」+3；封面图+2"
-      ],
-      "rank": 8
-    },
-    {
-      "source": "Dezeen",
-      "weight": 0.95,
-      "lang": "en",
-      "title": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
-      "url": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper",
-      "cover": "https://static-2026.dezeen.com/uploads/2026/12/pelli-clarke-74-skyscraper-terracota-new-york_dezeen_2364_sq-1024x1024.jpg",
-      "summary": "Architecture studio Pelli Clarke &amp; Partners has completed The 74, a residential skyscraper in Manhattan's Upper East Side with a terracotta rainscreen facade that expands as it rises to match the city's differing urban scales. At 420 feet tall (128 metres), The 74 is among the tallest in the immediate vicinity and takes stylistic cues from art deco skyscrapers in its massing and the ivory terr",
-      "published_at": "2026-12-15T23:00:00+08:00",
-      "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
-      "meta": {},
-      "strong_heat": false,
-      "heat_labels": [
-        "Dezeen 首页第 1 位"
-      ],
-      "is_project": false,
-      "btype": "住宅",
-      "region": "Manhattan",
-      "city": "",
-      "architect": "",
-      "heat_score": 16.0,
-      "quality_score": 18.6,
-      "score": 34.6,
-      "reasons": [
-        "热度 16.0：Dezeen 首页第 1 位→16.0",
-        "质量 18.6：站点权重0.95→7.6；类型「住宅」+3；地域「Manhattan」+3；封面图+2"
       ],
       "rank": 9
     },
     {
-      "source": "Dezeen",
-      "weight": 0.95,
-      "lang": "en",
-      "title": "Heatherwick's Humanise campaign releases spoof \"Bland Bloc\" Christmas toy advert",
-      "url": "https://www.dezeen.com/2026/12/15/bland-bloc-advert-humanise-heatherwick",
-      "cover": "https://static-2026.dezeen.com/uploads/2026/12/bland-bloc-humanise-heatherwick-sq_dezeen_2364_col_2-1024x1024.jpg",
-      "summary": "Thomas Heatherwick 's campaign Humanise &nbsp;has released a tongue-in-cheek toy advert for a bland, blocky doll's house, aiming to draw attention to the monotony of buildings in the real world. In the video, two children have their colourful, ornamented doll's house swapped out for a grey rectangular model dubbed the Bland Bloc . \"Totally devoid of character,\" a 1990s-style voiceover says. \"Check",
-      "published_at": "2026-12-15T17:00:00+08:00",
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "苫也·柚柑湾避世度假酒店，归隐山海 / 蜚声设计",
+      "url": "https://www.archiposition.com/items/1ea3742f16",
+      "cover": "https://image.archiposition.com/2026/12/11797313159-e1797316404907.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "以退让的姿态，把空间的主导权，交还给山海、光影与时间。",
+      "published_at": "2026-12-15T14:46:17+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-16T01:39:32+08:00",
-      "meta": {},
+      "last_seen": "2026-12-16T17:44:58+08:00",
+      "meta": {
+        "city": "柚柑湾避世度假酒店",
+        "country": "归隐山海",
+        "area": "12000 m²"
+      },
       "strong_heat": false,
-      "heat_labels": [
-        "Dezeen 首页第 6 位"
-      ],
-      "is_project": false,
-      "btype": "住宅",
-      "region": null,
-      "city": "",
-      "architect": "",
-      "heat_score": 12.7,
-      "quality_score": 21.6,
-      "score": 34.3,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "酒店",
+      "region": "归隐山海",
+      "city": "柚柑湾避世度假酒店",
+      "architect": "蜚声设计",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
-        "热度 12.7：Dezeen 首页第 6 位→12.7",
-        "质量 21.6：站点权重0.95→7.6；知名事务所+6；类型「住宅」+3；封面图+2"
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「酒店」+3；地域「归隐山海」+3；封面图+2"
       ],
       "rank": 10
     }
