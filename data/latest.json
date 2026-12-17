@@ -3,7 +3,7 @@
   "window_start": "2026-12-10",
   "window_end": "2026-12-16",
   "window_days": 7,
-  "generated_at": "2026-12-17T10:08:53+08:00",
+  "generated_at": "2026-12-17T11:55:13+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -58,11 +58,11 @@
     {
       "source": "有方空间",
       "ok": true,
-      "total": 17,
-      "oldest": "2026-12-11",
-      "newest": "2026-12-16",
+      "total": 16,
+      "oldest": "2026-12-14",
+      "newest": "2026-12-17",
       "hit": 27,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -77,8 +77,8 @@
     }
   ],
   "candidate_count": 335,
-  "new_stored": 32,
-  "store_total": 3358,
+  "new_stored": 4,
+  "store_total": 3362,
   "after_dedupe": 200,
   "noise_count": 9,
   "heat_signal_count": 99,
@@ -137,23 +137,58 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
+      "title": "琶洲 π 艺术馆，广州 / 中国建筑设计研究院有限公司 本土设计研究中心",
+      "url": "https://www.gooood.cn/pazhou-pi-art-museum-by-land-based-rationalism-design-research-center.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/Pazhou-Art-Museum-by-China-Architecture-Design-Research-Group-472x303.jpg",
+      "summary": "建筑  悬浮在七座旧水池上方的艺术馆 2026.12.15 收藏 分享",
+      "published_at": "2026-12-15T10:09:21+08:00",
+      "first_seen": "2026-12-15T23:58:32+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
+      "meta": {
+        "area": "14,572.16 m²",
+        "photographer": "李季、冯君、吕丹妮、赵昕怡"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 7 名 · 阅读 1680 次"
+      ],
+      "views": 1680,
+      "heat_rank": 7,
+      "is_project": true,
+      "btype": "文化",
+      "region": "广州",
+      "city": "",
+      "architect": "",
+      "heat_score": 24.4,
+      "quality_score": 33.4,
+      "score": 57.8,
+      "reasons": [
+        "热度 24.4：谷德 7 天最热 第 7 名 · 阅读 1680 次→24.4",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「广州」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
       "title": "韶关市华明实验中学，广东 / 中机国际教育建筑研究室",
       "url": "https://www.gooood.cn/shaoguan-huaming-experimental-middle-school-by-cmie.htm",
       "cover": "https://oss.gooood.cn/uploads/2026/12/huaming-school-cmie-cover-472x303.jpg",
       "summary": "建筑  书山有径，智谷叠翠 2026.12.11 收藏 分享",
       "published_at": "2026-12-11T10:13:49+08:00",
       "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "area": "68417.22 m²",
         "photographer": "夏至、教育建筑研究室"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1631 次"
+        "谷德 7 天最热 第 8 名 · 阅读 1653 次"
       ],
-      "views": 1631,
-      "heat_rank": 7,
+      "views": 1653,
+      "heat_rank": 8,
       "is_project": true,
       "btype": "教育",
       "region": "广东",
@@ -163,80 +198,10 @@
       "quality_score": 33.4,
       "score": 57.4,
       "reasons": [
-        "热度 24.0：谷德 7 天最热 第 7 名 · 阅读 1631 次→24.0",
+        "热度 24.0：谷德 7 天最热 第 8 名 · 阅读 1653 次→24.0",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「广东」+3；封面图+2"
       ],
-      "rank": 1
-    },
-    {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "琶洲 π 艺术馆，广州 / 中国建筑设计研究院有限公司 本土设计研究中心",
-      "url": "https://www.gooood.cn/pazhou-pi-art-museum-by-land-based-rationalism-design-research-center.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/Pazhou-Art-Museum-by-China-Architecture-Design-Research-Group-472x303.jpg",
-      "summary": "建筑  悬浮在七座旧水池上方的艺术馆 2026.12.15 收藏 分享",
-      "published_at": "2026-12-15T10:09:21+08:00",
-      "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
-      "meta": {
-        "area": "14,572.16 m²",
-        "photographer": "李季、冯君、吕丹妮、赵昕怡"
-      },
-      "strong_heat": true,
-      "heat_labels": [
-        "谷德 7 天最热 第 8 名 · 阅读 1624 次"
-      ],
-      "views": 1624,
-      "heat_rank": 8,
-      "is_project": true,
-      "btype": "文化",
-      "region": "广州",
-      "city": "",
-      "architect": "",
-      "heat_score": 23.9,
-      "quality_score": 33.4,
-      "score": 57.3,
-      "reasons": [
-        "热度 23.9：谷德 7 天最热 第 8 名 · 阅读 1624 次→23.9",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「广州」+3；封面图+2"
-      ],
       "rank": 2
-    },
-    {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "Nabu别墅，印度尼西亚 / Alexis Dornier",
-      "url": "https://www.gooood.cn/villa-nabu-by-alexis-dornier.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/001-472x303.jpg",
-      "summary": "建筑  起伏的屋顶轮廓重塑龙目岛南岸的热带居住方式 2026.12.11 收藏 分享",
-      "published_at": "2026-12-11T08:30:39+08:00",
-      "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
-      "meta": {
-        "area": "460 m²",
-        "photographer": "KIE, http://kiearch.com/"
-      },
-      "strong_heat": true,
-      "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1504 次"
-      ],
-      "views": 1504,
-      "heat_rank": 11,
-      "is_project": true,
-      "btype": "住宅",
-      "region": "印度",
-      "city": "",
-      "architect": "Alexis Dornier",
-      "heat_score": 22.1,
-      "quality_score": 33.4,
-      "score": 55.5,
-      "reasons": [
-        "热度 22.1：谷德 7 天最热 第 11 名 · 阅读 1504 次→22.1",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「印度」+3；封面图+2"
-      ],
-      "rank": 3
     },
     {
       "source": "谷德设计网",
@@ -248,27 +213,62 @@
       "summary": "景观  把断开的山海接起来 2026.12.16 收藏 分享",
       "published_at": "2026-12-16T10:03:38+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "photographer": "王塞鸿"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1488 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1565 次"
       ],
-      "views": 1488,
-      "heat_rank": 12,
+      "views": 1565,
+      "heat_rank": 10,
       "is_project": true,
       "btype": "景观",
       "region": "深圳",
       "city": "",
       "architect": "成行工作室（hcs）",
-      "heat_score": 21.9,
+      "heat_score": 22.7,
       "quality_score": 33.4,
-      "score": 55.3,
+      "score": 56.1,
       "reasons": [
-        "热度 21.9：谷德 7 天最热 第 12 名 · 阅读 1488 次→21.9",
+        "热度 22.7：谷德 7 天最热 第 10 名 · 阅读 1565 次→22.7",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「深圳」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Nabu别墅，印度尼西亚 / Alexis Dornier",
+      "url": "https://www.gooood.cn/villa-nabu-by-alexis-dornier.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-472x303.jpg",
+      "summary": "建筑  起伏的屋顶轮廓重塑龙目岛南岸的热带居住方式 2026.12.11 收藏 分享",
+      "published_at": "2026-12-11T08:30:39+08:00",
+      "first_seen": "2026-12-11T19:29:11+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
+      "meta": {
+        "area": "460 m²",
+        "photographer": "KIE, http://kiearch.com/"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1516 次"
+      ],
+      "views": 1516,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "印度",
+      "city": "",
+      "architect": "Alexis Dornier",
+      "heat_score": 22.0,
+      "quality_score": 33.4,
+      "score": 55.4,
+      "reasons": [
+        "热度 22.0：谷德 7 天最热 第 12 名 · 阅读 1516 次→22.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「印度」+3；封面图+2"
       ],
       "rank": 4
     },
@@ -282,7 +282,7 @@
       "summary": "December 16 © SUAV + 18 Houses • Madrid, Spain Architects: SUAV Area Area of this architecture project Area: 85 m² Year Completion year of this architecture project Year: 2024 Manufacturers Brands with products used in this architecture project Manufacturers: Corian , JUNG , imex https://www.archdaily.com/1031250/house-jn109-suav Andreas Luco Read more »",
       "published_at": "2026-12-16T23:00:00+08:00",
       "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "photographer": "SUAV",
         "image_count": 18,
@@ -325,7 +325,7 @@
       "summary": "December 16 Videos © Gustav Willeit + 16 Hospitality Architecture , Lodging , Landscape Architecture • Lon, Italy Architects: studio raro Area Area of this architecture project Area: 600 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro Cristina Popescu Read more »",
       "published_at": "2026-12-16T19:00:00+08:00",
       "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "photographer": "Gustav Willeit",
         "image_count": 16,
@@ -363,7 +363,7 @@
       "summary": "December 16 Audio available Hong Kong Visionary Journeys exhibition, 2026. Image courtesy of Louis Vuitton. Image © Kris Provoost Louis Vuitton Visionary Journeys is a series of immersive exhibitions exploring the French fashion house's history, craftsmanship, art concepts, collaborations and travel culture. Following previous openings in Bangkok, Seoul and at The Louis in Shanghai, a new Visionar",
       "published_at": "2026-12-16T18:30:00+08:00",
       "first_seen": "2026-12-16T18:36:09+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "image_count": 27
       },
@@ -395,7 +395,7 @@
       "summary": "十二月 16 © Koji Horiuchi [Shin Shashin Kobo] + 21 • Lusail, 卡塔尔 建筑师: 日建设计 面积 该建筑项目的领域 面积: 16500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190283/alrayan-yin-xing-ri-jian-she-ji Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-16T15:00:00+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "alt_url": "https://www.archdaily.com/1190056/alrayan-bank-nikken-sekkei",
       "bilingual": true,
       "meta": {
@@ -435,7 +435,7 @@
       "summary": "01 承古意，立新境虚幻的香火之上，留烟火气息 满觉陇片区积淀着深厚的佛教文化底蕴，自古“山寺共生”，传承发展中形成佛寺、石窟、茶禅于一体的文化景观。 此地旧有满觉寺，然而古寺遗址早已漫入山林，无迹可考。虽已消失，但可作为场地精神延伸的触媒，借助“消失的历史”作为景观记忆的线索。设计师沿用这个概念，将桂语山房看作一座建在虚空古寺基址上的山间食肆。 项目所在场地周边遍布百年桂树，每年秋季桂香环绕。周边大树资源丰富，但缺少景观化的展示与保护，生长环境与观赏效果受限。设计师遵循“最小干预”原则，尊重并延续区域历史风貌，保留大树，整理零散的景观空间。 结合项目现场条件的特殊性，主轴线沿地势自然形成高程递进的空间和隐秘氛围。视线经由两座古老石柱间，随三段阶梯缓缓抬升，山势渐显。山门后即是餐厅主楼，像入山拜寺递进入佛堂，精神感受上已完成从城市访客到山中食客的过渡。 对应寺庙山门只在重要法会时使用，山门",
       "published_at": "2026-12-16T21:48:27+08:00",
       "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "area": "3732 m²",
         "photographer": "陈颢"
@@ -468,7 +468,7 @@
       "summary": "尊重既有建筑条件，减少不必要的拆改与浪费，以人的真实尺度做空间。",
       "published_at": "2026-12-16T10:22:37+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-17T11:55:08+08:00",
       "meta": {
         "area": "425 m²"
       },
