@@ -3,7 +3,7 @@
   "window_start": "2026-12-11",
   "window_end": "2026-12-17",
   "window_days": 7,
-  "generated_at": "2026-12-18T09:20:08+08:00",
+  "generated_at": "2026-12-18T11:14:04+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -48,7 +48,7 @@
     {
       "source": "Designboom",
       "ok": true,
-      "total": 5,
+      "total": 4,
       "oldest": "2026-12-17",
       "newest": "2026-12-18",
       "hit": 15,
@@ -60,9 +60,9 @@
       "ok": true,
       "total": 17,
       "oldest": "2026-12-14",
-      "newest": "2026-12-17",
+      "newest": "2026-12-18",
       "hit": 25,
-      "stale_days": 0,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -77,8 +77,8 @@
     }
   ],
   "candidate_count": 334,
-  "new_stored": 56,
-  "store_total": 3418,
+  "new_stored": 4,
+  "store_total": 3422,
   "after_dedupe": 204,
   "noise_count": 11,
   "heat_signal_count": 102,
@@ -153,26 +153,26 @@
       "summary": "建筑  三座塔楼围合出一条向上延伸的“城市峡谷” 2026.12.15 收藏 分享",
       "published_at": "2026-12-15T08:41:23+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "photographer": "©Xue Liang"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1653 次"
+        "谷德 7 天最热 第 6 名 · 阅读 1682 次"
       ],
-      "views": 1653,
+      "views": 1682,
       "heat_rank": 6,
       "is_project": true,
       "btype": "展览",
       "region": "武汉",
       "city": "",
       "architect": "Zaha Hadid Architects",
-      "heat_score": 33.6,
+      "heat_score": 33.4,
       "quality_score": 39.4,
-      "score": 73.0,
+      "score": 72.8,
       "reasons": [
-        "热度 33.6：谷德 7 天最热 第 6 名 · 阅读 1653 次→33.6",
+        "热度 33.4：谷德 7 天最热 第 6 名 · 阅读 1682 次→33.4",
         "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「展览」+3；地域「武汉」+3；封面图+2"
       ],
       "rank": 1
@@ -187,7 +187,7 @@
       "summary": "建筑  一座供几代人聚首的山腰度假屋 2026.12.13 收藏 分享",
       "published_at": "2026-12-13T08:30:56+08:00",
       "first_seen": "2026-12-13T17:31:37+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "area": "670 m²",
         "year": "2025",
@@ -195,20 +195,20 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1526 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1548 次"
       ],
-      "views": 1526,
+      "views": 1548,
       "heat_rank": 9,
       "is_project": true,
       "btype": "住宅",
       "region": "加拿大",
       "city": "",
       "architect": "Atelier L'Abri",
-      "heat_score": 31.0,
+      "heat_score": 30.8,
       "quality_score": 33.4,
-      "score": 64.4,
+      "score": 64.2,
       "reasons": [
-        "热度 31.0：谷德 7 天最热 第 9 名 · 阅读 1526 次→31.0",
+        "热度 30.8：谷德 7 天最热 第 9 名 · 阅读 1548 次→30.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「加拿大」+3；封面图+2"
       ],
       "rank": 2
@@ -223,27 +223,27 @@
       "summary": "建筑  从96只硬箱搭成的隧道到维港夜景 2026.12.14 收藏 分享",
       "published_at": "2026-12-14T15:30:07+08:00",
       "first_seen": "2026-12-14T17:56:25+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "area": "1,200 m²",
         "photographer": "Kris Provoost，图片由路易威登提供"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1458 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1485 次"
       ],
-      "views": 1458,
+      "views": 1485,
       "heat_rank": 10,
       "is_project": true,
       "btype": null,
       "region": "中国香港",
       "city": "",
       "architect": "OMA",
-      "heat_score": 29.6,
+      "heat_score": 29.5,
       "quality_score": 36.4,
-      "score": 66.0,
+      "score": 65.9,
       "reasons": [
-        "热度 29.6：谷德 7 天最热 第 10 名 · 阅读 1458 次→29.6",
+        "热度 29.5：谷德 7 天最热 第 10 名 · 阅读 1485 次→29.5",
         "质量 36.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；地域「中国香港」+3；封面图+2"
       ],
       "rank": 3
@@ -258,27 +258,27 @@
       "summary": "景观  织台连巷 2026.12.15 收藏 分享",
       "published_at": "2026-12-15T14:34:52+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "area": "41020 m²",
         "photographer": "ChillShine丘文三映、The Wethos、周婷"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1398 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1444 次"
       ],
-      "views": 1398,
+      "views": 1444,
       "heat_rank": 11,
       "is_project": true,
       "btype": "景观",
       "region": "河北",
       "city": "",
       "architect": "Z'scape 致舍景观",
-      "heat_score": 28.4,
+      "heat_score": 28.7,
       "quality_score": 33.4,
-      "score": 61.8,
+      "score": 62.1,
       "reasons": [
-        "热度 28.4：谷德 7 天最热 第 11 名 · 阅读 1398 次→28.4",
+        "热度 28.7：谷德 7 天最热 第 11 名 · 阅读 1444 次→28.7",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「河北」+3；封面图+2"
       ],
       "rank": 4
@@ -293,26 +293,26 @@
       "summary": "建筑  2024年德万建筑奖国际竞赛第一名 2026.12.15 收藏 分享",
       "published_at": "2026-12-15T14:24:07+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "year": "2024"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1362 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1402 次"
       ],
-      "views": 1362,
+      "views": 1402,
       "heat_rank": 12,
       "is_project": true,
       "btype": "展览",
       "region": "伊拉克",
       "city": "",
       "architect": "毕斯特建筑",
-      "heat_score": 27.7,
+      "heat_score": 27.9,
       "quality_score": 33.4,
-      "score": 61.1,
+      "score": 61.3,
       "reasons": [
-        "热度 27.7：谷德 7 天最热 第 12 名 · 阅读 1362 次→27.7",
+        "热度 27.9：谷德 7 天最热 第 12 名 · 阅读 1402 次→27.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「展览」+3；地域「伊拉克」+3；封面图+2"
       ],
       "rank": 5
@@ -327,7 +327,7 @@
       "summary": "December 17 © Blickfänger + 14 Residential Architecture , House Interiors • Bunde, The Netherlands Architects: De Nieuwe Context Area Area of this architecture project Area: 362 m² Year Completion year of this architecture project Year: 2022 Manufacturers Brands with products used in this architecture project Manufacturers: FLOS , GROHE , Claytec , Gutex , Sikkens https://www.archdaily.com/1019853",
       "published_at": "2026-12-17T23:00:00+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "meta": {
         "photographer": "Blickfänger",
         "image_count": 14,
@@ -372,7 +372,7 @@
       "summary": "十二月 17 © Simon Burko + 42 • Reichling, 德国 建筑师: adpa 面积 该建筑项目的领域 面积: 5500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: ABA Holz , Freisinger Fensterbau , KLH , Röwer & Rüb https://www.archdaily.cn/zh/1190313/an-ge-huo-fu-zhuang-yuan-ma-jiu-gut-angerhof-horse-stables-adpa Nina Vuga 阅读更多 »",
       "published_at": "2026-12-17T20:00:00+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "alt_url": "https://www.archdaily.com/1190041/gut-angerhof-horse-stables-adpa",
       "bilingual": true,
       "meta": {
@@ -418,7 +418,7 @@
       "summary": "十二月 17 © Stijn Poelstra + 30 • Breda, 尼德兰 建筑师: Bureau Fraai , Grosfeld Bekkers van der Velde Architecten 面积 该建筑项目的领域 面积: 675 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Schüco , BBK https://www.archdaily.cn/zh/1190386/de-blikvanger-nai-hou-gang-zhu-zhai-lou-bureau-fraai-plus-grosfeld-van-der-velde-architecten Nina Vuga 阅读更多 »",
       "published_at": "2026-12-17T19:00:00+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "alt_url": "https://www.archdaily.com/1190180/de-blikvanger-corten-steel-housing-block-bureau-fraai-plus-grosfeld-bekkers-van-der-velde-architecten",
       "bilingual": true,
       "meta": {
@@ -462,7 +462,7 @@
       "summary": "十二月 17 © Aung Htay Hlaing + 16 • Thanlyin, 缅甸 建筑师: Blue Temple 项目年份 该建筑项目的竣工年份 项目年份: 2021 https://www.archdaily.cn/zh/1190379/zhan-luan-chong-tu-di-qu-yong-zhu-zi-jian-zao-de-san-suo-zhen-suo-blue-temple Pilar Caballero 阅读更多 »",
       "published_at": "2026-12-17T15:00:00+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
       "alt_url": "https://www.archdaily.com/1190370/three-clinics-built-out-of-bamboo-in-conflict-blue-temple",
       "bilingual": true,
       "meta": {
