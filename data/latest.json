@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-16",
-  "window_start": "2026-12-10",
-  "window_end": "2026-12-16",
+  "date": "2026-12-17",
+  "window_start": "2026-12-11",
+  "window_end": "2026-12-17",
   "window_days": 7,
-  "generated_at": "2026-12-17T11:55:13+08:00",
+  "generated_at": "2026-12-18T09:20:08+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
-      "total": 65,
-      "oldest": "2026-11-16",
-      "newest": "2026-12-17",
-      "hit": 97,
+      "total": 64,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-18",
+      "hit": 95,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "ArchDaily中国",
       "ok": true,
-      "total": 65,
-      "oldest": "2026-11-13",
-      "newest": "2026-12-17",
+      "total": 64,
+      "oldest": "2026-11-16",
+      "newest": "2026-12-18",
       "hit": 95,
       "stale_days": -1,
       "stale": false
@@ -29,9 +29,9 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-10",
-      "newest": "2026-12-17",
-      "hit": 50,
+      "oldest": "2026-12-11",
+      "newest": "2026-12-18",
+      "hit": 51,
       "stale_days": -1,
       "stale": false
     },
@@ -39,30 +39,30 @@
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-12-10",
-      "newest": "2026-12-17",
-      "hit": 48,
+      "oldest": "2026-12-11",
+      "newest": "2026-12-18",
+      "hit": 49,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
-      "total": 3,
-      "oldest": "2026-12-16",
-      "newest": "2026-12-17",
-      "hit": 14,
+      "total": 5,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-18",
+      "hit": 15,
       "stale_days": -1,
       "stale": false
     },
     {
       "source": "有方空间",
       "ok": true,
-      "total": 16,
+      "total": 17,
       "oldest": "2026-12-14",
       "newest": "2026-12-17",
-      "hit": 27,
-      "stale_days": -1,
+      "hit": 25,
+      "stale_days": 0,
       "stale": false
     },
     {
@@ -72,20 +72,35 @@
       "oldest": "2026-11-17",
       "newest": "2026-12-16",
       "hit": 4,
-      "stale_days": 0,
+      "stale_days": 1,
       "stale": false
     }
   ],
-  "candidate_count": 335,
-  "new_stored": 4,
-  "store_total": 3362,
-  "after_dedupe": 200,
-  "noise_count": 9,
-  "heat_signal_count": 99,
-  "heat_hit_count": 58,
+  "candidate_count": 334,
+  "new_stored": 56,
+  "store_total": 3418,
+  "after_dedupe": 204,
+  "noise_count": 11,
+  "heat_signal_count": 102,
+  "heat_hit_count": 53,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
+    {
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom"
+    },
+    {
+      "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
+    },
+    {
+      "title": "Five products by Molo listed on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting"
+    },
     {
       "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
       "source": "Dezeen",
@@ -125,11 +140,6 @@
       "title": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
       "source": "Dezeen",
       "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom"
-    },
-    {
-      "title": "A Former Prison Transformed into a Cathedral and a Pavilion Addressing the Water Crisis: This Week's Review",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190072/a-former-prison-transformed-into-a-cathedral-and-a-pavilion-addressing-the-water-crisis-this-weeks-review"
     }
   ],
   "items": [
@@ -137,34 +147,33 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "琶洲 π 艺术馆，广州 / 中国建筑设计研究院有限公司 本土设计研究中心",
-      "url": "https://www.gooood.cn/pazhou-pi-art-museum-by-land-based-rationalism-design-research-center.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/Pazhou-Art-Museum-by-China-Architecture-Design-Research-Group-472x303.jpg",
-      "summary": "建筑  悬浮在七座旧水池上方的艺术馆 2026.12.15 收藏 分享",
-      "published_at": "2026-12-15T10:09:21+08:00",
+      "title": "“城市峡谷”：武汉泰康金融中心即将竣工 / Zaha Hadid Architects",
+      "url": "https://www.gooood.cn/taikang-financial-centre-facade-installation-completed-in-wuhan-by-zaha-hadid-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/zaha-wuhan-tower-472x303.jpg",
+      "summary": "建筑  三座塔楼围合出一条向上延伸的“城市峡谷” 2026.12.15 收藏 分享",
+      "published_at": "2026-12-15T08:41:23+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "area": "14,572.16 m²",
-        "photographer": "李季、冯君、吕丹妮、赵昕怡"
+        "photographer": "©Xue Liang"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1680 次"
+        "谷德 7 天最热 第 6 名 · 阅读 1653 次"
       ],
-      "views": 1680,
-      "heat_rank": 7,
+      "views": 1653,
+      "heat_rank": 6,
       "is_project": true,
-      "btype": "文化",
-      "region": "广州",
+      "btype": "展览",
+      "region": "武汉",
       "city": "",
-      "architect": "",
-      "heat_score": 24.4,
-      "quality_score": 33.4,
-      "score": 57.8,
+      "architect": "Zaha Hadid Architects",
+      "heat_score": 33.6,
+      "quality_score": 39.4,
+      "score": 73.0,
       "reasons": [
-        "热度 24.4：谷德 7 天最热 第 7 名 · 阅读 1680 次→24.4",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「广州」+3；封面图+2"
+        "热度 33.6：谷德 7 天最热 第 6 名 · 阅读 1653 次→33.6",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「展览」+3；地域「武汉」+3；封面图+2"
       ],
       "rank": 1
     },
@@ -172,34 +181,35 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "韶关市华明实验中学，广东 / 中机国际教育建筑研究室",
-      "url": "https://www.gooood.cn/shaoguan-huaming-experimental-middle-school-by-cmie.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/huaming-school-cmie-cover-472x303.jpg",
-      "summary": "建筑  书山有径，智谷叠翠 2026.12.11 收藏 分享",
-      "published_at": "2026-12-11T10:13:49+08:00",
-      "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "title": "四风别墅，加拿大 / Atelier L'Abri",
+      "url": "https://www.gooood.cn/villa-les-quatre-vents-by-atelier-labri.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/001-vx7-472x303.jpg",
+      "summary": "建筑  一座供几代人聚首的山腰度假屋 2026.12.13 收藏 分享",
+      "published_at": "2026-12-13T08:30:56+08:00",
+      "first_seen": "2026-12-13T17:31:37+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "area": "68417.22 m²",
-        "photographer": "夏至、教育建筑研究室"
+        "area": "670 m²",
+        "year": "2025",
+        "photographer": "Alex Lesage"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 8 名 · 阅读 1653 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1526 次"
       ],
-      "views": 1653,
-      "heat_rank": 8,
+      "views": 1526,
+      "heat_rank": 9,
       "is_project": true,
-      "btype": "教育",
-      "region": "广东",
+      "btype": "住宅",
+      "region": "加拿大",
       "city": "",
-      "architect": "",
-      "heat_score": 24.0,
+      "architect": "Atelier L'Abri",
+      "heat_score": 31.0,
       "quality_score": 33.4,
-      "score": 57.4,
+      "score": 64.4,
       "reasons": [
-        "热度 24.0：谷德 7 天最热 第 8 名 · 阅读 1653 次→24.0",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「广东」+3；封面图+2"
+        "热度 31.0：谷德 7 天最热 第 9 名 · 阅读 1526 次→31.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「加拿大」+3；封面图+2"
       ],
       "rank": 2
     },
@@ -207,33 +217,34 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "红岗公园鲲鹏径2、3号生态廊桥，深圳 / 成行工作室（hcs）",
-      "url": "https://www.gooood.cn/kunpeng-trail-no-2-and-no-3-ecological-corridor-bridges-honggang-park-by-hcs.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-hg-kp23-11-472x303.jpg",
-      "summary": "景观  把断开的山海接起来 2026.12.16 收藏 分享",
-      "published_at": "2026-12-16T10:03:38+08:00",
-      "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "title": "路易威登「非凡之旅」展览，香港 / OMA",
+      "url": "https://www.gooood.cn/louis-vuitton-visionary-journeys-hong-kong-by-oma-shohei-shigematsu.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/oma-lvvjhk-cover-472x303.jpg",
+      "summary": "建筑  从96只硬箱搭成的隧道到维港夜景 2026.12.14 收藏 分享",
+      "published_at": "2026-12-14T15:30:07+08:00",
+      "first_seen": "2026-12-14T17:56:25+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "photographer": "王塞鸿"
+        "area": "1,200 m²",
+        "photographer": "Kris Provoost，图片由路易威登提供"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1565 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1458 次"
       ],
-      "views": 1565,
+      "views": 1458,
       "heat_rank": 10,
       "is_project": true,
-      "btype": "景观",
-      "region": "深圳",
+      "btype": null,
+      "region": "中国香港",
       "city": "",
-      "architect": "成行工作室（hcs）",
-      "heat_score": 22.7,
-      "quality_score": 33.4,
-      "score": 56.1,
+      "architect": "OMA",
+      "heat_score": 29.6,
+      "quality_score": 36.4,
+      "score": 66.0,
       "reasons": [
-        "热度 22.7：谷德 7 天最热 第 10 名 · 阅读 1565 次→22.7",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「深圳」+3；封面图+2"
+        "热度 29.6：谷德 7 天最热 第 10 名 · 阅读 1458 次→29.6",
+        "质量 36.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；地域「中国香港」+3；封面图+2"
       ],
       "rank": 3
     },
@@ -241,77 +252,68 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "Nabu别墅，印度尼西亚 / Alexis Dornier",
-      "url": "https://www.gooood.cn/villa-nabu-by-alexis-dornier.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/001-472x303.jpg",
-      "summary": "建筑  起伏的屋顶轮廓重塑龙目岛南岸的热带居住方式 2026.12.11 收藏 分享",
-      "published_at": "2026-12-11T08:30:39+08:00",
-      "first_seen": "2026-12-11T19:29:11+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "title": "阿那亚金山岭山谷街区景观和大草坪，河北承德 / Z'scape 致舍景观",
+      "url": "https://www.gooood.cn/valley-neighbourhood-aranya-jinshanling-by-zscape.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-jsl-valley-17-472x303.jpg",
+      "summary": "景观  织台连巷 2026.12.15 收藏 分享",
+      "published_at": "2026-12-15T14:34:52+08:00",
+      "first_seen": "2026-12-15T23:58:32+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "area": "460 m²",
-        "photographer": "KIE, http://kiearch.com/"
+        "area": "41020 m²",
+        "photographer": "ChillShine丘文三映、The Wethos、周婷"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1516 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1398 次"
       ],
-      "views": 1516,
-      "heat_rank": 12,
+      "views": 1398,
+      "heat_rank": 11,
       "is_project": true,
-      "btype": "住宅",
-      "region": "印度",
+      "btype": "景观",
+      "region": "河北",
       "city": "",
-      "architect": "Alexis Dornier",
-      "heat_score": 22.0,
+      "architect": "Z'scape 致舍景观",
+      "heat_score": 28.4,
       "quality_score": 33.4,
-      "score": 55.4,
+      "score": 61.8,
       "reasons": [
-        "热度 22.0：谷德 7 天最热 第 12 名 · 阅读 1516 次→22.0",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「印度」+3；封面图+2"
+        "热度 28.4：谷德 7 天最热 第 11 名 · 阅读 1398 次→28.4",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「河北」+3；封面图+2"
       ],
       "rank": 4
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "House JN109 / SUAV",
-      "url": "https://www.archdaily.com/1031250/house-jn109-suav",
-      "cover": "https://images.adsttc.com/media/images/6850/8d04/2d5d/8901/7dbf/ac0a/newsletter/casa-jn109-suav_4.jpg?1750109478",
-      "summary": "December 16 © SUAV + 18 Houses • Madrid, Spain Architects: SUAV Area Area of this architecture project Area: 85 m² Year Completion year of this architecture project Year: 2024 Manufacturers Brands with products used in this architecture project Manufacturers: Corian , JUNG , imex https://www.archdaily.com/1031250/house-jn109-suav Andreas Luco Read more »",
-      "published_at": "2026-12-16T23:00:00+08:00",
-      "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "悬崖裂隙：巴格达国际展览馆，伊拉克 / 毕斯特建筑",
+      "url": "https://www.gooood.cn/the-cliff-slit-baghdad-international-pavilion-by-beats-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/1-m5b-472x303.jpg",
+      "summary": "建筑  2024年德万建筑奖国际竞赛第一名 2026.12.15 收藏 分享",
+      "published_at": "2026-12-15T14:24:07+08:00",
+      "first_seen": "2026-12-15T23:58:32+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "photographer": "SUAV",
-        "image_count": 18,
-        "city": "Madrid",
-        "country": "Spain",
-        "architect": "SUAV",
-        "area": "85 m²",
-        "year": "2024",
-        "brands": [
-          "Corian",
-          "JUNG",
-          "imex"
-        ]
+        "year": "2024"
       },
-      "strong_heat": false,
+      "strong_heat": true,
       "heat_labels": [
-        "ArchDaily 首页第 5 位"
+        "谷德 7 天最热 第 12 名 · 阅读 1362 次"
       ],
+      "views": 1362,
+      "heat_rank": 12,
       "is_project": true,
-      "btype": "住宅",
-      "region": "西班牙",
-      "city": "Madrid",
-      "architect": "SUAV",
-      "heat_score": 18.3,
-      "quality_score": 40.0,
-      "score": 58.3,
+      "btype": "展览",
+      "region": "伊拉克",
+      "city": "",
+      "architect": "毕斯特建筑",
+      "heat_score": 27.7,
+      "quality_score": 33.4,
+      "score": 61.1,
       "reasons": [
-        "热度 18.3：ArchDaily 首页第 5 位→18.3",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；知名事务所+6；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 27.7：谷德 7 天最热 第 12 名 · 阅读 1362 次→27.7",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「展览」+3；地域「伊拉克」+3；封面图+2"
       ],
       "rank": 5
     },
@@ -319,69 +321,90 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Agriturismo laWanda / studio raro",
-      "url": "https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro",
-      "cover": "https://images.adsttc.com/media/images/6af1/e8de/4ba6/4700/01d0/839d/newsletter/80_Studio_RARO_Arch_LaWanda_DJI_20260615104221_0008_D_GW.jpg?1794238803",
-      "summary": "December 16 Videos © Gustav Willeit + 16 Hospitality Architecture , Lodging , Landscape Architecture • Lon, Italy Architects: studio raro Area Area of this architecture project Area: 600 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro Cristina Popescu Read more »",
-      "published_at": "2026-12-16T19:00:00+08:00",
-      "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "title": "Guesthouse and National Monument / De Nieuwe Context",
+      "url": "https://www.archdaily.com/1019853/guesthouse-and-national-monument-de-nieuwe-context",
+      "cover": "https://images.adsttc.com/media/images/66bf/4afd/2e7d/e40e/aba9/4f9a/newsletter/guesthouse-and-national-monument-de-nieuwe-context_15.jpg?1723812629",
+      "summary": "December 17 © Blickfänger + 14 Residential Architecture , House Interiors • Bunde, The Netherlands Architects: De Nieuwe Context Area Area of this architecture project Area: 362 m² Year Completion year of this architecture project Year: 2022 Manufacturers Brands with products used in this architecture project Manufacturers: FLOS , GROHE , Claytec , Gutex , Sikkens https://www.archdaily.com/1019853",
+      "published_at": "2026-12-17T23:00:00+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
       "meta": {
-        "photographer": "Gustav Willeit",
-        "image_count": 16,
-        "city": "Lon",
-        "country": "Italy",
-        "architect": "studio raro",
-        "area": "600 m²",
-        "year": "2026"
+        "photographer": "Blickfänger",
+        "image_count": 14,
+        "city": "Bunde",
+        "country": "The",
+        "architect": "De Nieuwe Context",
+        "area": "362 m²",
+        "year": "2022",
+        "brands": [
+          "FLOS",
+          "GROHE",
+          "Claytec",
+          "Gutex",
+          "Sikkens"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 11 位"
+        "ArchDaily 首页第 6 位"
       ],
       "is_project": true,
-      "btype": "景观",
-      "region": "意大利",
-      "city": "Lon",
-      "architect": "studio raro",
-      "heat_score": 12.8,
+      "btype": "住宅",
+      "region": "The",
+      "city": "Bunde",
+      "architect": "De Nieuwe Context",
+      "heat_score": 17.4,
       "quality_score": 40.0,
-      "score": 52.8,
+      "score": 57.4,
       "reasons": [
-        "热度 12.8：ArchDaily 首页第 11 位→12.8",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；类型「景观」+3；地域「意大利」+3；封面图+2；含面积数据+2"
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「住宅」+3；地域「The」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "en",
-      "title": "OMA/Shohei Shigematsu Designs the Louis Vuitton Visionary Journeys Exhibition at K11 MUSEA in Hong Kong",
-      "url": "https://www.archdaily.com/1190329/oma-shohei-shigematsu-designs-the-louis-vuitton-visionary-journeys-exhibition-at-k11-musea-in-hong-kong",
-      "cover": "https://images.adsttc.com/media/images/6b21/70db/79c5/e801/8ad1/b1cb/newsletter/oma_7.jpg?1797353745",
-      "summary": "December 16 Audio available Hong Kong Visionary Journeys exhibition, 2026. Image courtesy of Louis Vuitton. Image © Kris Provoost Louis Vuitton Visionary Journeys is a series of immersive exhibitions exploring the French fashion house's history, craftsmanship, art concepts, collaborations and travel culture. Following previous openings in Bangkok, Seoul and at The Louis in Shanghai, a new Visionar",
-      "published_at": "2026-12-16T18:30:00+08:00",
-      "first_seen": "2026-12-16T18:36:09+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "lang": "zh",
+      "title": "安格霍夫庄园马厩（Gut Angerhof – Horse Stables） / adpa",
+      "url": "https://www.archdaily.cn/zh/1190313/an-ge-huo-fu-zhuang-yuan-ma-jiu-gut-angerhof-horse-stables-adpa",
+      "cover": "https://images.adsttc.com/media/images/6b19/a070/1c13/4b00/01b8/962c/newsletter/adpa_005-1_Gut-Angerhof_21_2006_SimonBurko.jpg?1796841647",
+      "summary": "十二月 17 © Simon Burko + 42 • Reichling, 德国 建筑师: adpa 面积 该建筑项目的领域 面积: 5500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: ABA Holz , Freisinger Fensterbau , KLH , Röwer & Rüb https://www.archdaily.cn/zh/1190313/an-ge-huo-fu-zhuang-yuan-ma-jiu-gut-angerhof-horse-stables-adpa Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-17T20:00:00+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
+      "alt_url": "https://www.archdaily.com/1190041/gut-angerhof-horse-stables-adpa",
+      "bilingual": true,
       "meta": {
-        "image_count": 27
+        "photographer": "Simon Burko",
+        "image_count": 42,
+        "city": "Reichling",
+        "country": "德国",
+        "architect": "adpa",
+        "area": "5500 m²",
+        "year": "2026",
+        "brands": [
+          "ABA Holz",
+          "Freisinger Fensterbau",
+          "KLH",
+          "Röwer & Rüb"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 12 位"
+        "ArchDaily中国 首页第 8 位"
       ],
       "is_project": true,
-      "btype": "住宅",
-      "region": "Hong Kong",
-      "city": "",
-      "architect": "",
-      "heat_score": 11.9,
+      "btype": null,
+      "region": "德国",
+      "city": "Reichling",
+      "architect": "adpa",
+      "heat_score": 11.1,
       "quality_score": 40.0,
-      "score": 51.9,
+      "score": 51.1,
       "reasons": [
-        "热度 11.9：ArchDaily 首页第 12 位→11.9",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；知名事务所+6；类型「住宅」+3；地域「Hong Kong」+3；封面图+2"
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集42张+8；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 7
     },
@@ -389,102 +412,112 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "zh",
-      "title": "AlRayan 银行 / 日建设计",
-      "url": "https://www.archdaily.cn/zh/1190283/alrayan-yin-xing-ri-jian-she-ji",
-      "cover": "https://images.adsttc.com/media/images/6b19/bfd2/1c13/4b00/01b8/96b0/newsletter/01_Koji_Horiuchi_Shin_Shashin_Kobo.jpg?1796849641",
-      "summary": "十二月 16 © Koji Horiuchi [Shin Shashin Kobo] + 21 • Lusail, 卡塔尔 建筑师: 日建设计 面积 该建筑项目的领域 面积: 16500 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190283/alrayan-yin-xing-ri-jian-she-ji Miwa Negoro 阅读更多 »",
-      "published_at": "2026-12-16T15:00:00+08:00",
-      "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
-      "alt_url": "https://www.archdaily.com/1190056/alrayan-bank-nikken-sekkei",
+      "title": "De Blikvanger - 耐候钢住宅楼 / Bureau Fraai + Grosfeld Bekkers van der Velde Architecten",
+      "url": "https://www.archdaily.cn/zh/1190386/de-blikvanger-nai-hou-gang-zhu-zhai-lou-bureau-fraai-plus-grosfeld-van-der-velde-architecten",
+      "cover": "https://images.adsttc.com/media/images/6b1c/0f33/1c13/4b00/01b8/a282/newsletter/02_De_Blikvanger_Bureau_Fraai_Grosfeld_Bekkers_van_der_Velde_Architecten_08_3000x2000.jpg?1797001032",
+      "summary": "十二月 17 © Stijn Poelstra + 30 • Breda, 尼德兰 建筑师: Bureau Fraai , Grosfeld Bekkers van der Velde Architecten 面积 该建筑项目的领域 面积: 675 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Schüco , BBK https://www.archdaily.cn/zh/1190386/de-blikvanger-nai-hou-gang-zhu-zhai-lou-bureau-fraai-plus-grosfeld-van-der-velde-architecten Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-17T19:00:00+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
+      "alt_url": "https://www.archdaily.com/1190180/de-blikvanger-corten-steel-housing-block-bureau-fraai-plus-grosfeld-bekkers-van-der-velde-architecten",
       "bilingual": true,
       "meta": {
-        "photographer": "Koji Horiuchi [Shin Shashin Kobo]",
-        "image_count": 21,
-        "city": "Lusail",
-        "country": "卡塔尔",
-        "architect": "日建设计",
-        "area": "16500 m²",
-        "year": "2025"
+        "photographer": "Stijn Poelstra",
+        "image_count": 30,
+        "city": "Breda",
+        "country": "尼德兰",
+        "architect": "Bureau Fraai , Grosfeld Bekkers van der Velde Architecten",
+        "area": "675 m²",
+        "year": "2026",
+        "brands": [
+          "Schüco",
+          "BBK"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 15 位"
+        "ArchDaily中国 首页第 11 位"
       ],
       "is_project": true,
-      "btype": null,
-      "region": "卡塔尔",
-      "city": "Lusail",
-      "architect": "日建设计",
-      "heat_score": 8.2,
+      "btype": "住宅",
+      "region": "尼德兰",
+      "city": "Breda",
+      "architect": "Bureau Fraai , Grosfeld Bekkers van der Velde Architecten",
+      "heat_score": 9.8,
       "quality_score": 40.0,
-      "score": 48.2,
+      "score": 49.8,
       "reasons": [
-        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；地域「卡塔尔」+3；封面图+2；含面积数据+2"
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集30张+8；类型「住宅」+3；地域「尼德兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 8
     },
     {
-      "source": "建筑学院",
-      "weight": 0.65,
+      "source": "ArchDaily",
+      "weight": 1.0,
       "lang": "zh",
-      "title": "桂语山房满觉陇店景观设计 / 七月合作社",
-      "url": "https://www.archcollege.com/106325.html",
-      "cover": "https://www.archcollege.com/wp-content/uploads/2025/10/ArchCollege-建筑学院-缩略图-1.webp",
-      "summary": "01 承古意，立新境虚幻的香火之上，留烟火气息 满觉陇片区积淀着深厚的佛教文化底蕴，自古“山寺共生”，传承发展中形成佛寺、石窟、茶禅于一体的文化景观。 此地旧有满觉寺，然而古寺遗址早已漫入山林，无迹可考。虽已消失，但可作为场地精神延伸的触媒，借助“消失的历史”作为景观记忆的线索。设计师沿用这个概念，将桂语山房看作一座建在虚空古寺基址上的山间食肆。 项目所在场地周边遍布百年桂树，每年秋季桂香环绕。周边大树资源丰富，但缺少景观化的展示与保护，生长环境与观赏效果受限。设计师遵循“最小干预”原则，尊重并延续区域历史风貌，保留大树，整理零散的景观空间。 结合项目现场条件的特殊性，主轴线沿地势自然形成高程递进的空间和隐秘氛围。视线经由两座古老石柱间，随三段阶梯缓缓抬升，山势渐显。山门后即是餐厅主楼，像入山拜寺递进入佛堂，精神感受上已完成从城市访客到山中食客的过渡。 对应寺庙山门只在重要法会时使用，山门",
-      "published_at": "2026-12-16T21:48:27+08:00",
-      "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
+      "title": "战乱冲突地区用竹子建造的三所诊所 / Blue Temple",
+      "url": "https://www.archdaily.cn/zh/1190379/zhan-luan-chong-tu-di-qu-yong-zhu-zi-jian-zao-de-san-suo-zhen-suo-blue-temple",
+      "cover": "https://images.adsttc.com/media/images/6b22/65ba/79c5/e801/8ad1/b41a/newsletter/three-clinics-built-out-of-bamboo-in-conflict-blue-temple_3.jpg?1797416575",
+      "summary": "十二月 17 © Aung Htay Hlaing + 16 • Thanlyin, 缅甸 建筑师: Blue Temple 项目年份 该建筑项目的竣工年份 项目年份: 2021 https://www.archdaily.cn/zh/1190379/zhan-luan-chong-tu-di-qu-yong-zhu-zi-jian-zao-de-san-suo-zhen-suo-blue-temple Pilar Caballero 阅读更多 »",
+      "published_at": "2026-12-17T15:00:00+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
+      "alt_url": "https://www.archdaily.com/1190370/three-clinics-built-out-of-bamboo-in-conflict-blue-temple",
+      "bilingual": true,
       "meta": {
-        "area": "3732 m²",
-        "photographer": "陈颢"
+        "photographer": "Aung Htay Hlaing",
+        "image_count": 16,
+        "city": "Thanlyin",
+        "country": "缅甸",
+        "architect": "Blue Temple",
+        "year": "2021"
       },
       "strong_heat": false,
       "heat_labels": [
-        "建筑学院 首页第 1 位"
+        "ArchDaily中国 首页第 17 位"
       ],
       "is_project": true,
-      "btype": "教育",
-      "region": null,
-      "city": "",
-      "architect": "七月合作社",
-      "heat_score": 15.5,
-      "quality_score": 28.2,
-      "score": 43.7,
+      "btype": "宗教",
+      "region": "缅甸",
+      "city": "Thanlyin",
+      "architect": "Blue Temple",
+      "heat_score": 7.3,
+      "quality_score": 39.0,
+      "score": 46.3,
       "reasons": [
-        "热度 15.5：建筑学院 首页第 1 位→8.0；2 家媒体报道+7.5",
-        "质量 28.2：建成项目格式+18；站点权重0.65→5.2；类型「教育」+3；封面图+2"
+        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
+        "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；类型「宗教」+3；地域「缅甸」+3；封面图+2"
       ],
       "rank": 9
     },
     {
-      "source": "有方空间",
-      "weight": 0.8,
-      "lang": "zh",
-      "title": "历久而弥新：武汉宅院改造 / 古早设计",
-      "url": "https://www.archiposition.com/items/3c586754e6",
-      "cover": "https://image.archiposition.com/2026/12/81797386889.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "尊重既有建筑条件，减少不必要的拆改与浪费，以人的真实尺度做空间。",
-      "published_at": "2026-12-16T10:22:37+08:00",
-      "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-17T11:55:08+08:00",
-      "meta": {
-        "area": "425 m²"
-      },
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+      "url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
+      "summary": "shigeru ban builds an exhibition inside his own museum &nbsp; Sixteen years after the opening of the Centre Pompidou-Metz in France , Japanese architect Shigeru Ban returns to the building he designed with Jean de Gastines for a retrospective of his own work. Titled Shigeru Ban. Building a Better World, the exhibition runs from December 5th, 2026, through August 30th, 2027, and brings together mor",
+      "published_at": "2026-12-17T05:35:20+08:00",
+      "first_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-18T09:20:00+08:00",
+      "meta": {},
       "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "改造",
-      "region": "武汉",
+      "heat_labels": [
+        "Designboom 首页第 7 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": "法国",
       "city": "",
-      "architect": "古早设计",
-      "heat_score": 0.0,
-      "quality_score": 32.4,
-      "score": 32.4,
+      "architect": "",
+      "heat_score": 9.0,
+      "quality_score": 23.6,
+      "score": 32.6,
       "reasons": [
-        "热度 0.0：无信号",
-        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「武汉」+3；封面图+2"
+        "热度 9.0：Designboom 首页第 7 位→9.0",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；地域「法国」+3；封面图+2"
       ],
       "rank": 10
     }

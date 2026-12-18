@@ -2792,5 +2792,57 @@
  },
  "https://www.archiposition.com/items/3c586754e6": {
   "area": "425 m²"
- }
+ },
+ "https://www.gooood.cn/villa-les-quatre-vents-by-atelier-labri.htm": {
+  "area": "670 m²",
+  "year": "2025",
+  "photographer": "Alex Lesage"
+ },
+ "https://www.gooood.cn/louis-vuitton-visionary-journeys-hong-kong-by-oma-shohei-shigematsu.htm": {
+  "area": "1,200 m²",
+  "photographer": "Kris Provoost，图片由路易威登提供"
+ },
+ "https://www.gooood.cn/valley-neighbourhood-aranya-jinshanling-by-zscape.htm": {
+  "area": "41020 m²",
+  "photographer": "ChillShine丘文三映、The Wethos、周婷"
+ },
+ "https://www.gooood.cn/the-cliff-slit-baghdad-international-pavilion-by-beats-architects.htm": {
+  "year": "2024"
+ },
+ "https://www.archdaily.com/1019853/guesthouse-and-national-monument-de-nieuwe-context": {
+  "year": "2022",
+  "brands": [
+   "FLOS",
+   "GROHE",
+   "Claytec",
+   "Gutex",
+   "Sikkens"
+  ],
+  "image_count": 22
+ },
+ "https://www.archdaily.cn/zh/1190313/an-ge-huo-fu-zhuang-yuan-ma-jiu-gut-angerhof-horse-stables-adpa": {
+  "year": "2026",
+  "photographer": "Simon Burko",
+  "brands": [
+   "ABA Holz",
+   "Freisinger Fensterbau",
+   "KLH",
+   "Röwer & Rüb"
+  ],
+  "image_count": 50
+ },
+ "https://www.archdaily.cn/zh/1190386/de-blikvanger-nai-hou-gang-zhu-zhai-lou-bureau-fraai-plus-grosfeld-van-der-velde-architecten": {
+  "year": "2026",
+  "photographer": "Stijn Poelstra",
+  "brands": [
+   "Schüco",
+   "BBK"
+  ],
+  "image_count": 38
+ },
+ "https://www.archdaily.cn/zh/1190379/zhan-luan-chong-tu-di-qu-yong-zhu-zi-jian-zao-de-san-suo-zhen-suo-blue-temple": {
+  "year": "2021",
+  "image_count": 24
+ },
+ "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world": {}
 }
