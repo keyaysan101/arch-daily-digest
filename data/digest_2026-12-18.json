@@ -3,7 +3,7 @@
   "window_start": "2026-12-12",
   "window_end": "2026-12-18",
   "window_days": 7,
-  "generated_at": "2026-12-19T09:07:27+08:00",
+  "generated_at": "2026-12-19T11:06:45+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,7 +77,7 @@
     }
   ],
   "candidate_count": 329,
-  "new_stored": 54,
+  "new_stored": 0,
   "store_total": 3476,
   "after_dedupe": 203,
   "noise_count": 10,
@@ -148,15 +148,15 @@
       "summary": "景观  2.7公里环湖步道串起香蜜八景，重连城市记忆与湖岸生境 2026.12.17 收藏 分享",
       "published_at": "2026-12-17T14:10:08+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "year": "2026"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 1 名 · 阅读 2955 次"
+        "谷德 7 天最热 第 1 名 · 阅读 3038 次"
       ],
-      "views": 2955,
+      "views": 3038,
       "heat_rank": 1,
       "is_project": true,
       "btype": "教育",
@@ -167,7 +167,7 @@
       "quality_score": 33.4,
       "score": 78.4,
       "reasons": [
-        "热度 45.0：谷德 7 天最热 第 1 名 · 阅读 2955 次→45.0",
+        "热度 45.0：谷德 7 天最热 第 1 名 · 阅读 3038 次→45.0",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「广东」+3；封面图+2"
       ],
       "rank": 1
@@ -182,26 +182,26 @@
       "summary": "建筑  隐于箱根山林与温泉之间，尽享自然、文化与身心疗愈之美 2026.12.16 收藏 分享",
       "published_at": "2026-12-16T16:05:20+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "photographer": "Miyuki Kaneko / Nacása & Partners Inc."
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1636 次"
+        "谷德 7 天最热 第 7 名 · 阅读 1653 次"
       ],
-      "views": 1636,
+      "views": 1653,
       "heat_rank": 7,
       "is_project": true,
       "btype": "酒店",
       "region": "日本",
       "city": "",
       "architect": "The Luxury Collection",
-      "heat_score": 24.9,
+      "heat_score": 24.5,
       "quality_score": 33.4,
-      "score": 58.3,
+      "score": 57.9,
       "reasons": [
-        "热度 24.9：谷德 7 天最热 第 7 名 · 阅读 1636 次→24.9",
+        "热度 24.5：谷德 7 天最热 第 7 名 · 阅读 1653 次→24.5",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「日本」+3；封面图+2"
       ],
       "rank": 2
@@ -216,27 +216,27 @@
       "summary": "建筑  最大的设计，是尊重｜一寸光阴，一寸安然 2026.12.16 收藏 分享",
       "published_at": "2026-12-16T15:14:14+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "area": "278 m²",
         "photographer": "冷風"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1615 次"
+        "谷德 7 天最热 第 8 名 · 阅读 1637 次"
       ],
-      "views": 1615,
-      "heat_rank": 10,
+      "views": 1637,
+      "heat_rank": 8,
       "is_project": true,
       "btype": "酒店",
       "region": "山西",
       "city": "",
       "architect": "空山集",
-      "heat_score": 24.6,
+      "heat_score": 24.2,
       "quality_score": 33.4,
-      "score": 58.0,
+      "score": 57.6,
       "reasons": [
-        "热度 24.6：谷德 7 天最热 第 10 名 · 阅读 1615 次→24.6",
+        "热度 24.2：谷德 7 天最热 第 8 名 · 阅读 1637 次→24.2",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「山西」+3；封面图+2"
       ],
       "rank": 3
@@ -251,27 +251,27 @@
       "summary": "建筑  把室内空间让给街道 2026.12.16 收藏 分享",
       "published_at": "2026-12-16T12:13:04+08:00",
       "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "area": "3921.2 m²",
         "photographer": "CreatAR Images"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1593 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1608 次"
       ],
-      "views": 1593,
+      "views": 1608,
       "heat_rank": 11,
       "is_project": true,
       "btype": "景观",
       "region": "上海",
       "city": "",
       "architect": "VIA维亚景观",
-      "heat_score": 24.3,
+      "heat_score": 23.8,
       "quality_score": 33.4,
-      "score": 57.7,
+      "score": 57.2,
       "reasons": [
-        "热度 24.3：谷德 7 天最热 第 11 名 · 阅读 1593 次→24.3",
+        "热度 23.8：谷德 7 天最热 第 11 名 · 阅读 1608 次→23.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
       ],
       "rank": 4
@@ -286,7 +286,7 @@
       "summary": "December 18 © Pedro Pegenaute + 38 Museum , Renovation , Extension • València, Spain Architects: ERRE Area Area of this architecture project Area: 37674 ft² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Andreu World , Mediclinics , Porcelanosa Grupo , Color Kinetics , Comon , +2 TAU cerámica , VICENT",
       "published_at": "2026-12-18T23:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "photographer": "Pedro Pegenaute",
         "image_count": 38,
@@ -331,7 +331,7 @@
       "summary": "December 18 © Roland Halbe + 17 Train Station • Naples, Italy Architects: EMBT Architects Area Area of this architecture project Area: 10000 m² Year Completion year of this architecture project Year: 2025 Professionals: MC2 https://www.archdaily.com/1190098/centro-direzionale-metro-station-embt-architects Andreas Luco Read more »",
       "published_at": "2026-12-18T20:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "photographer": "Roland Halbe",
         "image_count": 17,
@@ -369,7 +369,7 @@
       "summary": "December 18 © Marcel IJzerman + 13 Research center , University , Sustainability • Leuven, Belgium Architects: Proof of the sum , SVR-ARCHITECTS Area Area of this architecture project Area: 30500 m² Year Completion year of this architecture project Year: 2023 https://www.archdaily.com/1190039/leuven-bioscience-centre-proof-of-the-sum-plus-svr-architects Pilar Caballero Read more »",
       "published_at": "2026-12-18T19:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "photographer": "Marcel IJzerman",
         "image_count": 13,
@@ -407,7 +407,7 @@
       "summary": "十二月 18 © ToLoLo studio + 20 • Otsu, 日本 建筑师: Atelier Nagara Architectural Design Office 面积 该建筑项目的领域 面积: 124 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190417/cheng-hu-zhi-wu-atelier-nagara-architectural-design-office Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-18T16:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "alt_url": "https://www.archdaily.com/1189896/house-in-kido-atelier-nagara-architectural-design-office",
       "bilingual": true,
       "meta": {
@@ -447,7 +447,7 @@
       "summary": "L-SHAPED Unfurled Timber Holiday House SET AMONG NATIVE TREES &nbsp; Positioned toward the rear center of a forested plot in Brasschaat, Belgium , the Unfurled Timber Holiday House by Polygoon Architectuur is a 50-sqm weekend retreat shared by two families. Sited among native coniferous and deciduous trees to preserve the existing canopy, the placement required removing only a single small tree. T",
       "published_at": "2026-12-18T15:15:15+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-19T11:06:40+08:00",
       "meta": {
         "area": "50 m²"
       },
