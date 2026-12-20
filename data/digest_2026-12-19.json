@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-19",
+  "window_start": "2026-12-13",
+  "window_end": "2026-12-19",
+  "window_days": 7,
+  "generated_at": "2026-12-20T08:39:36+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-18",
+      "newest": "2026-12-20",
+      "hit": 94,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-20",
+      "hit": 95,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-12",
+      "newest": "2026-12-20",
+      "hit": 52,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-12",
+      "newest": "2026-12-20",
+      "hit": 49,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 2,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-19",
+      "hit": 14,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 17,
+      "oldest": "2026-12-15",
+      "newest": "2026-12-18",
+      "hit": 21,
+      "stale_days": 1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 3,
+      "stale_days": 3,
+      "stale": false
+    }
+  ],
+  "candidate_count": 328,
+  "new_stored": 20,
+  "store_total": 3496,
+  "after_dedupe": 202,
+  "noise_count": 10,
+  "heat_signal_count": 102,
+  "heat_hit_count": 56,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn"
+    },
+    {
+      "title": "This week we launched our review of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026"
+    },
+    {
+      "title": "Dezeen Showroom's 10 most popular products of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026"
+    },
+    {
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom"
+    },
+    {
+      "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
+    },
+    {
+      "title": "Five products by Molo listed on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting"
+    },
+    {
+      "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview"
+    },
+    {
+      "title": "lydia xynogala traces the architecture and politics of healing in greece’s thermal baths",
+      "source": "Designboom",
+      "url": "https://www.designboom.com/architecture/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview"
+    },
+    {
+      "title": "“Living with Contrasts Is Something Very Meaningful:” Salwa and Selma Mikoü on Architecture and Craft in Louisiana Channel Interview",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1184803/living-with-contrasts-is-something-very-meaningful-salwa-and-selma-mikou-on-architecture-and-craft-in-louisiana-channel-interview"
+    },
+    {
+      "title": "Who is Kim Mupangilaï? Meet the designer Faye Toogood says will shape the next 20 years",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/14/kim-mupangilai-faye-toogood-20x20-interview-series"
+    }
+  ],
+  "items": [
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "An Open Archive / Studio Puglisi",
+      "url": "https://www.archdaily.com/1190299/an-open-archive-studio-puglisi",
+      "cover": "https://images.adsttc.com/media/images/6b21/1ee5/6815/5500/01df/f3b1/newsletter/ArchMemory_Domus_006_exW.jpg?1797332771",
+      "summary": "December 19 Videos © Barbara Bühler + 9 Interior Design , Museum & Exhibition Interiors • Basel, Switzerland Architects: Studio Puglisi Area Area of this architecture project Area: 60 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190299/an-open-archive-studio-puglisi Nina Vuga Read more »",
+      "published_at": "2026-12-19T23:00:00+08:00",
+      "first_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "photographer": "Barbara Bühler",
+        "image_count": 9,
+        "city": "Basel",
+        "country": "Switzerland",
+        "architect": "Studio Puglisi",
+        "area": "60 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 5 位"
+      ],
+      "is_project": true,
+      "btype": "文化",
+      "region": "瑞士",
+      "city": "Basel",
+      "architect": "Studio Puglisi",
+      "heat_score": 18.3,
+      "quality_score": 40.0,
+      "score": 58.3,
+      "reasons": [
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集9张+3；知名事务所+6；类型「文化」+3；地域「瑞士」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "大哥伦比亚公园 / DARP - De Arquitectura y Paisaje",
+      "url": "https://www.archdaily.cn/zh/1190211/da-ge-lun-bi-ya-gong-yuan-darp-de-arquitectura-y-paisaje",
+      "cover": "https://images.adsttc.com/media/images/638f/d3f6/4a44/6001/71ca/025b/newsletter/parque-gran-colombiano-darp-de-arquitectura-y-paisaje_8.jpg?1670370323",
+      "summary": "十二月 19 © Mauricio Carvajal + 22 • Villa Del Rosario, 哥伦比亚 建筑师: DARP - De Arquitectura y Paisaje 项目年份 该建筑项目的竣工年份 项目年份: 2022 https://www.archdaily.cn/zh/1190211/da-ge-lun-bi-ya-gong-yuan-darp-de-arquitectura-y-paisaje Pilar Caballero 阅读更多 »",
+      "published_at": "2026-12-19T08:00:00+08:00",
+      "first_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "alt_url": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Mauricio Carvajal",
+        "image_count": 22,
+        "city": "Villa Del Rosario",
+        "country": "哥伦比亚",
+        "architect": "DARP - De Arquitectura y Paisaje",
+        "year": "2022"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "哥伦比亚",
+      "city": "Villa Del Rosario",
+      "architect": "DARP - De Arquitectura y Paisaje",
+      "heat_score": 11.1,
+      "quality_score": 40.0,
+      "score": 51.1,
+      "reasons": [
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「哥伦比亚」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Villas Rosavento Th / TARA Arquitectura",
+      "url": "https://www.archdaily.cn/zh/1190207/villas-rosavento-th-tara-arquitectura",
+      "cover": "https://images.adsttc.com/media/images/6b1f/2842/1c13/4b00/01b8/a3e0/medium_jpg/Rosavento-_02.jpg?1797204077",
+      "summary": "十二月 18 © Jasson Rodriguez + 20 • San Benito, 墨西哥 建筑师: TARA Arquitectura 面积 该建筑项目的领域 面积: 564 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1190207/villas-rosavento-th-tara-arquitectura Valentina Díaz 阅读更多 »",
+      "published_at": "2026-12-19T04:00:00+08:00",
+      "first_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "alt_url": "https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Jasson Rodriguez",
+        "image_count": 20,
+        "city": "San Benito",
+        "country": "墨西哥",
+        "architect": "TARA Arquitectura",
+        "area": "564 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "墨西哥",
+      "city": "San Benito",
+      "architect": "TARA Arquitectura",
+      "heat_score": 10.2,
+      "quality_score": 40.0,
+      "score": 50.2,
+      "reasons": [
+        "热度 10.2：ArchDaily中国 首页第 10 位→6.2；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「住宅」+3；地域「墨西哥」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "滨水住宅 / The Ranch Mine",
+      "url": "https://www.archdaily.cn/zh/1190580/bin-shui-zhu-zhai-the-ranch-mine",
+      "cover": "https://images.adsttc.com/media/images/6b25/3f3f/3184/a500/0113/937d/newsletter/The_Ranch_Mine_-_Waterview_-_6.jpg?1797603232",
+      "summary": "十二月 18 © Dan Ryan Studio + 28 • Big Bear Lake, 美国 建筑师: The Ranch Mine 面积 该建筑项目的领域 面积: 7232 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Delta Millworks , Western Architectural Openings https://www.archdaily.cn/zh/1190580/bin-shui-zhu-zhai-the-ranch-mine Susanna Moreira 阅读更多 »",
+      "published_at": "2026-12-19T01:00:00+08:00",
+      "first_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "alt_url": "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Dan Ryan Studio",
+        "image_count": 28,
+        "city": "Big Bear Lake",
+        "country": "美国",
+        "architect": "The Ranch Mine",
+        "year": "2026",
+        "brands": [
+          "Delta Millworks",
+          "Western Architectural Openings"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "美国",
+      "city": "Big Bear Lake",
+      "architect": "The Ranch Mine",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；知名事务所+6；类型「住宅」+3；地域「美国」+3；封面图+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "KAI 水文化馆，哥本哈根 / 隈研吾建筑都市设计事务所",
+      "url": "https://www.gooood.cn/kai-water-culture-house-by-kengo-kuma-and-associates.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-kai-kkaa-papir-32-%E6%8B%B7%E8%B4%9D-472x303.jpg",
+      "summary": "建筑  在砖砌的“山谷”间游泳 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T10:55:45+08:00",
+      "first_seen": "2026-12-18T11:14:00+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "area": "5,700 m²",
+        "brands": [
+          "Petersen Tegl"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "哥本哈根",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「住宅」+3；地域「哥本哈根」+3；封面图+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "孟菲斯美术馆，美国 / Herzog & de Meuron",
+      "url": "https://www.gooood.cn/memphis-art-museum-by-herzog-de-meuron.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/mam516-261215-cover-472x303.jpg",
+      "summary": "建筑  从城市街区到密西西比河，穿过一座美术馆 2026.12.17 收藏 分享",
+      "published_at": "2026-12-17T08:49:37+08:00",
+      "first_seen": "2026-12-17T10:08:42+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "area": "8,509 m²",
+        "photographer": "Iwan Baan"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "文化",
+      "region": "美国",
+      "city": "",
+      "architect": "Herzog & de Meuron",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「文化」+3；地域「美国」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "「光能之石」彰滨离岸风电运维中心，中国台湾 / MVRDV",
+      "url": "https://www.gooood.cn/sun-rock-completed-by-mvrdv.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-xca-472x303.png",
+      "summary": "建筑  展现台湾能源转型的建筑宣言 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T10:19:38+08:00",
+      "first_seen": "2026-12-18T11:14:00+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "area": "12,900 m²",
+        "year": "2026",
+        "photographer": "Shephotoerd"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "中国台湾",
+      "city": "",
+      "architect": "MVRDV",
+      "heat_score": 0.0,
+      "quality_score": 36.4,
+      "score": 36.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 36.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；地域「中国台湾」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
+      "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/MVRDV-sun-rock-changhua-taiwan-designboom-700-500x400-22b08q85r346.jpg",
+      "summary": "a solar-covered Sun Rock completes in Taiwan &nbsp; MVRDV completes Sun Rock, a building wrapped almost entirely in solar panels for Taiwan &#8216;s government-owned power company, Taipower. Located at the Changhua Coastal Industrial Park along the island&#8217;s western coast, the newly completed architecture takes on the appearance of a giant, dark-scaled rock. Its asymmetrical silhouette is inf",
+      "published_at": "2026-12-18T01:45:30+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-18T11:14:00+08:00",
+      "meta": {
+        "area": "50 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": "景观",
+      "region": "Taiwan",
+      "city": "",
+      "architect": "the path of the sun in taiwan",
+      "heat_score": 9.5,
+      "quality_score": 23.6,
+      "score": 33.1,
+      "reasons": [
+        "热度 9.5：Designboom 首页第 6 位→9.5",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「景观」+3；地域「Taiwan」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "昆明巫家坝中央公园·航迹1922，飞行的记忆 / 见势设计",
+      "url": "https://www.archiposition.com/items/9cfa745385",
+      "cover": "https://image.archiposition.com/2026/12/81797557808.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "以金翅鸟为意象，主体建筑采用错落的羽翼式屋面，依托滨水场地展开。",
+      "published_at": "2026-12-18T10:01:50+08:00",
+      "first_seen": "2026-12-18T11:14:00+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "area": "8911 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "飞行的记忆",
+      "city": "",
+      "architect": "见势设计",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；地域「飞行的记忆」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "安徽绩溪徽派乡村建筑改造，生动长墙 / 青微舍工作室",
+      "url": "https://www.archiposition.com/items/d87c961210",
+      "cover": "https://image.archiposition.com/2026/12/71797556303.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "千年古村的五栋联排民宅改造，以长墙展示不断变化的立面表情。",
+      "published_at": "2026-12-18T09:33:51+08:00",
+      "first_seen": "2026-12-18T11:14:00+08:00",
+      "last_seen": "2026-12-20T08:39:26+08:00",
+      "meta": {
+        "area": "862 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "改造",
+      "region": "生动长墙",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「生动长墙」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
