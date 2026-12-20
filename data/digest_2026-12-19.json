@@ -3,7 +3,7 @@
   "window_start": "2026-12-13",
   "window_end": "2026-12-19",
   "window_days": 7,
-  "generated_at": "2026-12-20T08:39:36+08:00",
+  "generated_at": "2026-12-20T10:51:35+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 328,
-  "new_stored": 20,
-  "store_total": 3496,
+  "new_stored": 2,
+  "store_total": 3498,
   "after_dedupe": 202,
   "noise_count": 10,
   "heat_signal_count": 102,
-  "heat_hit_count": 56,
+  "heat_hit_count": 54,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
@@ -148,7 +148,7 @@
       "summary": "December 19 Videos © Barbara Bühler + 9 Interior Design , Museum & Exhibition Interiors • Basel, Switzerland Architects: Studio Puglisi Area Area of this architecture project Area: 60 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190299/an-open-archive-studio-puglisi Nina Vuga Read more »",
       "published_at": "2026-12-19T23:00:00+08:00",
       "first_seen": "2026-12-20T08:39:26+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "photographer": "Barbara Bühler",
         "image_count": 9,
@@ -160,18 +160,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 5 位"
+        "ArchDaily 首页第 6 位"
       ],
       "is_project": true,
       "btype": "文化",
       "region": "瑞士",
       "city": "Basel",
       "architect": "Studio Puglisi",
-      "heat_score": 18.3,
+      "heat_score": 17.4,
       "quality_score": 40.0,
-      "score": 58.3,
+      "score": 57.4,
       "reasons": [
-        "热度 18.3：ArchDaily 首页第 5 位→18.3",
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集9张+3；知名事务所+6；类型「文化」+3；地域「瑞士」+3；封面图+2；含面积数据+2"
       ],
       "rank": 1
@@ -186,7 +186,7 @@
       "summary": "十二月 19 © Mauricio Carvajal + 22 • Villa Del Rosario, 哥伦比亚 建筑师: DARP - De Arquitectura y Paisaje 项目年份 该建筑项目的竣工年份 项目年份: 2022 https://www.archdaily.cn/zh/1190211/da-ge-lun-bi-ya-gong-yuan-darp-de-arquitectura-y-paisaje Pilar Caballero 阅读更多 »",
       "published_at": "2026-12-19T08:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "alt_url": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
       "bilingual": true,
       "meta": {
@@ -199,18 +199,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 8 位"
+        "ArchDaily中国 首页第 9 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "哥伦比亚",
       "city": "Villa Del Rosario",
       "architect": "DARP - De Arquitectura y Paisaje",
-      "heat_score": 11.1,
+      "heat_score": 10.7,
       "quality_score": 40.0,
-      "score": 51.1,
+      "score": 50.7,
       "reasons": [
-        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "热度 10.7：ArchDaily中国 首页第 9 位→6.7；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「哥伦比亚」+3；封面图+2"
       ],
       "rank": 2
@@ -225,7 +225,7 @@
       "summary": "十二月 18 © Jasson Rodriguez + 20 • San Benito, 墨西哥 建筑师: TARA Arquitectura 面积 该建筑项目的领域 面积: 564 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1190207/villas-rosavento-th-tara-arquitectura Valentina Díaz 阅读更多 »",
       "published_at": "2026-12-19T04:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "alt_url": "https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura",
       "bilingual": true,
       "meta": {
@@ -239,18 +239,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 10 位"
+        "ArchDaily中国 首页第 11 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "墨西哥",
       "city": "San Benito",
       "architect": "TARA Arquitectura",
-      "heat_score": 10.2,
+      "heat_score": 9.8,
       "quality_score": 40.0,
-      "score": 50.2,
+      "score": 49.8,
       "reasons": [
-        "热度 10.2：ArchDaily中国 首页第 10 位→6.2；中英双版+4",
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「住宅」+3；地域「墨西哥」+3；封面图+2；含面积数据+2"
       ],
       "rank": 3
@@ -265,7 +265,7 @@
       "summary": "十二月 18 © Dan Ryan Studio + 28 • Big Bear Lake, 美国 建筑师: The Ranch Mine 面积 该建筑项目的领域 面积: 7232 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Delta Millworks , Western Architectural Openings https://www.archdaily.cn/zh/1190580/bin-shui-zhu-zhai-the-ranch-mine Susanna Moreira 阅读更多 »",
       "published_at": "2026-12-19T01:00:00+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "alt_url": "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine",
       "bilingual": true,
       "meta": {
@@ -282,18 +282,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
+        "ArchDaily中国 首页第 13 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "美国",
       "city": "Big Bear Lake",
       "architect": "The Ranch Mine",
-      "heat_score": 9.4,
+      "heat_score": 9.0,
       "quality_score": 40.0,
-      "score": 49.4,
+      "score": 49.0,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集28张+8；知名事务所+6；类型「住宅」+3；地域「美国」+3；封面图+2；含材料厂家+1"
       ],
       "rank": 4
@@ -308,7 +308,7 @@
       "summary": "建筑  在砖砌的“山谷”间游泳 2026.12.18 收藏 分享",
       "published_at": "2026-12-18T10:55:45+08:00",
       "first_seen": "2026-12-18T11:14:00+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "area": "5,700 m²",
         "brands": [
@@ -341,7 +341,7 @@
       "summary": "建筑  从城市街区到密西西比河，穿过一座美术馆 2026.12.17 收藏 分享",
       "published_at": "2026-12-17T08:49:37+08:00",
       "first_seen": "2026-12-17T10:08:42+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "area": "8,509 m²",
         "photographer": "Iwan Baan"
@@ -372,7 +372,7 @@
       "summary": "建筑  展现台湾能源转型的建筑宣言 2026.12.18 收藏 分享",
       "published_at": "2026-12-18T10:19:38+08:00",
       "first_seen": "2026-12-18T11:14:00+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "area": "12,900 m²",
         "year": "2026",
@@ -436,7 +436,7 @@
       "summary": "以金翅鸟为意象，主体建筑采用错落的羽翼式屋面，依托滨水场地展开。",
       "published_at": "2026-12-18T10:01:50+08:00",
       "first_seen": "2026-12-18T11:14:00+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "area": "8911 m²"
       },
@@ -466,7 +466,7 @@
       "summary": "千年古村的五栋联排民宅改造，以长墙展示不断变化的立面表情。",
       "published_at": "2026-12-18T09:33:51+08:00",
       "first_seen": "2026-12-18T11:14:00+08:00",
-      "last_seen": "2026-12-20T08:39:26+08:00",
+      "last_seen": "2026-12-20T10:51:31+08:00",
       "meta": {
         "area": "862 m²"
       },
