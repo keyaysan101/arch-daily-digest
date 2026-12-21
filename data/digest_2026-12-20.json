@@ -3,7 +3,7 @@
   "window_start": "2026-12-14",
   "window_end": "2026-12-20",
   "window_days": 7,
-  "generated_at": "2026-12-21T09:02:29+08:00",
+  "generated_at": "2026-12-21T11:08:38+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -29,7 +29,7 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-13",
+      "oldest": "2026-12-14",
       "newest": "2026-12-21",
       "hit": 51,
       "stale_days": -1,
@@ -58,11 +58,11 @@
     {
       "source": "有方空间",
       "ok": true,
-      "total": 17,
+      "total": 18,
       "oldest": "2026-12-15",
-      "newest": "2026-12-18",
+      "newest": "2026-12-21",
       "hit": 21,
-      "stale_days": 2,
+      "stale_days": -1,
       "stale": false
     },
     {
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 328,
-  "new_stored": 14,
-  "store_total": 3512,
+  "new_stored": 4,
+  "store_total": 3516,
   "after_dedupe": 198,
   "noise_count": 10,
   "heat_signal_count": 102,
-  "heat_hit_count": 53,
+  "heat_hit_count": 52,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
@@ -148,24 +148,24 @@
       "summary": "景观  厦门金沙书院打样墙的临时性再利用 2026.12.17 收藏 分享",
       "published_at": "2026-12-17T11:08:36+08:00",
       "first_seen": "2026-12-17T11:55:08+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1582 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1666 次"
       ],
-      "views": 1582,
+      "views": 1666,
       "heat_rank": 10,
       "is_project": true,
       "btype": "教育",
       "region": "厦门",
       "city": "",
       "architect": "",
-      "heat_score": 20.7,
+      "heat_score": 20.9,
       "quality_score": 33.4,
-      "score": 54.1,
+      "score": 54.3,
       "reasons": [
-        "热度 20.7：谷德 7 天最热 第 10 名 · 阅读 1582 次→20.7",
+        "热度 20.9：谷德 7 天最热 第 10 名 · 阅读 1666 次→20.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「厦门」+3；封面图+2"
       ],
       "rank": 1
@@ -180,7 +180,7 @@
       "summary": "建筑  在九年居住中逐步改造的联排住宅 2026.12.15 收藏 分享",
       "published_at": "2026-12-15T12:36:00+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "area": "78 m²",
         "year": "2025",
@@ -188,20 +188,20 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1460 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1485 次"
       ],
-      "views": 1460,
-      "heat_rank": 11,
+      "views": 1485,
+      "heat_rank": 12,
       "is_project": true,
       "btype": "住宅",
       "region": "印度",
       "city": "",
       "architect": "Dhanie & Sal",
-      "heat_score": 19.1,
+      "heat_score": 18.6,
       "quality_score": 33.4,
-      "score": 52.5,
+      "score": 52.0,
       "reasons": [
-        "热度 19.1：谷德 7 天最热 第 11 名 · 阅读 1460 次→19.1",
+        "热度 18.6：谷德 7 天最热 第 12 名 · 阅读 1485 次→18.6",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「印度」+3；封面图+2"
       ],
       "rank": 2
@@ -216,7 +216,7 @@
       "summary": "December 20 © Lars Gruber + 20 Offices , Office buildings • Frankfurt am Main, Germany Architects: Architektenkontor Faller + Krück works GmbH Area Area of this architecture project Area: 28800 m² Year Completion year of this architecture project Year: 2024 https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh Nina Vuga Read more »",
       "published_at": "2026-12-20T23:00:00+08:00",
       "first_seen": "2026-12-21T09:02:22+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "photographer": "Lars Gruber",
         "image_count": 20,
@@ -228,18 +228,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 4 位"
+        "ArchDaily 首页第 5 位"
       ],
       "is_project": true,
       "btype": "办公",
       "region": "德国",
       "city": "Frankfurt am Main",
       "architect": "Architektenkontor Faller + Krück works GmbH",
-      "heat_score": 19.2,
+      "heat_score": 18.3,
       "quality_score": 40.0,
-      "score": 59.2,
+      "score": 58.3,
       "reasons": [
-        "热度 19.2：ArchDaily 首页第 4 位→19.2",
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「办公」+3；地域「德国」+3；封面图+2；含面积数据+2"
       ],
       "rank": 3
@@ -247,19 +247,21 @@
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "en",
-      "title": "AUGUST Bakery & Espresso Bar / anna podroužková architekti",
-      "url": "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti",
+      "lang": "zh",
+      "title": "AUGUST 面包店与浓缩咖啡吧 / anna podroužková architekti",
+      "url": "https://www.archdaily.cn/zh/1190391/august-mian-bao-dian-yu-nong-suo-ka-pei-ba-anna-podrouzkova-architekti",
       "cover": "https://images.adsttc.com/media/images/6b21/30c1/6815/5500/01df/f3df/newsletter/05_anna_august__simonahorakova.jpg?1797337345",
-      "summary": "December 20 © Simona Horáková + 25 Interior Design , Coffee Shop Interiors • Praha 1, Czechia Architects: anna podroužková architekti Area Area of this architecture project Area: 60 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Mutina , &Tadition , HAY , Oexton , Pholc , +1 Vitra -1 https://www.ar",
+      "summary": "十二月 20 © Simona Horáková + 25 • Praha 1, 捷克 建筑师: anna podroužková architekti 面积 该建筑项目的领域 面积: 60 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Mutina , &Tadition , HAY , Oexton , Pholc , +1 Vitra -1 https://www.archdaily.cn/zh/1190391/august-mian-bao-dian-yu-nong-suo-ka-pei-ba-anna-podrouzkova-architekti Nina Vuga 阅读更多 »",
       "published_at": "2026-12-20T19:00:00+08:00",
       "first_seen": "2026-12-21T09:02:22+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
+      "alt_url": "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti",
+      "bilingual": true,
       "meta": {
         "photographer": "Simona Horáková",
         "image_count": 25,
         "city": "Praha 1",
-        "country": "Czechia",
+        "country": "捷克",
         "architect": "anna podroužková architekti",
         "area": "60 m²",
         "year": "2026",
@@ -274,19 +276,19 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 12 位"
+        "ArchDaily中国 首页第 7 位"
       ],
       "is_project": true,
-      "btype": "商业",
-      "region": "Czechia",
+      "btype": null,
+      "region": "捷克",
       "city": "Praha 1",
       "architect": "anna podroužková architekti",
-      "heat_score": 11.9,
+      "heat_score": 11.5,
       "quality_score": 40.0,
-      "score": 51.9,
+      "score": 51.5,
       "reasons": [
-        "热度 11.9：ArchDaily 首页第 12 位→11.9",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「商业」+3；地域「Czechia」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；地域「捷克」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
@@ -300,7 +302,7 @@
       "summary": "十二月 20 © Rigel Group + 18 • Muscat, 阿曼 建筑师: Studio Hilal Zarzour 面积 该建筑项目的领域 面积: 1000 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Kohler , Flos , Haecker Kitcehn , Lualdi , Moooi , +3 SILVELOX , Technal , preciosa -3 https://www.archdaily.cn/zh/1190557/alkhalili-hun-ning-tu-zhu-zhai-studio-hilal-zarzour Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-20T10:00:00+08:00",
       "first_seen": "2026-12-20T10:51:31+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "alt_url": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
       "bilingual": true,
       "meta": {
@@ -322,18 +324,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 7 位"
+        "ArchDaily中国 首页第 8 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "阿曼",
       "city": "Muscat",
       "architect": "Studio Hilal Zarzour",
-      "heat_score": 11.5,
+      "heat_score": 11.1,
       "quality_score": 40.0,
-      "score": 51.5,
+      "score": 51.1,
       "reasons": [
-        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；类型「住宅」+3；地域「阿曼」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
@@ -348,7 +350,7 @@
       "summary": "十二月 19 © Bilel khemakhem + 22 • Tunis, 突尼斯 建筑师: ARK-architecture 面积 该建筑项目的领域 面积: 4300 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: SOVEP , Saint Gobain Glass , TPR https://www.archdaily.cn/zh/1190583/whiteleaf-ban-gong-shi-ark-architecture Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-20T06:00:00+08:00",
       "first_seen": "2026-12-20T08:39:26+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "alt_url": "https://www.archdaily.com/1190570/whiteleaf-office-ark-architecture",
       "bilingual": true,
       "meta": {
@@ -367,18 +369,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 8 位"
+        "ArchDaily中国 首页第 9 位"
       ],
       "is_project": true,
       "btype": "办公",
       "region": "突尼斯",
       "city": "Tunis",
       "architect": "ARK-architecture",
-      "heat_score": 11.1,
+      "heat_score": 10.7,
       "quality_score": 40.0,
-      "score": 51.1,
+      "score": 50.7,
       "reasons": [
-        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "热度 10.7：ArchDaily中国 首页第 9 位→6.7；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「办公」+3；地域「突尼斯」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
@@ -393,7 +395,7 @@
       "summary": "建筑  旋转二十度的墙让59.2m²的公寓既是家也是舞台 2026.12.19 收藏 分享",
       "published_at": "2026-12-19T09:00:14+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "area": "67 m²",
         "year": "2024",
@@ -430,7 +432,7 @@
       "summary": "在融入周边环境的同时，展现自身鲜明的存在感。",
       "published_at": "2026-12-17T16:33:21+08:00",
       "first_seen": "2026-12-18T09:20:00+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "area": "498.06 m²",
         "year": "2025"
@@ -461,7 +463,7 @@
       "summary": "社会交往发生的场所，让公共生活以建筑形式呈现的共享空间。",
       "published_at": "2026-12-15T10:47:55+08:00",
       "first_seen": "2026-12-15T23:58:32+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "area": "11,632 m²"
       },
@@ -491,7 +493,7 @@
       "summary": "House Tropicália REFERENCES BRAZILIAN MODERNISM &nbsp; Architecture studio CAN has remodeled a detached 210-sqm family home in Catford, London , into House Tropicália. Designed for Fabiane and Robin Lee-Perrella and their two sons, the project draws on Lina Bo Bardi’s SESC Pompéia, Roberto Burle Marx’s landscapes, Moroccan riads, David Hockney paintings, and the late-1960s Tropicália movement. Ret",
       "published_at": "2026-12-19T16:45:15+08:00",
       "first_seen": "2026-12-20T08:39:26+08:00",
-      "last_seen": "2026-12-21T09:02:22+08:00",
+      "last_seen": "2026-12-21T11:08:35+08:00",
       "meta": {
         "area": "210 m²"
       },
