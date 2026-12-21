@@ -2936,5 +2936,70 @@
  },
  "https://www.archiposition.com/items/d87c961210": {
   "area": "862 m²"
+ },
+ "https://www.gooood.cn/arch-and-bench-reimagining-mock-up-walls.htm": {},
+ "https://www.gooood.cn/ds-residence-by-dhanie-sal.htm": {
+  "area": "78 m²",
+  "year": "2025",
+  "photographer": "Ernest Theofilus"
+ },
+ "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh": {
+  "year": "2024",
+  "image_count": 28
+ },
+ "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti": {
+  "year": "2026",
+  "brands": [
+   "Mutina",
+   "&Tadition",
+   "HAY",
+   "Oexton",
+   "Pholc",
+   "Vitra"
+  ],
+  "image_count": 32
+ },
+ "https://www.archdaily.cn/zh/1190557/alkhalili-hun-ning-tu-zhu-zhai-studio-hilal-zarzour": {
+  "year": "2026",
+  "photographer": "Rigel Group",
+  "brands": [
+   "Kohler",
+   "Flos",
+   "Haecker Kitcehn",
+   "Lualdi",
+   "Moooi",
+   "SILVELOX"
+  ],
+  "image_count": 26
+ },
+ "https://www.archdaily.cn/zh/1190583/whiteleaf-ban-gong-shi-ark-architecture": {
+  "year": "2025",
+  "photographer": "Bilel khemakhem",
+  "brands": [
+   "SOVEP",
+   "Saint Gobain Glass",
+   "TPR"
+  ],
+  "image_count": 30
+ },
+ "https://www.gooood.cn/apartment-ndrx.htm": {
+  "area": "67 m²",
+  "year": "2024",
+  "photographer": "Grigory Sokolinsky",
+  "brands": [
+   "Cassina",
+   "Flos",
+   "VitrA"
+  ]
+ },
+ "https://www.archiposition.com/items/3af7790976": {
+  "area": "498.06 m²",
+  "year": "2025"
+ },
+ "https://www.archiposition.com/items/1bbeb90bc5": {
+  "area": "11,632 m²"
+ },
+ "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia": {
+  "area": "210 m²"
  }
 }
