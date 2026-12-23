@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-21",
-  "window_start": "2026-12-15",
-  "window_end": "2026-12-21",
+  "date": "2026-12-22",
+  "window_start": "2026-12-16",
+  "window_end": "2026-12-22",
   "window_days": 7,
-  "generated_at": "2026-12-22T12:52:30+08:00",
+  "generated_at": "2026-12-23T10:04:00+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-19",
-      "newest": "2026-12-22",
-      "hit": 98,
+      "oldest": "2026-11-20",
+      "newest": "2026-12-23",
+      "hit": 99,
       "stale_days": -1,
       "stale": false
     },
@@ -19,8 +19,8 @@
       "source": "ArchDaily中国",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-18",
-      "newest": "2026-12-22",
+      "oldest": "2026-11-19",
+      "newest": "2026-12-23",
       "hit": 98,
       "stale_days": -1,
       "stale": false
@@ -29,8 +29,8 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-15",
-      "newest": "2026-12-22",
+      "oldest": "2026-12-16",
+      "newest": "2026-12-23",
       "hit": 54,
       "stale_days": -1,
       "stale": false
@@ -40,8 +40,8 @@
       "ok": true,
       "total": 50,
       "oldest": "2026-12-15",
-      "newest": "2026-12-22",
-      "hit": 50,
+      "newest": "2026-12-23",
+      "hit": 48,
       "stale_days": -1,
       "stale": false
     },
@@ -49,10 +49,10 @@
       "source": "Designboom",
       "ok": true,
       "total": 3,
-      "oldest": "2026-12-19",
+      "oldest": "2026-12-21",
       "newest": "2026-12-22",
       "hit": 13,
-      "stale_days": -1,
+      "stale_days": 0,
       "stale": false
     },
     {
@@ -61,8 +61,8 @@
       "total": 16,
       "oldest": "2026-12-17",
       "newest": "2026-12-22",
-      "hit": 23,
-      "stale_days": -1,
+      "hit": 22,
+      "stale_days": 0,
       "stale": false
     },
     {
@@ -71,21 +71,31 @@
       "total": 10,
       "oldest": "2026-11-17",
       "newest": "2026-12-16",
-      "hit": 2,
-      "stale_days": 5,
+      "hit": 1,
+      "stale_days": 6,
       "stale": false
     }
   ],
-  "candidate_count": 338,
-  "new_stored": 3,
-  "store_total": 3584,
-  "after_dedupe": 204,
+  "candidate_count": 335,
+  "new_stored": 53,
+  "store_total": 3637,
+  "after_dedupe": 203,
   "noise_count": 8,
-  "heat_signal_count": 100,
-  "heat_hit_count": 50,
+  "heat_signal_count": 101,
+  "heat_hit_count": 52,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    },
     {
       "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
       "source": "Dezeen",
@@ -115,16 +125,6 @@
       "title": "Five products by Molo listed on Dezeen Showroom",
       "source": "Dezeen",
       "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting"
-    },
-    {
-      "title": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/15/no-end-in-sight-for-iphone-apple-ceo-dezeen-exclusive-interview"
-    },
-    {
-      "title": "lydia xynogala traces the architecture and politics of healing in greece’s thermal baths",
-      "source": "Designboom",
-      "url": "https://www.designboom.com/architecture/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview"
     }
   ],
   "items": [
@@ -132,35 +132,35 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "景德镇观音阁窑址展示馆 / 中国建筑设计研究院有限公司",
-      "url": "https://www.gooood.cn/guanyinge-kiln-site-exhibition-hall-in-jingdezhen-by-cadg.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/19-472x303.png",
-      "summary": "建筑  自然相融 文脉传续 生活共生 2026.12.18 收藏 分享",
-      "published_at": "2026-12-18T17:17:25+08:00",
+      "title": "Bein Coffee，杭州 / 无声游形设计",
+      "url": "https://www.gooood.cn/bein-coffee-by-silentform-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/cover-bein-coffee-silentform-472x303.jpg",
+      "summary": "建筑  在旧仓库里多停留一会儿 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T16:31:21+08:00",
       "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
       "meta": {
-        "area": "1,597 m²",
-        "year": "2025",
-        "photographer": "张钦泉、吕朝欹"
+        "area": "276 m²",
+        "year": "2026",
+        "photographer": "Lihao"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1998 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1500 次"
       ],
-      "views": 1998,
-      "heat_rank": 6,
+      "views": 1500,
+      "heat_rank": 9,
       "is_project": true,
-      "btype": "展览",
-      "region": "中国",
+      "btype": "工业",
+      "region": "杭州",
       "city": "",
       "architect": "",
-      "heat_score": 22.6,
+      "heat_score": 16.2,
       "quality_score": 33.4,
-      "score": 56.0,
+      "score": 49.6,
       "reasons": [
-        "热度 22.6：谷德 7 天最热 第 6 名 · 阅读 1998 次→22.6",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「展览」+3；地域「中国」+3；封面图+2"
+        "热度 16.2：谷德 7 天最热 第 9 名 · 阅读 1500 次→16.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「工业」+3；地域「杭州」+3；封面图+2"
       ],
       "rank": 1
     },
@@ -168,69 +168,63 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "OFFICE真相专辑 NO.68 - 慢珊瑚设计",
-      "url": "https://www.gooood.cn/office-fact-slow-coral-design.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/%E6%85%A2%E7%8F%8A%E7%91%9A%E5%B0%81%E9%9D%A2-472x303.png",
-      "summary": "专辑  和一个地方一起生长 2026.12.16 收藏 分享",
-      "published_at": "2026-12-16T09:56:33+08:00",
-      "first_seen": "2026-12-16T17:44:58+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
+      "title": "临沂奥体中心，山东 / 中国建筑西南设计研究院有限公司",
+      "url": "https://www.gooood.cn/linyi-olympic-sports-center-by-cswadi.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-nr7-472x303.png",
+      "summary": "建筑  蒙山沂水，盛世海棠 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T09:02:05+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1548 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1499 次"
       ],
-      "views": 1548,
-      "heat_rank": 11,
-      "is_project": false,
-      "btype": "办公",
-      "region": null,
+      "views": 1499,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "体育",
+      "region": "山东",
       "city": "",
       "architect": "",
-      "heat_score": 17.5,
-      "quality_score": 15.4,
-      "score": 32.9,
+      "heat_score": 16.2,
+      "quality_score": 33.4,
+      "score": 49.6,
       "reasons": [
-        "热度 17.5：谷德 7 天最热 第 11 名 · 阅读 1548 次→17.5",
-        "质量 15.4：站点权重0.92→7.4；类型「办公」+3；封面图+2"
+        "热度 16.2：谷德 7 天最热 第 10 名 · 阅读 1499 次→16.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「体育」+3；地域「山东」+3；封面图+2"
       ],
       "rank": 2
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "en",
-      "title": "Awai no Ya House / Nobuyasu Hattori + Shota Koga",
-      "url": "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga",
-      "cover": "https://images.adsttc.com/media/images/6b22/6ebe/992e/6101/899e/a170/newsletter/awai-no-ya-nobuyasu-hattori-plus-shota-koga_2.jpg?1797418703",
-      "summary": "December 21 © Benjamin Hosking + 31 Houses • Mitake, Japan Architects: Nobuyasu Hattori + Shota Koga Area Area of this architecture project Area: 86 m² Year Completion year of this architecture project Year: 2025 Professionals: SHUNYA TAKAHASHI TECTONIC STUDIO , UEMURA KOUKEN Co., Ltd. , Shota Koga https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga Pilar Caballero ",
-      "published_at": "2026-12-21T20:00:00+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
-      "meta": {
-        "photographer": "Benjamin Hosking",
-        "image_count": 31,
-        "city": "Mitake",
-        "country": "Japan",
-        "architect": "Nobuyasu Hattori + Shota Koga",
-        "area": "86 m²",
-        "year": "2025"
-      },
-      "strong_heat": false,
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "未央桥下空间更新改造，西安 / 耕井伫建筑工作室（西建大）& 土上工作室（北建大）",
+      "url": "https://www.gooood.cn/renewal-and-renovation-of-space-under-weiyang-overpass-by-archstay-architects-and-onearthstudio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/weiyang-xa-cover-472x303.jpg",
+      "summary": "景观  让广场舞和篮球在桥下各得其所 2026.12.17 收藏 分享",
+      "published_at": "2026-12-17T11:48:22+08:00",
+      "first_seen": "2026-12-17T11:55:08+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
+      "meta": {},
+      "strong_heat": true,
       "heat_labels": [
-        "ArchDaily 首页第 10 位"
+        "谷德 7 天最热 第 12 名 · 阅读 1485 次"
       ],
+      "views": 1485,
+      "heat_rank": 12,
       "is_project": true,
-      "btype": "住宅",
-      "region": "日本",
-      "city": "Mitake",
-      "architect": "Nobuyasu Hattori + Shota Koga",
-      "heat_score": 13.8,
-      "quality_score": 40.0,
-      "score": 53.8,
+      "btype": "景观",
+      "region": "西安",
+      "city": "",
+      "architect": "",
+      "heat_score": 16.0,
+      "quality_score": 33.4,
+      "score": 49.4,
       "reasons": [
-        "热度 13.8：ArchDaily 首页第 10 位→13.8",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集31张+8；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2"
+        "热度 16.0：谷德 7 天最热 第 12 名 · 阅读 1485 次→16.0",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「西安」+3；封面图+2"
       ],
       "rank": 3
     },
@@ -238,77 +232,79 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Kennedy School Complex in Lyon, France / Tectoniques",
-      "url": "https://www.archdaily.com/1190440/kennedy-school-complex-in-lyon-france-tectoniques",
-      "cover": "https://images.adsttc.com/media/images/6b23/db0e/3da7/2700/0111/114e/newsletter/06-TECTONIQUES_KENNEDY__MVerret_0726-libre_de_droits.jpg?1797511975",
-      "summary": "December 21 © Maxime Verret + 21 Educational Architecture , Schools • Lyon, France Architects: Tectoniques Area Area of this architecture project Area: 4300 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190440/kennedy-school-complex-in-lyon-france-tectoniques Nina Vuga Read more »",
-      "published_at": "2026-12-21T19:00:00+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
+      "title": "CCI Offices / Taller MRD + Oioioi",
+      "url": "https://www.archdaily.com/998830/cci-offices-taller-mrd-plus-oioioi",
+      "cover": "https://images.adsttc.com/media/images/6427/047a/ac33/8a4f/cdc3/7981/newsletter/oficinas-cci-taller-mrd-plus-oioioi_6.jpg?1680278686",
+      "summary": "December 22 © Camila Cossio + 14 Industrial Architecture , Offices • Lopez Mateos City , Mexico Architects: Oioioi , Taller MRD Area Area of this architecture project Area: 3380 ft² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Novaceramic , Canto , Yave https://www.archdaily.com/998830/cci-offices-t",
+      "published_at": "2026-12-22T23:00:00+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
       "meta": {
-        "photographer": "Maxime Verret",
-        "image_count": 21,
-        "city": "Lyon",
-        "country": "France",
-        "architect": "Tectoniques",
-        "area": "4300 m²",
-        "year": "2026"
+        "photographer": "Camila Cossio",
+        "image_count": 14,
+        "city": "Lopez Mateos City",
+        "country": "Mexico",
+        "architect": "Oioioi , Taller MRD",
+        "year": "2023",
+        "brands": [
+          "Novaceramic",
+          "Canto",
+          "Yave"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 13 位"
+        "ArchDaily 首页第 6 位"
       ],
       "is_project": true,
-      "btype": "教育",
-      "region": "法国",
-      "city": "Lyon",
-      "architect": "Tectoniques",
-      "heat_score": 11.0,
+      "btype": "办公",
+      "region": "墨西哥",
+      "city": "Lopez Mateos City",
+      "architect": "Oioioi , Taller MRD",
+      "heat_score": 17.4,
       "quality_score": 40.0,
-      "score": 51.0,
+      "score": 57.4,
       "reasons": [
-        "热度 11.0：ArchDaily 首页第 13 位→11.0",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；类型「教育」+3；地域「法国」+3；封面图+2；含面积数据+2"
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；类型「办公」+3；地域「墨西哥」+3；封面图+2；含材料厂家+1"
       ],
       "rank": 4
     },
     {
       "source": "ArchDaily",
       "weight": 1.0,
-      "lang": "zh",
-      "title": "液态光之屋 / Craft Narrative",
-      "url": "https://www.archdaily.cn/zh/1190414/ye-tai-guang-zhi-wu-craft-narrative",
-      "cover": "https://images.adsttc.com/media/images/6b1b/363e/1c72/c908/40da/b4ed/newsletter/house-of-liquid-light-craft-narrative_7.jpg?1796945489",
-      "summary": "十二月 21 © Studio f/8 + 31 • Pune, 印度 建筑师: Craft Narrative 面积 该建筑项目的领域 面积: 275 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190414/ye-tai-guang-zhi-wu-craft-narrative Pilar Caballero 阅读更多 »",
-      "published_at": "2026-12-21T16:00:00+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
-      "alt_url": "https://www.archdaily.com/1190138/house-of-liquid-light-craft-narrative",
-      "bilingual": true,
+      "lang": "en",
+      "title": "Bather’s Cabin / Built Works",
+      "url": "https://www.archdaily.com/1190017/bathers-cabin-built-works",
+      "cover": "https://images.adsttc.com/media/images/6b19/2e07/1c13/4b00/01b8/8c55/newsletter/BATHERS_TEASERS-5_WG.jpg?1796812447",
+      "summary": "December 22 © Connor Duffy Photography + 22 Hospitality Architecture , Cabins & Lodges • Catsfield, United Kingdom Architects: Built Works Area Area of this architecture project Area: 40 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190017/bathers-cabin-built-works Nina Vuga Read more »",
+      "published_at": "2026-12-22T19:00:00+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
       "meta": {
-        "photographer": "Studio f/8",
-        "image_count": 31,
-        "city": "Pune",
-        "country": "印度",
-        "architect": "Craft Narrative",
-        "area": "275 m²",
-        "year": "2025"
+        "photographer": "Connor Duffy Photography",
+        "image_count": 22,
+        "city": "Catsfield",
+        "country": "United",
+        "architect": "Built Works",
+        "area": "40 m²",
+        "year": "2026"
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 15 位"
+        "ArchDaily 首页第 14 位"
       ],
       "is_project": true,
-      "btype": null,
-      "region": "印度",
-      "city": "Pune",
-      "architect": "Craft Narrative",
-      "heat_score": 8.2,
+      "btype": "住宅",
+      "region": "United",
+      "city": "Catsfield",
+      "architect": "Built Works",
+      "heat_score": 10.1,
       "quality_score": 40.0,
-      "score": 48.2,
+      "score": 50.1,
       "reasons": [
-        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集31张+8；地域「印度」+3；封面图+2；含面积数据+2"
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「United」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
     },
@@ -316,112 +312,115 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "zh",
-      "title": "Chillmore 武汉天地店 / Think in Architects",
-      "url": "https://www.archdaily.cn/zh/1190535/chillmore-wu-yi-tian-di-dian-think-in-architects",
-      "cover": "https://images.adsttc.com/media/images/6b24/d446/3184/a500/0113/90b7/medium_jpg/Daytime_Exterior_02_Xianspace.jpg?1797576388",
-      "summary": "十二月 21 © Xianspace + 24 • Wu Han Shi, 中国 建筑师: Think in Architects 面积 该建筑项目的领域 面积: 45 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: BFOM Resin Panel , studio recap https://www.archdaily.cn/zh/1190535/chillmore-wu-yi-tian-di-dian-think-in-architects Xiaoyin Kuang 阅读更多 »",
-      "published_at": "2026-12-21T13:00:00+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
-      "alt_url": "https://www.archdaily.com/1190533/chillmore-wuhan-tiandi-store-think-in-architects",
+      "title": "大城 Baat 精品酒店与 Tarn 餐厅 / BodinChapa Architects",
+      "url": "https://www.archdaily.cn/zh/1190642/da-cheng-baat-jing-pin-jiu-dian-yu-tarn-can-ting-bodinchapa-architects",
+      "cover": "https://images.adsttc.com/media/images/6b29/37ef/3184/a500/0113/97f6/newsletter/B05_Witsawarut_Kekina.jpg?1797863436",
+      "summary": "十二月 22 © Witsawarut Kekina + 29 • Phra Nakhon Si Ayutthaya, 泰国 建筑师: BodinChapa Architects 面积 该建筑项目的领域 面积: 1076 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 厂家 该项目中使用产品的品牌 厂家: TOA https://www.archdaily.cn/zh/1190642/da-cheng-baat-jing-pin-jiu-dian-yu-tarn-can-ting-bodinchapa-architects Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-22T16:00:00+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
+      "alt_url": "https://www.archdaily.com/1190641/baat-boutique-hotel-and-tarn-restaurant-ayutthaya-bodinchapa-architects",
       "bilingual": true,
       "meta": {
-        "photographer": "Xianspace",
-        "image_count": 24,
-        "city": "Wu Han Shi",
-        "country": "中国",
-        "architect": "Think in Architects",
-        "area": "45 m²",
-        "year": "2026",
+        "photographer": "Witsawarut Kekina",
+        "image_count": 29,
+        "city": "Phra Nakhon Si Ayutthaya",
+        "country": "泰国",
+        "architect": "BodinChapa Architects",
+        "area": "1076 m²",
+        "year": "2024",
         "brands": [
-          "BFOM Resin Panel",
-          "studio recap"
+          "TOA"
         ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 17 位"
+        "ArchDaily中国 首页第 14 位"
       ],
       "is_project": true,
-      "btype": null,
-      "region": "中国",
-      "city": "Wu Han Shi",
-      "architect": "Think in Architects",
-      "heat_score": 7.3,
+      "btype": "酒店",
+      "region": "泰国",
+      "city": "Phra Nakhon Si Ayutthaya",
+      "architect": "BodinChapa Architects",
+      "heat_score": 8.6,
       "quality_score": 40.0,
-      "score": 47.3,
+      "score": 48.6,
       "reasons": [
-        "热度 7.3：ArchDaily中国 首页第 17 位→3.3；中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集24张+8；地域「中国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 8.6：ArchDaily中国 首页第 14 位→4.6；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「酒店」+3；地域「泰国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
+      "source": "ArchDaily",
+      "weight": 1.0,
       "lang": "zh",
-      "title": "马格迪·雅各布全球心脏中心，埃及 / Foster + Partners",
-      "url": "https://www.gooood.cn/magdi-yacoub-global-heart-centre-by-foster-and-partners.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/mygc26-cover-472x303.jpg",
-      "summary": "建筑  金字塔映衬下的医疗与康复绿洲 2026.12.21 收藏 分享",
-      "published_at": "2026-12-21T15:14:37+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
+      "title": "Aamrah 住宅 / N&RD",
+      "url": "https://www.archdaily.cn/zh/1190588/aamrah-zhu-zhai-n-and-rd",
+      "cover": "https://images.adsttc.com/media/images/6b18/4f28/1c13/4b00/01b8/89b3/newsletter/1._Turtle_Arts_Photography____2_.jpg?1796755272",
+      "summary": "十二月 22 © Turtle Arts Photography + 23 • Edamuttam, 印度 建筑师: N&RD 面积 该建筑项目的领域 面积: 3500 ft² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Jaquar , Saint Gobain Glass https://www.archdaily.cn/zh/1190588/aamrah-zhu-zhai-n-and-rd Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-22T15:00:00+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
+      "alt_url": "https://www.archdaily.com/1189984/aamrah-house-n-and-rd",
+      "bilingual": true,
       "meta": {
-        "city": "雅各布全球心脏中心",
-        "country": "埃及",
-        "area": "74,000 m²",
-        "photographer": "Nigel Young / Foster + Partners"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": "医疗",
-      "region": "埃及",
-      "city": "雅各布全球心脏中心",
-      "architect": "Foster + Partners",
-      "heat_score": 0.0,
-      "quality_score": 39.4,
-      "score": 39.4,
-      "reasons": [
-        "热度 0.0：无信号",
-        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「医疗」+3；地域「埃及」+3；封面图+2"
-      ],
-      "rank": 7
-    },
-    {
-      "source": "Designboom",
-      "weight": 0.82,
-      "lang": "en",
-      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
-      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects",
-      "cover": "https://www.designboom.com/wp-content/uploads/2026/11/house-akashi-tato-architects-two-diagonally-offset-volumes-designboom-700-500x400-22b08q85r987.jpg",
-      "summary": "DIAGONALLY OFFSET VOLUMES CREATE NORTH AND SOUTH GARDENS &nbsp; In a dense, newly subdivided residential area on former farmland in Akashi , Tato Architects designs a house by dividing a simple gable volume with minimal openings into two equal parts and offsetting them diagonally. Most neighboring homes span the full width of their lots with street-facing parking on the northwest side, leaving nar",
-      "published_at": "2026-12-21T15:15:06+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
-      "meta": {
-        "area": "136 m²",
+        "photographer": "Turtle Arts Photography",
+        "image_count": 23,
+        "city": "Edamuttam",
+        "country": "印度",
+        "architect": "N&RD",
+        "year": "2026",
         "brands": [
-          "kaldewei",
-          "Japan area: 136 sqm photographer: Daici"
+          "Jaquar",
+          "Saint Gobain Glass"
         ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "Designboom 首页第 4 位"
+        "ArchDaily中国 首页第 15 位"
       ],
-      "is_project": false,
+      "is_project": true,
       "btype": "住宅",
-      "region": "Akashi",
-      "city": "",
-      "architect": "tato architects",
-      "heat_score": 10.5,
-      "quality_score": 23.6,
-      "score": 34.1,
+      "region": "印度",
+      "city": "Edamuttam",
+      "architect": "N&RD",
+      "heat_score": 8.2,
+      "quality_score": 40.0,
+      "score": 48.2,
       "reasons": [
-        "热度 10.5：Designboom 首页第 4 位→10.5",
-        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；地域「Akashi」+3；封面图+2"
+        "热度 8.2：ArchDaily中国 首页第 15 位→4.2；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「住宅」+3；地域「印度」+3；封面图+2；含材料厂家+1"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "间隙住宅，片墙内的一方天地 / Core Design Workshop",
+      "url": "https://www.archiposition.com/items/ea316fa6bc",
+      "cover": "https://image.archiposition.com/2026/12/31797907811.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "一道独立的片墙、一池狭长的水面、一层穿孔金属薄纱，共同界定住宅边界。",
+      "published_at": "2026-12-22T11:14:42+08:00",
+      "first_seen": "2026-12-22T12:52:26+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
+      "meta": {
+        "area": "1214 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "片墙内的一方天地",
+      "city": "",
+      "architect": "Core Design Workshop",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「住宅」+3；地域「片墙内的一方天地」+3；封面图+2"
       ],
       "rank": 8
     },
@@ -429,59 +428,61 @@
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
-      "title": "葡萄牙岩石之屋，悬在巨石上 / Hpa Arquitetura",
-      "url": "https://www.archiposition.com/items/5f881ef539",
-      "cover": "https://image.archiposition.com/2026/12/20261221182337youfang49.jpg?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "让住宅与山坡融合，创造引人沉思的空间。",
-      "published_at": "2026-12-21T18:26:14+08:00",
+      "title": "麓湖·沄廊商业立面更新与麓上有邻空间群 / 泥木建筑",
+      "url": "https://www.archiposition.com/items/4ab71fe69f",
+      "cover": "https://image.archiposition.com/2026/12/61797905285.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "通过细微而富有变化的设计，让生活在街道、檐下与房间之间接续展开。",
+      "published_at": "2026-12-22T10:34:07+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
       "meta": {
-        "area": "220 m²"
+        "year": "2026"
       },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": "住宅",
-      "region": "悬在巨石上",
+      "btype": "商业",
+      "region": null,
       "city": "",
-      "architect": "Hpa Arquitetura",
-      "heat_score": 0.0,
-      "quality_score": 32.4,
-      "score": 32.4,
-      "reasons": [
-        "热度 0.0：无信号",
-        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「住宅」+3；地域「悬在巨石上」+3；封面图+2"
-      ],
-      "rank": 9
-    },
-    {
-      "source": "有方空间",
-      "weight": 0.8,
-      "lang": "zh",
-      "title": "杭州Bein Coffee，工字钢下留一盏灯 / SILENTFORM 无声游形设计",
-      "url": "https://www.archiposition.com/items/88135c99a2",
-      "cover": "https://image.archiposition.com/2026/12/81797821825.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "将工业遗存的约束，转化为空间的秩序与特色。",
-      "published_at": "2026-12-21T15:50:32+08:00",
-      "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-22T12:52:26+08:00",
-      "meta": {
-        "area": "276 m²"
-      },
-      "strong_heat": false,
-      "heat_labels": [],
-      "is_project": true,
-      "btype": null,
-      "region": "工字钢下留一盏灯",
-      "city": "",
-      "architect": "",
+      "architect": "泥木建筑",
       "heat_score": 0.0,
       "quality_score": 29.4,
       "score": 29.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「工字钢下留一盏灯」+3；封面图+2"
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「商业」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
+      "url": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/architecture_thumb_700x560-500x400-22b08q85r670.jpg",
+      "summary": "designboom readers mark 2026 architecture winners &nbsp; The architecture winners close our announcements of the inaugural designboom readers mark 2026 . From December 1 to 14, the designboom community voted for their favorites among nine architecture nominees, all shared by our readers and published on designboom over the past year. The three winners are built for people to gather and pause: a mo",
+      "published_at": "2026-12-22T18:55:52+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-23T10:03:53+08:00",
+      "meta": {
+        "area": "1,400 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "公共",
+      "region": null,
+      "city": "",
+      "architect": "our community",
+      "heat_score": 11.0,
+      "quality_score": 14.6,
+      "score": 25.6,
+      "reasons": [
+        "热度 11.0：Designboom 首页第 3 位→11.0",
+        "质量 14.6：站点权重0.82→6.6；类型「公共」+3；封面图+2"
       ],
       "rank": 10
     }
