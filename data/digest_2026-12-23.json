@@ -3,7 +3,7 @@
   "window_start": "2026-12-17",
   "window_end": "2026-12-23",
   "window_days": 7,
-  "generated_at": "2026-12-24T10:21:11+08:00",
+  "generated_at": "2026-12-24T12:08:08+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -31,7 +31,7 @@
       "total": 54,
       "oldest": "2026-12-17",
       "newest": "2026-12-24",
-      "hit": 52,
+      "hit": 53,
       "stale_days": -1,
       "stale": false
     },
@@ -58,8 +58,8 @@
     {
       "source": "有方空间",
       "ok": true,
-      "total": 16,
-      "oldest": "2026-12-18",
+      "total": 15,
+      "oldest": "2026-12-21",
       "newest": "2026-12-23",
       "hit": 22,
       "stale_days": 0,
@@ -76,14 +76,14 @@
       "stale": false
     }
   ],
-  "candidate_count": 326,
-  "new_stored": 48,
-  "store_total": 3688,
+  "candidate_count": 327,
+  "new_stored": 3,
+  "store_total": 3691,
   "after_dedupe": 192,
   "noise_count": 10,
   "heat_signal_count": 101,
   "heat_hit_count": 52,
-  "out_of_window_count": 0,
+  "out_of_window_count": 1,
   "count": 10,
   "noise": [
     {
@@ -148,27 +148,27 @@
       "summary": "建筑  三个错叠的L形单元，以庭院、台地和连桥相连 2026.12.22 收藏 分享",
       "published_at": "2026-12-22T08:55:09+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "area": "8662 m²",
         "photographer": "存在建筑-建筑摄影、孔锦权、石彦科"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 4 名 · 阅读 1781 次"
+        "谷德 7 天最热 第 4 名 · 阅读 1837 次"
       ],
-      "views": 1781,
+      "views": 1837,
       "heat_rank": 4,
       "is_project": true,
       "btype": null,
       "region": "长沙",
       "city": "",
       "architect": "地方工作室",
-      "heat_score": 20.9,
+      "heat_score": 21.4,
       "quality_score": 30.4,
-      "score": 51.3,
+      "score": 51.8,
       "reasons": [
-        "热度 20.9：谷德 7 天最热 第 4 名 · 阅读 1781 次→20.9",
+        "热度 21.4：谷德 7 天最热 第 4 名 · 阅读 1837 次→21.4",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「长沙」+3；封面图+2"
       ],
       "rank": 1
@@ -183,26 +183,26 @@
       "summary": "建筑  一条游廊串起四重松景 2026.12.22 收藏 分享",
       "published_at": "2026-12-22T10:05:02+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "photographer": "朱雨蒙、自由意志摄影工作室、覃昭量"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 5 名 · 阅读 1710 次"
+        "谷德 7 天最热 第 5 名 · 阅读 1768 次"
       ],
-      "views": 1710,
+      "views": 1768,
       "heat_rank": 5,
       "is_project": true,
       "btype": null,
       "region": "佛山",
       "city": "",
       "architect": "",
-      "heat_score": 20.1,
+      "heat_score": 20.6,
       "quality_score": 30.4,
-      "score": 50.5,
+      "score": 51.0,
       "reasons": [
-        "热度 20.1：谷德 7 天最热 第 5 名 · 阅读 1710 次→20.1",
+        "热度 20.6：谷德 7 天最热 第 5 名 · 阅读 1768 次→20.6",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「佛山」+3；封面图+2"
       ],
       "rank": 2
@@ -217,7 +217,7 @@
       "summary": "艺术  把公共空间“还”给公共 2026.12.22 收藏 分享",
       "published_at": "2026-12-22T12:29:18+08:00",
       "first_seen": "2026-12-22T12:52:26+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "year": "2026",
         "brands": [
@@ -226,58 +226,23 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1539 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1578 次"
       ],
-      "views": 1539,
+      "views": 1578,
       "heat_rank": 9,
       "is_project": true,
       "btype": "公共",
       "region": "苏州",
       "city": "",
       "architect": "一爿工作室 + bpi",
-      "heat_score": 18.1,
+      "heat_score": 18.4,
       "quality_score": 33.4,
-      "score": 51.5,
+      "score": 51.8,
       "reasons": [
-        "热度 18.1：谷德 7 天最热 第 9 名 · 阅读 1539 次→18.1",
+        "热度 18.4：谷德 7 天最热 第 9 名 · 阅读 1578 次→18.4",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「公共」+3；地域「苏州」+3；封面图+2"
       ],
       "rank": 3
-    },
-    {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "宜宾李庄LZDL-01地块项目，四川 / 相对建筑",
-      "url": "https://www.gooood.cn/yibin-lizhuang-lzdl-01-plot-project-by-rel-architects.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/27-472x303.png",
-      "summary": "建筑  聚落重构：院落与通道串联的建筑群 2026.12.18 收藏 分享",
-      "published_at": "2026-12-18T17:22:33+08:00",
-      "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
-      "meta": {
-        "area": "21624.25 m²",
-        "photographer": "ARCH EXIST 存在建筑"
-      },
-      "strong_heat": true,
-      "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1431 次"
-      ],
-      "views": 1431,
-      "heat_rank": 10,
-      "is_project": true,
-      "btype": null,
-      "region": "四川",
-      "city": "",
-      "architect": "相对建筑",
-      "heat_score": 16.8,
-      "quality_score": 30.4,
-      "score": 47.2,
-      "reasons": [
-        "热度 16.8：谷德 7 天最热 第 10 名 · 阅读 1431 次→16.8",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「四川」+3；封面图+2"
-      ],
-      "rank": 4
     },
     {
       "source": "谷德设计网",
@@ -289,27 +254,62 @@
       "summary": "建筑  城市近郊高频微度假，如何用设计转化情绪流量 2026.12.23 收藏 分享",
       "published_at": "2026-12-23T10:20:40+08:00",
       "first_seen": "2026-12-23T12:01:30+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "year": "2025"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1405 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1541 次"
       ],
-      "views": 1405,
-      "heat_rank": 11,
+      "views": 1541,
+      "heat_rank": 10,
       "is_project": true,
       "btype": "酒店",
       "region": "浙江",
       "city": "",
       "architect": "Sayeàh释野",
-      "heat_score": 16.5,
+      "heat_score": 17.9,
       "quality_score": 33.4,
-      "score": 49.9,
+      "score": 51.3,
       "reasons": [
-        "热度 16.5：谷德 7 天最热 第 11 名 · 阅读 1405 次→16.5",
+        "热度 17.9：谷德 7 天最热 第 10 名 · 阅读 1541 次→17.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「浙江」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "宜宾李庄LZDL-01地块项目，四川 / 相对建筑",
+      "url": "https://www.gooood.cn/yibin-lizhuang-lzdl-01-plot-project-by-rel-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/27-472x303.png",
+      "summary": "建筑  聚落重构：院落与通道串联的建筑群 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T17:22:33+08:00",
+      "first_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
+      "meta": {
+        "area": "21624.25 m²",
+        "photographer": "ARCH EXIST 存在建筑"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1448 次"
+      ],
+      "views": 1448,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": null,
+      "region": "四川",
+      "city": "",
+      "architect": "相对建筑",
+      "heat_score": 16.8,
+      "quality_score": 30.4,
+      "score": 47.2,
+      "reasons": [
+        "热度 16.8：谷德 7 天最热 第 11 名 · 阅读 1448 次→16.8",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「四川」+3；封面图+2"
       ],
       "rank": 5
     },
@@ -323,7 +323,7 @@
       "summary": "December 23 © Markus Roselieb + 29 Hospitality Architecture • Chiang Mai, Thailand Architects: Chiangmai Life Architects Area Area of this architecture project Area: 420 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Treated Bamboo https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangma",
       "published_at": "2026-12-23T20:00:00+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "photographer": "Markus Roselieb",
         "image_count": 29,
@@ -364,7 +364,7 @@
       "summary": "December 23 © Shephotoerd + 24 Workshop , Warehouse , Office buildings • Haipu Village, Taiwan Architects: MVRDV Area Area of this architecture project Area: 12900 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190564/sun-rock-mvrdv Andreas Luco Read more »",
       "published_at": "2026-12-23T19:00:00+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {
         "photographer": "Shephotoerd",
         "image_count": 24,
@@ -402,7 +402,7 @@
       "summary": "十二月 23 © Walid Rashid + 22 • Fidar, 黎巴嫩 建筑师: Jemma Chidiac Architects 面积 该建筑项目的领域 面积: 600 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-23T16:00:00+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "alt_url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
       "bilingual": true,
       "meta": {
@@ -442,7 +442,7 @@
       "summary": "十二月 23 图片由 KIRYU ATELIER + T Architects Co. 提供 + 14 • Toyota, 日本 建筑师: KIRYU ATELIER , T Architects Co. 面积 该建筑项目的领域 面积: 435 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Dornbracht , FLOS , ADVAM , Jaxson , SK Kaken , +1 Yamagiwa Lighting -1 https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co Hana Abdel 阅读更多 »",
       "published_at": "2026-12-23T23:00:00+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "alt_url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
       "bilingual": true,
       "meta": {
@@ -489,7 +489,7 @@
       "summary": "以“丝”为引，以“织补”作答，完成从缫丝车间到城市文化引擎的蜕变。",
       "published_at": "2026-12-23T11:17:05+08:00",
       "first_seen": "2026-12-23T12:01:30+08:00",
-      "last_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [],
