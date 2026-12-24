@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-23",
+  "window_start": "2026-12-17",
+  "window_end": "2026-12-23",
+  "window_days": 7,
+  "generated_at": "2026-12-24T10:21:11+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-24",
+      "hit": 98,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-20",
+      "newest": "2026-12-24",
+      "hit": 97,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-24",
+      "hit": 52,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-16",
+      "newest": "2026-12-24",
+      "hit": 45,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 2,
+      "oldest": "2026-12-22",
+      "newest": "2026-12-23",
+      "hit": 12,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 16,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-23",
+      "hit": 22,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 7,
+      "stale": false
+    }
+  ],
+  "candidate_count": 326,
+  "new_stored": 48,
+  "store_total": 3688,
+  "after_dedupe": 192,
+  "noise_count": 10,
+  "heat_signal_count": 101,
+  "heat_hit_count": 52,
+  "out_of_window_count": 0,
+  "count": 10,
+  "noise": [
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    },
+    {
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn"
+    },
+    {
+      "title": "This week we launched our review of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026"
+    },
+    {
+      "title": "Dezeen Showroom's 10 most popular products of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026"
+    },
+    {
+      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom"
+    },
+    {
+      "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
+    },
+    {
+      "title": "Five products by Molo listed on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "任李文艺中心，长沙 / 地方工作室",
+      "url": "https://www.gooood.cn/renli-culture-and-arts-center-by-regional-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-renli26-15-472x303.jpg",
+      "summary": "建筑  三个错叠的L形单元，以庭院、台地和连桥相连 2026.12.22 收藏 分享",
+      "published_at": "2026-12-22T08:55:09+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "area": "8662 m²",
+        "photographer": "存在建筑-建筑摄影、孔锦权、石彦科"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 4 名 · 阅读 1781 次"
+      ],
+      "views": 1781,
+      "heat_rank": 4,
+      "is_project": true,
+      "btype": null,
+      "region": "长沙",
+      "city": "",
+      "architect": "地方工作室",
+      "heat_score": 20.9,
+      "quality_score": 30.4,
+      "score": 51.3,
+      "reasons": [
+        "热度 20.9：谷德 7 天最热 第 4 名 · 阅读 1781 次→20.9",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「长沙」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "颂松SONG，广东佛山 / 建筑营设计工作室",
+      "url": "https://www.gooood.cn/song-by-archstudio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-3fz-472x303.png",
+      "summary": "建筑  一条游廊串起四重松景 2026.12.22 收藏 分享",
+      "published_at": "2026-12-22T10:05:02+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "photographer": "朱雨蒙、自由意志摄影工作室、覃昭量"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 5 名 · 阅读 1710 次"
+      ],
+      "views": 1710,
+      "heat_rank": 5,
+      "is_project": true,
+      "btype": null,
+      "region": "佛山",
+      "city": "",
+      "architect": "",
+      "heat_score": 20.1,
+      "quality_score": 30.4,
+      "score": 50.5,
+      "reasons": [
+        "热度 20.1：谷德 7 天最热 第 5 名 · 阅读 1710 次→20.1",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「佛山」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "《间之间》：上海国际光影节金鸡湖分会场的主装置，苏州 / 一爿工作室 + bpi",
+      "url": "https://www.gooood.cn/betweenness-by-atelier-yipian-and-bpi.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-ph5-472x303.png",
+      "summary": "艺术  把公共空间“还”给公共 2026.12.22 收藏 分享",
+      "published_at": "2026-12-22T12:29:18+08:00",
+      "first_seen": "2026-12-22T12:52:26+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "year": "2026",
+        "brands": [
+          "WEBB DECO"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1539 次"
+      ],
+      "views": 1539,
+      "heat_rank": 9,
+      "is_project": true,
+      "btype": "公共",
+      "region": "苏州",
+      "city": "",
+      "architect": "一爿工作室 + bpi",
+      "heat_score": 18.1,
+      "quality_score": 33.4,
+      "score": 51.5,
+      "reasons": [
+        "热度 18.1：谷德 7 天最热 第 9 名 · 阅读 1539 次→18.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「公共」+3；地域「苏州」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "宜宾李庄LZDL-01地块项目，四川 / 相对建筑",
+      "url": "https://www.gooood.cn/yibin-lizhuang-lzdl-01-plot-project-by-rel-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/27-472x303.png",
+      "summary": "建筑  聚落重构：院落与通道串联的建筑群 2026.12.18 收藏 分享",
+      "published_at": "2026-12-18T17:22:33+08:00",
+      "first_seen": "2026-12-19T09:07:18+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "area": "21624.25 m²",
+        "photographer": "ARCH EXIST 存在建筑"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1431 次"
+      ],
+      "views": 1431,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": null,
+      "region": "四川",
+      "city": "",
+      "architect": "相对建筑",
+      "heat_score": 16.8,
+      "quality_score": 30.4,
+      "score": 47.2,
+      "reasons": [
+        "热度 16.8：谷德 7 天最热 第 10 名 · 阅读 1431 次→16.8",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「四川」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "“一树一猫”田园综合体，浙江绍兴 / Sayeàh释野",
+      "url": "https://www.gooood.cn/treeyomi-pastoral-complex-by-sayeah.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-rkz-472x303.png",
+      "summary": "建筑  城市近郊高频微度假，如何用设计转化情绪流量 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T10:20:40+08:00",
+      "first_seen": "2026-12-23T12:01:30+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "year": "2025"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1405 次"
+      ],
+      "views": 1405,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "酒店",
+      "region": "浙江",
+      "city": "",
+      "architect": "Sayeàh释野",
+      "heat_score": 16.5,
+      "quality_score": 33.4,
+      "score": 49.9,
+      "reasons": [
+        "热度 16.5：谷德 7 天最热 第 11 名 · 阅读 1405 次→16.5",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「浙江」+3；封面图+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Dancing Turtle & Snail / Chiangmai Life Architects",
+      "url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
+      "cover": "https://images.adsttc.com/media/images/6b25/6087/3184/a500/0113/94ef/newsletter/Dancing_Turtle_and_Snail_14.jpg?1797611695",
+      "summary": "December 23 © Markus Roselieb + 29 Hospitality Architecture • Chiang Mai, Thailand Architects: Chiangmai Life Architects Area Area of this architecture project Area: 420 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Treated Bamboo https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangma",
+      "published_at": "2026-12-23T20:00:00+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "photographer": "Markus Roselieb",
+        "image_count": 29,
+        "city": "Chiang Mai",
+        "country": "Thailand",
+        "architect": "Chiangmai Life Architects",
+        "area": "420 m²",
+        "year": "2026",
+        "brands": [
+          "Treated Bamboo"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "医疗",
+      "region": "泰国",
+      "city": "Chiang Mai",
+      "architect": "Chiangmai Life Architects",
+      "heat_score": 15.6,
+      "quality_score": 40.0,
+      "score": 55.6,
+      "reasons": [
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「医疗」+3；地域「泰国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Sun Rock / MVRDV",
+      "url": "https://www.archdaily.com/1190564/sun-rock-mvrdv",
+      "cover": "https://images.adsttc.com/media/images/6b25/3b7d/b201/a301/8a6b/f9f2/newsletter/sun-rock-mvrdv_3.jpg?1797602205",
+      "summary": "December 23 © Shephotoerd + 24 Workshop , Warehouse , Office buildings • Haipu Village, Taiwan Architects: MVRDV Area Area of this architecture project Area: 12900 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190564/sun-rock-mvrdv Andreas Luco Read more »",
+      "published_at": "2026-12-23T19:00:00+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {
+        "photographer": "Shephotoerd",
+        "image_count": 24,
+        "city": "Haipu Village",
+        "country": "Taiwan",
+        "architect": "MVRDV",
+        "area": "12900 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "Taiwan",
+      "city": "Haipu Village",
+      "architect": "MVRDV",
+      "heat_score": 13.8,
+      "quality_score": 40.0,
+      "score": 53.8,
+      "reasons": [
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集24张+8；知名事务所+6；类型「住宅」+3；地域「Taiwan」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Fidar 住宅 / Jemma Chidiac Architects",
+      "url": "https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects",
+      "cover": "https://images.adsttc.com/media/images/6b29/3be6/3184/a500/0113/98e0/newsletter/WR03524.jpg?1797864523",
+      "summary": "十二月 23 © Walid Rashid + 22 • Fidar, 黎巴嫩 建筑师: Jemma Chidiac Architects 面积 该建筑项目的领域 面积: 600 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-23T16:00:00+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "alt_url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Walid Rashid",
+        "image_count": 22,
+        "city": "Fidar",
+        "country": "黎巴嫩",
+        "architect": "Jemma Chidiac Architects",
+        "area": "600 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "黎巴嫩",
+      "city": "Fidar",
+      "architect": "Jemma Chidiac Architects",
+      "heat_score": 9.4,
+      "quality_score": 40.0,
+      "score": 49.4,
+      "reasons": [
+        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「黎巴嫩」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "K 别墅 / KIRYU ATELIER + T Architects Co.",
+      "url": "https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co",
+      "cover": "https://images.adsttc.com/media/images/65dc/a04f/d898/3c5e/912b/d892/newsletter/villa-k-kiryu-atelier-plus-t-architects-co_15.jpg?1708957789",
+      "summary": "十二月 23 图片由 KIRYU ATELIER + T Architects Co. 提供 + 14 • Toyota, 日本 建筑师: KIRYU ATELIER , T Architects Co. 面积 该建筑项目的领域 面积: 435 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Dornbracht , FLOS , ADVAM , Jaxson , SK Kaken , +1 Yamagiwa Lighting -1 https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co Hana Abdel 阅读更多 »",
+      "published_at": "2026-12-23T23:00:00+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "alt_url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+      "bilingual": true,
+      "meta": {
+        "city": "Toyota",
+        "country": "日本",
+        "architect": "KIRYU ATELIER , T Architects Co.",
+        "area": "435 m²",
+        "year": "2023",
+        "brands": [
+          "Dornbracht",
+          "FLOS",
+          "ADVAM",
+          "Jaxson",
+          "SK Kaken",
+          "+1 Yamagiwa Lighting -1"
+        ],
+        "image_count": 22
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 5 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "日本",
+      "city": "Toyota",
+      "architect": "KIRYU ATELIER , T Architects Co.",
+      "heat_score": 12.3,
+      "quality_score": 37.0,
+      "score": 49.3,
+      "reasons": [
+        "热度 12.3：ArchDaily中国 首页第 5 位→8.3；中英双版+4",
+        "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "苏州第一丝厂改造，织补新旧空间 / 日清设计",
+      "url": "https://www.archiposition.com/items/0e098ea8b4",
+      "cover": "https://image.archiposition.com/2026/12/101797989356.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "以“丝”为引，以“织补”作答，完成从缫丝车间到城市文化引擎的蜕变。",
+      "published_at": "2026-12-23T11:17:05+08:00",
+      "first_seen": "2026-12-23T12:01:30+08:00",
+      "last_seen": "2026-12-24T10:21:01+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "改造",
+      "region": "织补新旧空间",
+      "city": "",
+      "architect": "日清设计",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「织补新旧空间」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

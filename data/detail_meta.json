@@ -3105,5 +3105,54 @@
  },
  "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners": {
   "area": "1,400 m²"
- }
+ },
+ "https://www.gooood.cn/renli-culture-and-arts-center-by-regional-studio.htm": {
+  "area": "8662 m²",
+  "photographer": "存在建筑-建筑摄影、孔锦权、石彦科"
+ },
+ "https://www.gooood.cn/song-by-archstudio.htm": {
+  "photographer": "朱雨蒙、自由意志摄影工作室、覃昭量"
+ },
+ "https://www.gooood.cn/betweenness-by-atelier-yipian-and-bpi.htm": {
+  "year": "2026",
+  "brands": [
+   "WEBB DECO"
+  ]
+ },
+ "https://www.gooood.cn/yibin-lizhuang-lzdl-01-plot-project-by-rel-architects.htm": {
+  "area": "21624.25 m²",
+  "photographer": "ARCH EXIST 存在建筑"
+ },
+ "https://www.gooood.cn/treeyomi-pastoral-complex-by-sayeah.htm": {
+  "year": "2025"
+ },
+ "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects": {
+  "year": "2026",
+  "brands": [
+   "Treated Bamboo"
+  ],
+  "image_count": 37
+ },
+ "https://www.archdaily.com/1190564/sun-rock-mvrdv": {
+  "year": "2026",
+  "image_count": 31
+ },
+ "https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects": {
+  "year": "2025",
+  "photographer": "Walid Rashid",
+  "image_count": 29
+ },
+ "https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co": {
+  "year": "2023",
+  "brands": [
+   "Dornbracht",
+   "FLOS",
+   "ADVAM",
+   "Jaxson",
+   "SK Kaken",
+   "Yamagiwa Lighting"
+  ],
+  "image_count": 22
+ },
+ "https://www.archiposition.com/items/0e098ea8b4": {}
 }
