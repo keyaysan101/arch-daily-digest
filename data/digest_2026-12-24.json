@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-24",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
+  "window_days": 7,
+  "generated_at": "2026-12-25T10:19:49+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-24",
+      "newest": "2026-12-25",
+      "hit": 96,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-25",
+      "hit": 93,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-25",
+      "hit": 54,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-25",
+      "hit": 41,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 2,
+      "oldest": "2026-12-23",
+      "newest": "2026-12-25",
+      "hit": 8,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 16,
+      "oldest": "2026-12-21",
+      "newest": "2026-12-24",
+      "hit": 23,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 8,
+      "stale": true
+    }
+  ],
+  "candidate_count": 315,
+  "new_stored": 44,
+  "store_total": 3735,
+  "after_dedupe": 181,
+  "noise_count": 8,
+  "heat_signal_count": 98,
+  "heat_hit_count": 48,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    },
+    {
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn"
+    },
+    {
+      "title": "This week we launched our review of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026"
+    },
+    {
+      "title": "Dezeen Showroom's 10 most popular products of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "衡水武邑全息海洋馆，河北 / 维拓设计 + VDA",
+      "url": "https://www.gooood.cn/holographic-oceanarium-wuyi-hengshui-by-vtjz-and-vda.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/cover-wuyivda-472x303.jpg",
+      "summary": "建筑  潮汐之尺，数字之海 2026.12.21 收藏 分享",
+      "published_at": "2026-12-21T15:16:39+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "6,138 m²",
+        "photographer": "Jin Weiqi, VDA"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1415 次"
+      ],
+      "views": 1415,
+      "heat_rank": 9,
+      "is_project": true,
+      "btype": null,
+      "region": "河北",
+      "city": "",
+      "architect": "维拓设计 + VDA",
+      "heat_score": 28.5,
+      "quality_score": 30.4,
+      "score": 58.9,
+      "reasons": [
+        "热度 28.5：谷德 7 天最热 第 9 名 · 阅读 1415 次→28.5",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「河北」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "新笋艺术空间，浙江德清 / 晓辉设计工作室",
+      "url": "https://www.gooood.cn/muuke-space-by-xiaohui-design-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/muuke-space-xiaohui-cover-472x303.jpg",
+      "summary": "建筑  一座废弃笋厂的“地方性”再生 2026.12.21 收藏 分享",
+      "published_at": "2026-12-21T16:33:36+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "430 m²"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1374 次"
+      ],
+      "views": 1374,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "改造",
+      "region": "浙江",
+      "city": "",
+      "architect": "",
+      "heat_score": 27.7,
+      "quality_score": 33.4,
+      "score": 61.1,
+      "reasons": [
+        "热度 27.7：谷德 7 天最热 第 10 名 · 阅读 1374 次→27.7",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「浙江」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "假山之家，北京 / 察社办公室",
+      "url": "https://www.gooood.cn/house-of-fictional-mountain-by-chaoffice.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-juli26-38-472x303.jpg",
+      "summary": "建筑  设在局里的石头房 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T09:08:22+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "year": "2024",
+        "brands": [
+          "SCHWERT"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1343 次"
+      ],
+      "views": 1343,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "北京",
+      "city": "",
+      "architect": "察社办公室",
+      "heat_score": 27.1,
+      "quality_score": 33.4,
+      "score": 60.5,
+      "reasons": [
+        "热度 27.1：谷德 7 天最热 第 12 名 · 阅读 1343 次→27.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「北京」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "King’s Gate Caernarfon Castle / Buttress",
+      "url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress",
+      "cover": "https://images.adsttc.com/media/images/64d3/8352/5e98/9401/7cfb/9e95/newsletter/kings-gate-caernarfon-castle-buttress_4.jpg?1691583361",
+      "summary": "December 24 © Daniel Hopkinson + 29 Restoration • United Kingdom Architects: Buttress Area Area of this architecture project Area: 1260 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Accoya , Pilkington , Ash , Sheridan Lifts Professionals: Mann Williams , Silcock Leedham , SP Projects , Grosvenor ",
+      "published_at": "2026-12-24T23:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "photographer": "Daniel Hopkinson",
+        "image_count": 29,
+        "architect": "Buttress",
+        "area": "1260 m²",
+        "year": "2023",
+        "brands": [
+          "Accoya",
+          "Pilkington",
+          "Ash",
+          "Silcock Leedham",
+          "SP Projects",
+          "Grosvenor"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 5 位"
+      ],
+      "is_project": true,
+      "btype": "改造",
+      "region": "英国",
+      "city": "",
+      "architect": "Buttress",
+      "heat_score": 18.3,
+      "quality_score": 40.0,
+      "score": 58.3,
+      "reasons": [
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「改造」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Alaverdi Resort / Surgula Studio",
+      "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+      "cover": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/newsletter/facade___4_.jpg?1797437155",
+      "summary": "December 24 © Grigory Sokolinsky Hospitality Architecture , Hotels • Alaverdi, Georgia Architects: Surgula Studio Area Area of this architecture project Area: 3000 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio Nina Vuga Read more »",
+      "published_at": "2026-12-24T20:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "city": "Alaverdi",
+        "country": "Georgia",
+        "architect": "Surgula Studio",
+        "area": "3000 m²",
+        "year": "2026",
+        "image_count": 35
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "酒店",
+      "region": "Georgia",
+      "city": "Alaverdi",
+      "architect": "Surgula Studio",
+      "heat_score": 15.6,
+      "quality_score": 36.0,
+      "score": 51.6,
+      "reasons": [
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「酒店」+3；地域「Georgia」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Curro Edenvale / BPAS Architect",
+      "url": "https://www.archdaily.com/1190718/curro-edenvale-bpas-architect",
+      "cover": "https://images.adsttc.com/media/images/6b2a/86ae/3184/a500/0113/a14f/newsletter/Edu-Hub.jpg?1797949131",
+      "summary": "December 24 Videos © 3Sixty Photography + 23 Schools • Edenvale, South Africa Architects: BPAS Architects Area Area of this architecture project Area: 1000 m² Year Completion year of this architecture project Year: 2024 Manufacturers Brands with products used in this architecture project Manufacturers: Vertical Saflok Cladding https://www.archdaily.com/1190718/curro-edenvale-bpas-architect Miwa Ne",
+      "published_at": "2026-12-24T16:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "photographer": "3Sixty Photography",
+        "image_count": 23,
+        "city": "Edenvale",
+        "country": "South",
+        "architect": "BPAS Architects",
+        "area": "1000 m²",
+        "year": "2024",
+        "brands": [
+          "Vertical Saflok Cladding"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": "教育",
+      "region": "South",
+      "city": "Edenvale",
+      "architect": "BPAS Architects",
+      "heat_score": 10.1,
+      "quality_score": 40.0,
+      "score": 50.1,
+      "reasons": [
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「教育」+3；地域「South」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Delft Student Rowing Association Laga | Circular clubhouse / de Architekten Cie",
+      "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+      "cover": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fceb/medium_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_04.jpg?1797436878",
+      "summary": "December 24 © de Architekten Cie. B.V. / Photographer Ernst van Raaphorst + 24 Sports Architecture , Recreation & Training • Delft, The Netherlands Architects: de Architekten Cie Area Area of this architecture project Area: 2250 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-c",
+      "published_at": "2026-12-24T19:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "city": "Delft",
+        "country": "The",
+        "architect": "de Architekten Cie",
+        "area": "2250 m²",
+        "year": "2026",
+        "image_count": 30
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "The",
+      "city": "Delft",
+      "architect": "de Architekten Cie",
+      "heat_score": 13.8,
+      "quality_score": 36.0,
+      "score": 49.8,
+      "reasons": [
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「The」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "南京兴卫村社区综合服务中心：耐候先行，形随性能 / 集筑建筑工作室",
+      "url": "https://www.archiposition.com/items/fd93c507ba",
+      "cover": "https://image.archiposition.com/2026/12/31798091375.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "关注建筑与邻里环境的矛盾与融合，以热工、耐候、结构等性能逻辑驱动建筑表达。",
+      "published_at": "2026-12-24T14:18:58+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "3555.38 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "公共",
+      "region": "形随性能",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「公共」+3；地域「形随性能」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
+      "summary": "snøhetta &amp; batlleiroig win competition for liceu mar in barcelona &nbsp; The team led by Snøhetta and Batlleiroig wins the international architecture and urban design competition for Liceu Mar, a new cultural venue on Barcelona’s Mediterranean waterfront . Titled Ona de Llum (Wave of Light), the proposal will transform the Moll d’Espanya at Port Vell into a cultural destination combining a new",
+      "published_at": "2026-12-23T18:56:15+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "46,000 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 4 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 10.5,
+      "quality_score": 20.6,
+      "score": 31.1,
+      "reasons": [
+        "热度 10.5：Designboom 首页第 4 位→10.5",
+        "质量 20.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "新作丨三维城市主义：高雄港旅运中心 / RUR Architecture DPC",
+      "url": "https://www.archiposition.com/items/f6e5f5c2c2",
+      "cover": "https://image.archiposition.com/2026/12/41798016829.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将邮轮码头、办公塔楼与公共空间的功能无缝融合。",
+      "published_at": "2026-12-23T17:19:44+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "36,880 m²",
+        "year": "2023"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "办公",
+      "region": null,
+      "city": "",
+      "architect": "RUR Architecture DPC",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「办公」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

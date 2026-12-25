@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-23",
-  "window_start": "2026-12-17",
-  "window_end": "2026-12-23",
+  "date": "2026-12-24",
+  "window_start": "2026-12-18",
+  "window_end": "2026-12-24",
   "window_days": 7,
-  "generated_at": "2026-12-24T12:08:08+08:00",
+  "generated_at": "2026-12-25T10:19:49+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
       "total": 65,
-      "oldest": "2026-11-23",
-      "newest": "2026-12-24",
-      "hit": 98,
+      "oldest": "2026-11-24",
+      "newest": "2026-12-25",
+      "hit": 96,
       "stale_days": -1,
       "stale": false
     },
@@ -19,9 +19,9 @@
       "source": "ArchDaily中国",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-20",
-      "newest": "2026-12-24",
-      "hit": 97,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-25",
+      "hit": 93,
       "stale_days": -1,
       "stale": false
     },
@@ -29,9 +29,9 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-17",
-      "newest": "2026-12-24",
-      "hit": 53,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-25",
+      "hit": 54,
       "stale_days": -1,
       "stale": false
     },
@@ -39,9 +39,9 @@
       "source": "Dezeen",
       "ok": true,
       "total": 50,
-      "oldest": "2026-12-16",
-      "newest": "2026-12-24",
-      "hit": 45,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-25",
+      "hit": 41,
       "stale_days": -1,
       "stale": false
     },
@@ -49,19 +49,19 @@
       "source": "Designboom",
       "ok": true,
       "total": 2,
-      "oldest": "2026-12-22",
-      "newest": "2026-12-23",
-      "hit": 12,
-      "stale_days": 0,
+      "oldest": "2026-12-23",
+      "newest": "2026-12-25",
+      "hit": 8,
+      "stale_days": -1,
       "stale": false
     },
     {
       "source": "有方空间",
       "ok": true,
-      "total": 15,
+      "total": 16,
       "oldest": "2026-12-21",
-      "newest": "2026-12-23",
-      "hit": 22,
+      "newest": "2026-12-24",
+      "hit": 23,
       "stale_days": 0,
       "stale": false
     },
@@ -72,20 +72,25 @@
       "oldest": "2026-11-17",
       "newest": "2026-12-16",
       "hit": 0,
-      "stale_days": 7,
-      "stale": false
+      "stale_days": 8,
+      "stale": true
     }
   ],
-  "candidate_count": 327,
-  "new_stored": 3,
-  "store_total": 3691,
-  "after_dedupe": 192,
-  "noise_count": 10,
-  "heat_signal_count": 101,
-  "heat_hit_count": 52,
+  "candidate_count": 315,
+  "new_stored": 44,
+  "store_total": 3735,
+  "after_dedupe": 181,
+  "noise_count": 8,
+  "heat_signal_count": 98,
+  "heat_hit_count": 48,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
     {
       "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
       "source": "Dezeen",
@@ -120,21 +125,6 @@
       "title": "Dezeen Showroom's 10 most popular products of 2026",
       "source": "Dezeen",
       "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026"
-    },
-    {
-      "title": "Paola Lenti's seating, tables and accessories feature on Dezeen Showroom",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/17/paola-lenti-seating-tables-accessories-dezeen-showroom"
-    },
-    {
-      "title": "Guggenheim Abu Dhabi Opens and Prix Versailles Announces 2026 World’s Most Beautiful Projects: This Week’s Review",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190425/guggenheim-abu-dhabi-opens-and-prix-versailles-announces-2026-worlds-most-beautiful-projects-this-weeks-review"
-    },
-    {
-      "title": "Five products by Molo listed on Dezeen Showroom",
-      "source": "Dezeen",
-      "url": "https://www.dezeen.com/2026/12/16/products-molo-seating-dividers-lighting"
     }
   ],
   "items": [
@@ -142,34 +132,34 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "任李文艺中心，长沙 / 地方工作室",
-      "url": "https://www.gooood.cn/renli-culture-and-arts-center-by-regional-studio.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-renli26-15-472x303.jpg",
-      "summary": "建筑  三个错叠的L形单元，以庭院、台地和连桥相连 2026.12.22 收藏 分享",
-      "published_at": "2026-12-22T08:55:09+08:00",
+      "title": "衡水武邑全息海洋馆，河北 / 维拓设计 + VDA",
+      "url": "https://www.gooood.cn/holographic-oceanarium-wuyi-hengshui-by-vtjz-and-vda.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/cover-wuyivda-472x303.jpg",
+      "summary": "建筑  潮汐之尺，数字之海 2026.12.21 收藏 分享",
+      "published_at": "2026-12-21T15:16:39+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "area": "8662 m²",
-        "photographer": "存在建筑-建筑摄影、孔锦权、石彦科"
+        "area": "6,138 m²",
+        "photographer": "Jin Weiqi, VDA"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 4 名 · 阅读 1837 次"
+        "谷德 7 天最热 第 9 名 · 阅读 1415 次"
       ],
-      "views": 1837,
-      "heat_rank": 4,
+      "views": 1415,
+      "heat_rank": 9,
       "is_project": true,
       "btype": null,
-      "region": "长沙",
+      "region": "河北",
       "city": "",
-      "architect": "地方工作室",
-      "heat_score": 21.4,
+      "architect": "维拓设计 + VDA",
+      "heat_score": 28.5,
       "quality_score": 30.4,
-      "score": 51.8,
+      "score": 58.9,
       "reasons": [
-        "热度 21.4：谷德 7 天最热 第 4 名 · 阅读 1837 次→21.4",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「长沙」+3；封面图+2"
+        "热度 28.5：谷德 7 天最热 第 9 名 · 阅读 1415 次→28.5",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「河北」+3；封面图+2"
       ],
       "rank": 1
     },
@@ -177,33 +167,33 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "颂松SONG，广东佛山 / 建筑营设计工作室",
-      "url": "https://www.gooood.cn/song-by-archstudio.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-3fz-472x303.png",
-      "summary": "建筑  一条游廊串起四重松景 2026.12.22 收藏 分享",
-      "published_at": "2026-12-22T10:05:02+08:00",
+      "title": "新笋艺术空间，浙江德清 / 晓辉设计工作室",
+      "url": "https://www.gooood.cn/muuke-space-by-xiaohui-design-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/muuke-space-xiaohui-cover-472x303.jpg",
+      "summary": "建筑  一座废弃笋厂的“地方性”再生 2026.12.21 收藏 分享",
+      "published_at": "2026-12-21T16:33:36+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "photographer": "朱雨蒙、自由意志摄影工作室、覃昭量"
+        "area": "430 m²"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 5 名 · 阅读 1768 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1374 次"
       ],
-      "views": 1768,
-      "heat_rank": 5,
+      "views": 1374,
+      "heat_rank": 10,
       "is_project": true,
-      "btype": null,
-      "region": "佛山",
+      "btype": "改造",
+      "region": "浙江",
       "city": "",
       "architect": "",
-      "heat_score": 20.6,
-      "quality_score": 30.4,
-      "score": 51.0,
+      "heat_score": 27.7,
+      "quality_score": 33.4,
+      "score": 61.1,
       "reasons": [
-        "热度 20.6：谷德 7 天最热 第 5 名 · 阅读 1768 次→20.6",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「佛山」+3；封面图+2"
+        "热度 27.7：谷德 7 天最热 第 10 名 · 阅读 1374 次→27.7",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「浙江」+3；封面图+2"
       ],
       "rank": 2
     },
@@ -211,105 +201,117 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "《间之间》：上海国际光影节金鸡湖分会场的主装置，苏州 / 一爿工作室 + bpi",
-      "url": "https://www.gooood.cn/betweenness-by-atelier-yipian-and-bpi.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-ph5-472x303.png",
-      "summary": "艺术  把公共空间“还”给公共 2026.12.22 收藏 分享",
-      "published_at": "2026-12-22T12:29:18+08:00",
-      "first_seen": "2026-12-22T12:52:26+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "title": "假山之家，北京 / 察社办公室",
+      "url": "https://www.gooood.cn/house-of-fictional-mountain-by-chaoffice.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-juli26-38-472x303.jpg",
+      "summary": "建筑  设在局里的石头房 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T09:08:22+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "year": "2026",
+        "year": "2024",
         "brands": [
-          "WEBB DECO"
+          "SCHWERT"
         ]
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1578 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1343 次"
       ],
-      "views": 1578,
-      "heat_rank": 9,
+      "views": 1343,
+      "heat_rank": 12,
       "is_project": true,
-      "btype": "公共",
-      "region": "苏州",
+      "btype": "住宅",
+      "region": "北京",
       "city": "",
-      "architect": "一爿工作室 + bpi",
-      "heat_score": 18.4,
+      "architect": "察社办公室",
+      "heat_score": 27.1,
       "quality_score": 33.4,
-      "score": 51.8,
+      "score": 60.5,
       "reasons": [
-        "热度 18.4：谷德 7 天最热 第 9 名 · 阅读 1578 次→18.4",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「公共」+3；地域「苏州」+3；封面图+2"
+        "热度 27.1：谷德 7 天最热 第 12 名 · 阅读 1343 次→27.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「北京」+3；封面图+2"
       ],
       "rank": 3
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "“一树一猫”田园综合体，浙江绍兴 / Sayeàh释野",
-      "url": "https://www.gooood.cn/treeyomi-pastoral-complex-by-sayeah.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-rkz-472x303.png",
-      "summary": "建筑  城市近郊高频微度假，如何用设计转化情绪流量 2026.12.23 收藏 分享",
-      "published_at": "2026-12-23T10:20:40+08:00",
-      "first_seen": "2026-12-23T12:01:30+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "King’s Gate Caernarfon Castle / Buttress",
+      "url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress",
+      "cover": "https://images.adsttc.com/media/images/64d3/8352/5e98/9401/7cfb/9e95/newsletter/kings-gate-caernarfon-castle-buttress_4.jpg?1691583361",
+      "summary": "December 24 © Daniel Hopkinson + 29 Restoration • United Kingdom Architects: Buttress Area Area of this architecture project Area: 1260 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Accoya , Pilkington , Ash , Sheridan Lifts Professionals: Mann Williams , Silcock Leedham , SP Projects , Grosvenor ",
+      "published_at": "2026-12-24T23:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "year": "2025"
+        "photographer": "Daniel Hopkinson",
+        "image_count": 29,
+        "architect": "Buttress",
+        "area": "1260 m²",
+        "year": "2023",
+        "brands": [
+          "Accoya",
+          "Pilkington",
+          "Ash",
+          "Silcock Leedham",
+          "SP Projects",
+          "Grosvenor"
+        ]
       },
-      "strong_heat": true,
+      "strong_heat": false,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1541 次"
+        "ArchDaily 首页第 5 位"
       ],
-      "views": 1541,
-      "heat_rank": 10,
       "is_project": true,
-      "btype": "酒店",
-      "region": "浙江",
+      "btype": "改造",
+      "region": "英国",
       "city": "",
-      "architect": "Sayeàh释野",
-      "heat_score": 17.9,
-      "quality_score": 33.4,
-      "score": 51.3,
+      "architect": "Buttress",
+      "heat_score": 18.3,
+      "quality_score": 40.0,
+      "score": 58.3,
       "reasons": [
-        "热度 17.9：谷德 7 天最热 第 10 名 · 阅读 1541 次→17.9",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「浙江」+3；封面图+2"
+        "热度 18.3：ArchDaily 首页第 5 位→18.3",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「改造」+3；地域「英国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
     {
-      "source": "谷德设计网",
-      "weight": 0.92,
-      "lang": "zh",
-      "title": "宜宾李庄LZDL-01地块项目，四川 / 相对建筑",
-      "url": "https://www.gooood.cn/yibin-lizhuang-lzdl-01-plot-project-by-rel-architects.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/27-472x303.png",
-      "summary": "建筑  聚落重构：院落与通道串联的建筑群 2026.12.18 收藏 分享",
-      "published_at": "2026-12-18T17:22:33+08:00",
-      "first_seen": "2026-12-19T09:07:18+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Alaverdi Resort / Surgula Studio",
+      "url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+      "cover": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/newsletter/facade___4_.jpg?1797437155",
+      "summary": "December 24 © Grigory Sokolinsky Hospitality Architecture , Hotels • Alaverdi, Georgia Architects: Surgula Studio Area Area of this architecture project Area: 3000 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio Nina Vuga Read more »",
+      "published_at": "2026-12-24T20:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "area": "21624.25 m²",
-        "photographer": "ARCH EXIST 存在建筑"
+        "city": "Alaverdi",
+        "country": "Georgia",
+        "architect": "Surgula Studio",
+        "area": "3000 m²",
+        "year": "2026",
+        "image_count": 35
       },
-      "strong_heat": true,
+      "strong_heat": false,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1448 次"
+        "ArchDaily 首页第 8 位"
       ],
-      "views": 1448,
-      "heat_rank": 11,
       "is_project": true,
-      "btype": null,
-      "region": "四川",
-      "city": "",
-      "architect": "相对建筑",
-      "heat_score": 16.8,
-      "quality_score": 30.4,
-      "score": 47.2,
+      "btype": "酒店",
+      "region": "Georgia",
+      "city": "Alaverdi",
+      "architect": "Surgula Studio",
+      "heat_score": 15.6,
+      "quality_score": 36.0,
+      "score": 51.6,
       "reasons": [
-        "热度 16.8：谷德 7 天最热 第 11 名 · 阅读 1448 次→16.8",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「四川」+3；封面图+2"
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「酒店」+3；地域「Georgia」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
     },
@@ -317,40 +319,40 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Dancing Turtle & Snail / Chiangmai Life Architects",
-      "url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
-      "cover": "https://images.adsttc.com/media/images/6b25/6087/3184/a500/0113/94ef/newsletter/Dancing_Turtle_and_Snail_14.jpg?1797611695",
-      "summary": "December 23 © Markus Roselieb + 29 Hospitality Architecture • Chiang Mai, Thailand Architects: Chiangmai Life Architects Area Area of this architecture project Area: 420 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Treated Bamboo https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangma",
-      "published_at": "2026-12-23T20:00:00+08:00",
-      "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "title": "Curro Edenvale / BPAS Architect",
+      "url": "https://www.archdaily.com/1190718/curro-edenvale-bpas-architect",
+      "cover": "https://images.adsttc.com/media/images/6b2a/86ae/3184/a500/0113/a14f/newsletter/Edu-Hub.jpg?1797949131",
+      "summary": "December 24 Videos © 3Sixty Photography + 23 Schools • Edenvale, South Africa Architects: BPAS Architects Area Area of this architecture project Area: 1000 m² Year Completion year of this architecture project Year: 2024 Manufacturers Brands with products used in this architecture project Manufacturers: Vertical Saflok Cladding https://www.archdaily.com/1190718/curro-edenvale-bpas-architect Miwa Ne",
+      "published_at": "2026-12-24T16:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "photographer": "Markus Roselieb",
-        "image_count": 29,
-        "city": "Chiang Mai",
-        "country": "Thailand",
-        "architect": "Chiangmai Life Architects",
-        "area": "420 m²",
-        "year": "2026",
+        "photographer": "3Sixty Photography",
+        "image_count": 23,
+        "city": "Edenvale",
+        "country": "South",
+        "architect": "BPAS Architects",
+        "area": "1000 m²",
+        "year": "2024",
         "brands": [
-          "Treated Bamboo"
+          "Vertical Saflok Cladding"
         ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 8 位"
+        "ArchDaily 首页第 14 位"
       ],
       "is_project": true,
-      "btype": "医疗",
-      "region": "泰国",
-      "city": "Chiang Mai",
-      "architect": "Chiangmai Life Architects",
-      "heat_score": 15.6,
+      "btype": "教育",
+      "region": "South",
+      "city": "Edenvale",
+      "architect": "BPAS Architects",
+      "heat_score": 10.1,
       "quality_score": 40.0,
-      "score": 55.6,
+      "score": 50.1,
       "reasons": [
-        "热度 15.6：ArchDaily 首页第 8 位→15.6",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集29张+8；类型「医疗」+3；地域「泰国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「教育」+3；地域「South」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 6
     },
@@ -358,21 +360,20 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Sun Rock / MVRDV",
-      "url": "https://www.archdaily.com/1190564/sun-rock-mvrdv",
-      "cover": "https://images.adsttc.com/media/images/6b25/3b7d/b201/a301/8a6b/f9f2/newsletter/sun-rock-mvrdv_3.jpg?1797602205",
-      "summary": "December 23 © Shephotoerd + 24 Workshop , Warehouse , Office buildings • Haipu Village, Taiwan Architects: MVRDV Area Area of this architecture project Area: 12900 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190564/sun-rock-mvrdv Andreas Luco Read more »",
-      "published_at": "2026-12-23T19:00:00+08:00",
-      "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
+      "title": "Delft Student Rowing Association Laga | Circular clubhouse / de Architekten Cie",
+      "url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+      "cover": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fceb/medium_jpg/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_04.jpg?1797436878",
+      "summary": "December 24 © de Architekten Cie. B.V. / Photographer Ernst van Raaphorst + 24 Sports Architecture , Recreation & Training • Delft, The Netherlands Architects: de Architekten Cie Area Area of this architecture project Area: 2250 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-c",
+      "published_at": "2026-12-24T19:00:00+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "photographer": "Shephotoerd",
-        "image_count": 24,
-        "city": "Haipu Village",
-        "country": "Taiwan",
-        "architect": "MVRDV",
-        "area": "12900 m²",
-        "year": "2026"
+        "city": "Delft",
+        "country": "The",
+        "architect": "de Architekten Cie",
+        "area": "2250 m²",
+        "year": "2026",
+        "image_count": 30
       },
       "strong_heat": false,
       "heat_labels": [
@@ -380,102 +381,77 @@
       ],
       "is_project": true,
       "btype": "住宅",
-      "region": "Taiwan",
-      "city": "Haipu Village",
-      "architect": "MVRDV",
+      "region": "The",
+      "city": "Delft",
+      "architect": "de Architekten Cie",
       "heat_score": 13.8,
-      "quality_score": 40.0,
-      "score": 53.8,
+      "quality_score": 36.0,
+      "score": 49.8,
       "reasons": [
         "热度 13.8：ArchDaily 首页第 10 位→13.8",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集24张+8；知名事务所+6；类型「住宅」+3；地域「Taiwan」+3；封面图+2；含面积数据+2"
+        "质量 36.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「The」+3；封面图+2；含面积数据+2"
       ],
       "rank": 7
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
+      "source": "有方空间",
+      "weight": 0.8,
       "lang": "zh",
-      "title": "Fidar 住宅 / Jemma Chidiac Architects",
-      "url": "https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects",
-      "cover": "https://images.adsttc.com/media/images/6b29/3be6/3184/a500/0113/98e0/newsletter/WR03524.jpg?1797864523",
-      "summary": "十二月 23 © Walid Rashid + 22 • Fidar, 黎巴嫩 建筑师: Jemma Chidiac Architects 面积 该建筑项目的领域 面积: 600 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 https://www.archdaily.cn/zh/1190698/fidar-zhu-zhai-jemma-chidiac-architects Miwa Negoro 阅读更多 »",
-      "published_at": "2026-12-23T16:00:00+08:00",
-      "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
-      "alt_url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
-      "bilingual": true,
+      "title": "南京兴卫村社区综合服务中心：耐候先行，形随性能 / 集筑建筑工作室",
+      "url": "https://www.archiposition.com/items/fd93c507ba",
+      "cover": "https://image.archiposition.com/2026/12/31798091375.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "关注建筑与邻里环境的矛盾与融合，以热工、耐候、结构等性能逻辑驱动建筑表达。",
+      "published_at": "2026-12-24T14:18:58+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "photographer": "Walid Rashid",
-        "image_count": 22,
-        "city": "Fidar",
-        "country": "黎巴嫩",
-        "architect": "Jemma Chidiac Architects",
-        "area": "600 m²",
-        "year": "2025"
+        "area": "3555.38 m²"
       },
       "strong_heat": false,
-      "heat_labels": [
-        "ArchDaily中国 首页第 12 位"
-      ],
+      "heat_labels": [],
       "is_project": true,
-      "btype": "住宅",
-      "region": "黎巴嫩",
-      "city": "Fidar",
-      "architect": "Jemma Chidiac Architects",
-      "heat_score": 9.4,
-      "quality_score": 40.0,
-      "score": 49.4,
+      "btype": "公共",
+      "region": "形随性能",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
-        "热度 9.4：ArchDaily中国 首页第 12 位→5.4；中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集22张+8；类型「住宅」+3；地域「黎巴嫩」+3；封面图+2；含面积数据+2"
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「公共」+3；地域「形随性能」+3；封面图+2"
       ],
       "rank": 8
     },
     {
-      "source": "ArchDaily",
-      "weight": 1.0,
-      "lang": "zh",
-      "title": "K 别墅 / KIRYU ATELIER + T Architects Co.",
-      "url": "https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co",
-      "cover": "https://images.adsttc.com/media/images/65dc/a04f/d898/3c5e/912b/d892/newsletter/villa-k-kiryu-atelier-plus-t-architects-co_15.jpg?1708957789",
-      "summary": "十二月 23 图片由 KIRYU ATELIER + T Architects Co. 提供 + 14 • Toyota, 日本 建筑师: KIRYU ATELIER , T Architects Co. 面积 该建筑项目的领域 面积: 435 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Dornbracht , FLOS , ADVAM , Jaxson , SK Kaken , +1 Yamagiwa Lighting -1 https://www.archdaily.cn/zh/1169434/k-bie-shu-kiryu-atelier-plus-t-architects-co Hana Abdel 阅读更多 »",
-      "published_at": "2026-12-23T23:00:00+08:00",
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "snøhetta and batlleiroig win competition for liceu mar, a cultural landmark on barcelona’s waterfront",
+      "url": "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront-designboom-700-500x400-22b08q85r699.jpg",
+      "summary": "snøhetta &amp; batlleiroig win competition for liceu mar in barcelona &nbsp; The team led by Snøhetta and Batlleiroig wins the international architecture and urban design competition for Liceu Mar, a new cultural venue on Barcelona’s Mediterranean waterfront . Titled Ona de Llum (Wave of Light), the proposal will transform the Moll d’Espanya at Port Vell into a cultural destination combining a new",
+      "published_at": "2026-12-23T18:56:15+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
-      "alt_url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
-      "bilingual": true,
+      "last_seen": "2026-12-25T10:19:41+08:00",
       "meta": {
-        "city": "Toyota",
-        "country": "日本",
-        "architect": "KIRYU ATELIER , T Architects Co.",
-        "area": "435 m²",
-        "year": "2023",
-        "brands": [
-          "Dornbracht",
-          "FLOS",
-          "ADVAM",
-          "Jaxson",
-          "SK Kaken",
-          "+1 Yamagiwa Lighting -1"
-        ],
-        "image_count": 22
+        "area": "46,000 m²"
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 5 位"
+        "Designboom 首页第 4 位"
       ],
-      "is_project": true,
-      "btype": "住宅",
-      "region": "日本",
-      "city": "Toyota",
-      "architect": "KIRYU ATELIER , T Architects Co.",
-      "heat_score": 12.3,
-      "quality_score": 37.0,
-      "score": 49.3,
+      "is_project": false,
+      "btype": "文化",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 10.5,
+      "quality_score": 20.6,
+      "score": 31.1,
       "reasons": [
-        "热度 12.3：ArchDaily中国 首页第 5 位→8.3；中英双版+4",
-        "质量 37.0：建成项目格式+18；站点权重1.00→8.0；类型「住宅」+3；地域「日本」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 10.5：Designboom 首页第 4 位→10.5",
+        "质量 20.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；封面图+2"
       ],
       "rank": 9
     },
@@ -483,27 +459,30 @@
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
-      "title": "苏州第一丝厂改造，织补新旧空间 / 日清设计",
-      "url": "https://www.archiposition.com/items/0e098ea8b4",
-      "cover": "https://image.archiposition.com/2026/12/101797989356.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "以“丝”为引，以“织补”作答，完成从缫丝车间到城市文化引擎的蜕变。",
-      "published_at": "2026-12-23T11:17:05+08:00",
-      "first_seen": "2026-12-23T12:01:30+08:00",
-      "last_seen": "2026-12-24T12:08:04+08:00",
-      "meta": {},
+      "title": "新作丨三维城市主义：高雄港旅运中心 / RUR Architecture DPC",
+      "url": "https://www.archiposition.com/items/f6e5f5c2c2",
+      "cover": "https://image.archiposition.com/2026/12/41798016829.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将邮轮码头、办公塔楼与公共空间的功能无缝融合。",
+      "published_at": "2026-12-23T17:19:44+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-25T10:19:41+08:00",
+      "meta": {
+        "area": "36,880 m²",
+        "year": "2023"
+      },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": "改造",
-      "region": "织补新旧空间",
+      "btype": "办公",
+      "region": null,
       "city": "",
-      "architect": "日清设计",
+      "architect": "RUR Architecture DPC",
       "heat_score": 0.0,
-      "quality_score": 32.4,
-      "score": 32.4,
+      "quality_score": 29.4,
+      "score": 29.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「改造」+3；地域「织补新旧空间」+3；封面图+2"
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「办公」+3；封面图+2"
       ],
       "rank": 10
     }
