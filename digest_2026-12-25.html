@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#1e293b"/>
+<meta name="format-detection" content="telephone=no"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="建筑案例日报"/>
+<link rel="manifest" href="manifest.json"/>
+<title>近 7 天（2026-12-19 ~ 2026-12-25）最热 · 每日建筑案例</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#eef1f6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",
+       "Microsoft YaHei","Helvetica Neue",sans-serif;color:#0f172a;padding:20px 12px 40px;
+       -webkit-text-size-adjust:100%}
+  .wrap{max-width:420px;margin:0 auto}
+  .wrap.wide{max-width:760px}
+  .hd{background:#1e293b;color:#fff;border-radius:18px;padding:20px 18px;margin-bottom:12px}
+  .hd h1{font-size:20px;letter-spacing:.5px}
+  .hd .sub{font-size:12px;opacity:.75;margin-top:6px;line-height:1.7}
+  .stats{display:flex;gap:8px;margin-top:12px}
+  .stat{background:rgba(255,255,255,.14);border-radius:10px;padding:7px 10px;
+        font-size:11px;line-height:1.5;flex:1}
+  .stat b{display:block;font-size:16px;font-weight:700}
+  .nav{display:flex;gap:8px;margin-bottom:14px}
+  .nav a{flex:1;text-align:center;background:#fff;border-radius:10px;padding:9px 4px;
+         font-size:12px;color:#334155;text-decoration:none;
+         box-shadow:0 1px 3px rgba(15,23,42,.07)}
+  .nav a.on{background:#1e293b;color:#fff}
+  .card{background:#fff;border-radius:16px;overflow:hidden;margin-bottom:14px;color:inherit;
+        position:relative;-webkit-tap-highlight-color:transparent;cursor:pointer;
+        box-shadow:0 1px 3px rgba(15,23,42,.08),0 8px 24px rgba(15,23,42,.06)}
+  .card:active{transform:scale(.99)}
+  .rank{position:absolute;top:10px;left:10px;z-index:2;background:rgba(15,23,42,.82);
+        color:#fff;width:26px;height:26px;border-radius:9px;font-size:13px;font-weight:700;
+        display:flex;align-items:center;justify-content:center}
+  .pic{aspect-ratio:3/2;background:#e2e8f0;overflow:hidden;position:relative}
+  .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .pic.bad img{display:none}
+  .pic.bad:after{content:"图片暂不可用";position:absolute;inset:0;display:flex;
+        align-items:center;justify-content:center;color:#94a3b8;font-size:12px}
+  .pic.none{aspect-ratio:auto;height:120px}
+  .pic.none:after{content:"暂无图片";position:absolute;inset:0;display:flex;
+        align-items:center;justify-content:center;color:#94a3b8;font-size:12px}
+  .body{padding:14px}
+  .title{font-size:16px;font-weight:600;line-height:1.45;margin-bottom:6px}
+  .title a{color:inherit;text-decoration:none}
+  .arch{font-size:12px;color:#64748b;margin-bottom:8px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+  .chip{font-size:11px;background:#f1f5f9;border-radius:6px;padding:3px 7px}
+  .foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .src{font-size:11px;color:#fff;border-radius:6px;padding:3px 8px}
+  .score{font-size:11px;color:#94a3b8;margin-right:auto}
+  .mini{font-size:11px;color:#334155;background:#f1f5f9;border:0;border-radius:6px;
+        padding:4px 9px;cursor:pointer;text-decoration:none;line-height:1.6}
+  .mini:active{background:#e2e8f0}
+  .mini.faved{background:#1e293b;color:#fff}
+  .more{display:none;margin-top:12px;border-top:1px dashed #e2e8f0;padding-top:12px}
+  .more.open{display:block}
+  .kv{display:flex;font-size:12px;line-height:1.9}
+  .kv b{font-weight:400;color:#94a3b8;width:66px;flex:none}
+  .kv span{color:#334155}
+  .why{margin-top:10px;font-size:11px;color:#64748b;line-height:1.8}
+  .why b{color:#334155;font-weight:600;display:block;margin-bottom:4px}
+  .ft{text-align:center;font-size:11px;color:#94a3b8;line-height:1.9;padding:8px}
+  .ft-link{color:#2563eb;text-decoration:none;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hd">
+    <h1>每日建筑案例 · Top 10</h1>
+    <div class="sub"><b>近 7 天（2026-12-19 ~ 2026-12-25）</b>最热的案例<br/>排序以热度为主，质量为底线过滤<br/>
+      页面更新于 2026-12-26 10:09:47 · 每天 06:00 / 08:00 自动更新<br/>ArchDaily 92 · ArchDaily中国 89 · 谷德设计网 55 · Dezeen 34 · Designboom 6 · 有方空间 23 · 建筑学院 0<br/>窗口内 299 条候选，其中 44 条命中热度信号</div>
+    <div class="stats">
+      <div class="stat"><b>299</b>候选</div>
+      <div class="stat"><b>176</b>去重后</div>
+      <div class="stat"><b>7</b>过滤噪音</div>
+    </div>
+  </div>
+  <div class="nav"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="library.html">灵感库</a><a href="awards.html">建筑奖项</a></div>
+  
+    <div class="card" data-url="https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm">
+      <div class="rank">1</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/ymtavern26-cover-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm" target="_blank" rel="noopener">硬米酒馆，成都 / YOUNG 本样设计</a></div>
+        <div class="arch">设计：YOUNG 本样设计</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 6 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,756 次</span><span class="chip" style="color:#0f766e">地域 成都</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,756 次</span>
+          <button type="button" class="mini" data-more="m026176de2abf">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm"
+            data-t="硬米酒馆，成都 / YOUNG 本样设计" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/ymtavern26-cover-472x303.jpg" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m026176de2abf"><div class="kv"><b>所在地</b><span>成都</span></div><div class="kv"><b>摘要</b><span>建筑 从符号到场域 2026.12.24 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 63 分</b><div>· 热度 32.5：谷德 7 天最热 第 6 名 · 阅读 1756 次→32.5</div><div>· 质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「成都」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm">
+      <div class="rank">2</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/dishuiwm261223-cover-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm" target="_blank" rel="noopener">临港滴水湖庆典广场改造，上海 / 魏玛设计</a></div>
+        <div class="arch">设计：魏玛设计</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 10 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,391 次</span><span class="chip" style="color:#334155">类型 景观</span><span class="chip" style="color:#0f766e">地域 上海</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,391 次</span>
+          <button type="button" class="mini" data-more="mb45cc5d38947">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm"
+            data-t="临港滴水湖庆典广场改造，上海 / 魏玛设计" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/dishuiwm261223-cover-472x303.jpg" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="mb45cc5d38947"><div class="kv"><b>摄影</b><span>IAM Photography</span></div><div class="kv"><b>所在地</b><span>上海</span></div><div class="kv"><b>摘要</b><span>景观 中轴留仪式，两侧做日常 2026.12.24 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 59 分</b><div>· 热度 25.8：谷德 7 天最热 第 10 名 · 阅读 1391 次→25.8</div><div>· 质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm">
+      <div class="rank">3</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/002-ahr-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm" target="_blank" rel="noopener">多彩贵州城“黔灵之舟”更新，贵阳 / 重庆市建筑工程设计院</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 11 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,389 次</span><span class="chip" style="color:#334155">类型 改造</span><span class="chip" style="color:#0f766e">地域 贵阳</span><span class="chip" style="color:#b45309">建成 2026</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,389 次</span>
+          <button type="button" class="mini" data-more="m670fd961ddbf">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm"
+            data-t="多彩贵州城“黔灵之舟”更新，贵阳 / 重庆市建筑工程设计院" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/002-ahr-472x303.jpg" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m670fd961ddbf"><div class="kv"><b>建成年份</b><span>2026 年</span></div><div class="kv"><b>所在地</b><span>贵阳</span></div><div class="kv"><b>摘要</b><span>建筑 从西江千户苗寨的层叠屋檐中汲取灵感 2026.12.24 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 59 分</b><div>· 热度 25.7：谷德 7 天最热 第 11 名 · 阅读 1389 次→25.7</div><div>· 质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「贵阳」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.gooood.cn/shenzhen-xiangmi-lake-park-landscape-design-by-scut.htm">
+      <div class="rank">4</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/2-b2b-472x303.png" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/shenzhen-xiangmi-lake-park-landscape-design-by-scut.htm" target="_blank" rel="noopener">深圳香蜜湖公园景观设计，广东 / 华南理工大学建筑设计研究院有限公司</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 12 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,382 次</span><span class="chip" style="color:#334155">类型 教育</span><span class="chip" style="color:#0f766e">地域 广东</span><span class="chip" style="color:#b45309">建成 2026</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,382 次</span>
+          <button type="button" class="mini" data-more="m759edb712d56">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/shenzhen-xiangmi-lake-park-landscape-design-by-scut.htm"
+            data-t="深圳香蜜湖公园景观设计，广东 / 华南理工大学建筑设计研究院有限公司" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/2-b2b-472x303.png" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/shenzhen-xiangmi-lake-park-landscape-design-by-scut.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m759edb712d56"><div class="kv"><b>建成年份</b><span>2026 年</span></div><div class="kv"><b>所在地</b><span>广东</span></div><div class="kv"><b>摘要</b><span>景观 2.7公里环湖步道串起香蜜八景，重连城市记忆与湖岸生境 2026.12.17 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 59 分</b><div>· 热度 25.6：谷德 7 天最热 第 12 名 · 阅读 1382 次→25.6</div><div>· 质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「广东」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten">
+      <div class="rank">5</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/newsletter/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten" target="_blank" rel="noopener">Farmhouse Transformation / Wenink Holtkamp Architecten</a></div>
+        <div class="arch">设计：Wenink Holtkamp Architecten</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 6 位</span><span class="chip" style="color:#334155">类型 住宅</span><span class="chip" style="color:#0f766e">地域 荷兰</span><span class="chip" style="color:#7c3aed">面积 495 m²</span><span class="chip" style="color:#b45309">建成 2022</span><span class="chip" style="color:#475569">图 23 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 57 分</span>
+          <button type="button" class="mini" data-more="ma3318ffc54af">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten"
+            data-t="Farmhouse Transformation / Wenink Holtkamp Architecten" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/newsletter/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="ma3318ffc54af"><div class="kv"><b>建筑面积</b><span>495 m²</span></div><div class="kv"><b>建成年份</b><span>2022 年</span></div><div class="kv"><b>图集</b><span>23 张</span></div><div class="kv"><b>摄影</b><span>Tim Van de Velde</span></div><div class="kv"><b>所在地</b><span>荷兰</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;Glazing Vision&#x27;, &#x27;VELUX Group&#x27;, &#x27;Keller&#x27;, &#x27;Rockwool International A/S&#x27;, &#x27;Schüco&#x27;, &#x27;+1 Sky-Fram&#x27;]</span></div><div class="kv"><b>摘要</b><span>December 25 © Tim Van de Velde + 23 Houses , Renovation • The Netherlands Architects: Wenink Holtkamp Architecten Area Area of this architecture project Area: 495 m² Year Completion year of this archi…</span></div><div class="why"><b>为什么推荐 · 合计 57 分</b><div>· 热度 17.4：ArchDaily 首页第 6 位→17.4</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「住宅」+3；地域「荷兰」+3；封面图+2；含面积数据+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates">
+      <div class="rank">6</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b2b/b362/70ad/ec54/dd7e/fa0f/newsletter/vidhyashram-global-school-shanmugam-associates_1.jpg?1798026115" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates" target="_blank" rel="noopener">Vidhyashram Global School / Shanmugam Associates</a></div>
+        <div class="arch">设计：Shanmugam Associates</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 9 位</span><span class="chip" style="color:#334155">类型 教育</span><span class="chip" style="color:#0f766e">地域 印度</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 15 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 55 分</span>
+          <button type="button" class="mini" data-more="m00dce913ef24">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates"
+            data-t="Vidhyashram Global School / Shanmugam Associates" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b2b/b362/70ad/ec54/dd7e/fa0f/newsletter/vidhyashram-global-school-shanmugam-associates_1.jpg?1798026115" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m00dce913ef24"><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>15 张</span></div><div class="kv"><b>摄影</b><span>VINAY PANJWANI</span></div><div class="kv"><b>所在地</b><span>Jodhpur / India</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;Basant Furniture&#x27;, &#x27;Cera&#x27;, &#x27;Havells&#x27;, &#x27;JSW&#x27;, &#x27;Saint Gobain India&#x27;]</span></div><div class="kv"><b>摘要</b><span>December 25 © VINAY PANJWANI + 15 Schools • Jodhpur, India Architects: Shanmugam Associates Area Area of this architecture project Area: 40000 ft² Year Completion year of this architecture project Yea…</span></div><div class="why"><b>为什么推荐 · 合计 55 分</b><div>· 热度 14.7：ArchDaily 首页第 9 位→14.7</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「教育」+3；地域「印度」+3；封面图+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1190700/snam-headquarters-piuarch">
+      <div class="rank">7</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b2a/6bdf/3184/a500/0113/9df4/medium_jpg/Piuarch_Snam_Headquarters_ph._Piuarch_05.jpg?1797942275" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1190700/snam-headquarters-piuarch" target="_blank" rel="noopener">Snam Headquarters / Piuarch</a></div>
+        <div class="arch">设计：Piuarch</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 11 位</span><span class="chip" style="color:#334155">类型 办公</span><span class="chip" style="color:#0f766e">地域 意大利</span><span class="chip" style="color:#7c3aed">面积 16500 m²</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 15 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 53 分</span>
+          <button type="button" class="mini" data-more="m31471509b9d7">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1190700/snam-headquarters-piuarch"
+            data-t="Snam Headquarters / Piuarch" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b2a/6bdf/3184/a500/0113/9df4/medium_jpg/Piuarch_Snam_Headquarters_ph._Piuarch_05.jpg?1797942275" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1190700/snam-headquarters-piuarch" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m31471509b9d7"><div class="kv"><b>建筑面积</b><span>16500 m²</span></div><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>15 张</span></div><div class="kv"><b>摄影</b><span>Piuarch</span></div><div class="kv"><b>所在地</b><span>Milano / Italy</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;MARAZZI&#x27;, &#x27;41zero42&#x27;, &#x27;Kerakoll&#x27;, &#x27;Medit&#x27;, &#x27;Pavitech&#x27;]</span></div><div class="kv"><b>摘要</b><span>December 25 © Piuarch + 15 Offices , Office buildings • Milano, Italy Architects: Piuarch Area Area of this architecture project Area: 16500 m² Year Completion year of this architecture project Year: …</span></div><div class="why"><b>为什么推荐 · 合计 53 分</b><div>· 热度 12.8：ArchDaily 首页第 11 位→12.8</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「办公」+3；地域「意大利」+3；封面图+2；含面积数据+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects">
+      <div class="rank">8</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/newsletter/1_Facade_Ukara_Studio.jpg?1797858606" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects" target="_blank" rel="noopener">Omahdesa House / Hikmatyar Aziz Architects</a></div>
+        <div class="arch">设计：Hikmatyar Aziz Architects</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 14 位</span><span class="chip" style="color:#334155">类型 住宅</span><span class="chip" style="color:#0f766e">地域 Indonesia</span><span class="chip" style="color:#7c3aed">面积 130 m²</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 14 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 50 分</span>
+          <button type="button" class="mini" data-more="m37e6df7c3a16">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects"
+            data-t="Omahdesa House / Hikmatyar Aziz Architects" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/newsletter/1_Facade_Ukara_Studio.jpg?1797858606" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m37e6df7c3a16"><div class="kv"><b>建筑面积</b><span>130 m²</span></div><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>14 张</span></div><div class="kv"><b>摄影</b><span>Ukara Studio</span></div><div class="kv"><b>所在地</b><span>Yogyakarta / Indonesia</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;Toto&#x27;, &#x27;Schneider Electric&#x27;, &#x27;Philips&#x27;]</span></div><div class="kv"><b>摘要</b><span>December 25 © Ukara Studio + 14 Houses • Yogyakarta, Indonesia Architects: Hikmatyar Aziz Architects Area Area of this architecture project Area: 130 m² Year Completion year of this architecture proje…</span></div><div class="why"><b>为什么推荐 · 合计 50 分</b><div>· 热度 10.1：ArchDaily 首页第 14 位→10.1</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「住宅」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.designboom.com/architecture/top-10-public-spaces-2026">
+      <div class="rank">9</div>
+      <div class="pic"><img src="https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.designboom.com/architecture/top-10-public-spaces-2026" target="_blank" rel="noopener">TOP 10 Public Spaces of 2026</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">Designboom 首页第 3 位</span><span class="chip" style="color:#334155">类型 文化</span><span class="chip" style="color:#0f766e">地域 Los Angeles</span></div>
+        <div class="foot">
+          <span class="src" style="background:#7c3aed">Designboom</span>
+          <span class="score">综合 35 分</span>
+          <button type="button" class="mini" data-more="m141d5cee444f">详情</button>
+          <button type="button" class="mini" data-fav="https://www.designboom.com/architecture/top-10-public-spaces-2026"
+            data-t="TOP 10 Public Spaces of 2026" data-s="Designboom"
+            data-c="https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.designboom.com/architecture/top-10-public-spaces-2026" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m141d5cee444f"><div class="kv"><b>所在地</b><span>Los Angeles</span></div><div class="kv"><b>摘要</b><span>designboom’s top 10 public spaces of 2026 &amp;nbsp; It&amp;#8217;s been a big year for public architecture! Some of the most anticipated cultural buildings of the past decade have welcomed their first visito…</span></div><div class="why"><b>为什么推荐 · 合计 35 分</b><div>· 热度 11.0：Designboom 首页第 3 位→11.0</div><div>· 质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；地域「Los Angeles」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archiposition.com/items/377cbc123e">
+      <div class="rank">10</div>
+      <div class="pic"><img src="https://image.archiposition.com/2026/12/61798163864.png?x-oss-process=image/resize,m_fill,w_917,h_600" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archiposition.com/items/377cbc123e" target="_blank" rel="noopener">成都领克MEC汽车运动体验中心 / MUDA慕达建筑</a></div>
+        <div class="arch">设计：MUDA慕达建筑</div>
+        <div class="tags"><span class="chip" style="color:#334155">类型 体育</span><span class="chip" style="color:#0f766e">地域 成都</span><span class="chip" style="color:#7c3aed">面积 3884 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#0f766e">有方空间</span>
+          <span class="score">综合 32 分</span>
+          <button type="button" class="mini" data-more="ma2ec82186506">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archiposition.com/items/377cbc123e"
+            data-t="成都领克MEC汽车运动体验中心 / MUDA慕达建筑" data-s="有方空间"
+            data-c="https://image.archiposition.com/2026/12/61798163864.png?x-oss-process=image/resize,m_fill,w_917,h_600" data-d="2026-12-25">收藏</button>
+          <a class="mini" href="https://www.archiposition.com/items/377cbc123e" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="ma2ec82186506"><div class="kv"><b>建筑面积</b><span>3884 m²</span></div><div class="kv"><b>所在地</b><span>成都</span></div><div class="kv"><b>摘要</b><span>将领克性能车型的动感线条、连续曲面与精密细节转译为空间语言。</span></div><div class="why"><b>为什么推荐 · 合计 32 分</b><div>· 热度 0.0：无信号</div><div>· 质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「体育」+3；地域「成都」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+  <div class="ft">本页收录的是 <b>近 7 天（2026-12-19 ~ 2026-12-25）</b> 发布的案例，按热度排序<br/>热度 = 站方阅读排行（谷德「7 天最热」、Dezeen「Most popular」） + 各站首页曝光位次 + 多源转载 + 中英双版；质量（建成项目、资料完整度、事务所声望）只作底线过滤<br/>用「近 7 天」而非「昨天」：热度需要时间沉淀，当天发布的内容还没有任何阅读数据<br/>另有 2 条发布于该窗口之前、此刻仍挂在站方阅读榜上的热文，破例一并收录<br/>
+  数据来源：ArchDaily / ArchDaily中国 / 谷德设计网 / Dezeen / Designboom / 建筑学院<br/>
+  点卡片跳原文，点「详情」看完整数据与评分理由，点「收藏」存进灵感库<br/>
+  <a class="ft-link" href="library.html">打开全量灵感库（搜索 / 筛选 / 导出）›</a></div>
+</div>
+<script>
+var FAVKEY='adfav_v1';
+function favList(){try{return JSON.parse(localStorage.getItem(FAVKEY)||'[]')}catch(e){return []}}
+function favSave(a){try{localStorage.setItem(FAVKEY,JSON.stringify(a))}catch(e){}}
+function favHas(u){return favList().some(function(x){return x.u===u})}
+function favToggle(u,t,s,c,d){
+  var a=favList(),i=-1;
+  for(var k=0;k<a.length;k++){if(a[k].u===u){i=k;break}}
+  if(i>=0){a.splice(i,1)}else{a.push({u:u,t:t,s:s,c:c,d:d,at:Date.now()})}
+  favSave(a);
+  syncFavBtns();
+  return i<0;
+}
+function syncFavBtns(){
+  var bs=document.querySelectorAll('[data-fav]');
+  for(var i=0;i<bs.length;i++){
+    var b=bs[i],on=favHas(b.getAttribute('data-fav'));
+    b.textContent=on?'已收藏':'收藏';
+    b.className='mini'+(on?' faved':'');
+  }
+}
+document.addEventListener('click',function(e){
+  var t=e.target;
+  var more=t.closest?t.closest('[data-more]'):null;
+  if(more){
+    var box=document.getElementById(more.getAttribute('data-more'));
+    if(box){box.classList.toggle('open');more.textContent=box.classList.contains('open')?'收起':'详情';}
+    return;
+  }
+  var fb=t.closest?t.closest('[data-fav]'):null;
+  if(fb){
+    e.stopPropagation();
+    favToggle(fb.getAttribute('data-fav'),fb.getAttribute('data-t'),
+              fb.getAttribute('data-s'),fb.getAttribute('data-c'),fb.getAttribute('data-d'));
+    return;
+  }
+  if(t.closest&&t.closest('.more'))return;
+  if(t.closest&&t.closest('a'))return;
+  var card=t.closest?t.closest('[data-url]'):null;
+  if(card){window.open(card.getAttribute('data-url'),'_blank');}
+});
+syncFavBtns();
+</script>
+</body>
+</html>

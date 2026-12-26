@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-25",
+  "window_start": "2026-12-19",
+  "window_end": "2026-12-25",
+  "window_days": 7,
+  "generated_at": "2026-12-26T10:09:47+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-25",
+      "newest": "2026-12-26",
+      "hit": 92,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-26",
+      "hit": 89,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-19",
+      "newest": "2026-12-26",
+      "hit": 55,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-25",
+      "hit": 34,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 2,
+      "oldest": "2026-12-23",
+      "newest": "2026-12-25",
+      "hit": 6,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 15,
+      "oldest": "2026-12-22",
+      "newest": "2026-12-25",
+      "hit": 23,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 9,
+      "stale": true
+    }
+  ],
+  "candidate_count": 299,
+  "new_stored": 38,
+  "store_total": 3775,
+  "after_dedupe": 176,
+  "noise_count": 7,
+  "heat_signal_count": 97,
+  "heat_hit_count": 44,
+  "out_of_window_count": 2,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    },
+    {
+      "title": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn"
+    },
+    {
+      "title": "This week we launched our review of 2026",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/19/this-week-launched-review-2026"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "硬米酒馆，成都 / YOUNG 本样设计",
+      "url": "https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/ymtavern26-cover-472x303.jpg",
+      "summary": "建筑  从符号到场域 2026.12.24 收藏 分享",
+      "published_at": "2026-12-24T11:56:32+08:00",
+      "first_seen": "2026-12-24T12:08:04+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 6 名 · 阅读 1756 次"
+      ],
+      "views": 1756,
+      "heat_rank": 6,
+      "is_project": true,
+      "btype": null,
+      "region": "成都",
+      "city": "",
+      "architect": "YOUNG 本样设计",
+      "heat_score": 32.5,
+      "quality_score": 30.4,
+      "score": 62.9,
+      "reasons": [
+        "热度 32.5：谷德 7 天最热 第 6 名 · 阅读 1756 次→32.5",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「成都」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "临港滴水湖庆典广场改造，上海 / 魏玛设计",
+      "url": "https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/dishuiwm261223-cover-472x303.jpg",
+      "summary": "景观  中轴留仪式，两侧做日常 2026.12.24 收藏 分享",
+      "published_at": "2026-12-24T12:13:39+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "photographer": "IAM Photography"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1391 次"
+      ],
+      "views": 1391,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "景观",
+      "region": "上海",
+      "city": "",
+      "architect": "魏玛设计",
+      "heat_score": 25.8,
+      "quality_score": 33.4,
+      "score": 59.2,
+      "reasons": [
+        "热度 25.8：谷德 7 天最热 第 10 名 · 阅读 1391 次→25.8",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「上海」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "多彩贵州城“黔灵之舟”更新，贵阳 / 重庆市建筑工程设计院",
+      "url": "https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/002-ahr-472x303.jpg",
+      "summary": "建筑  从西江千户苗寨的层叠屋檐中汲取灵感 2026.12.24 收藏 分享",
+      "published_at": "2026-12-24T14:17:05+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "year": "2026"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1389 次"
+      ],
+      "views": 1389,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "改造",
+      "region": "贵阳",
+      "city": "",
+      "architect": "",
+      "heat_score": 25.7,
+      "quality_score": 33.4,
+      "score": 59.1,
+      "reasons": [
+        "热度 25.7：谷德 7 天最热 第 11 名 · 阅读 1389 次→25.7",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「改造」+3；地域「贵阳」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "深圳香蜜湖公园景观设计，广东 / 华南理工大学建筑设计研究院有限公司",
+      "url": "https://www.gooood.cn/shenzhen-xiangmi-lake-park-landscape-design-by-scut.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/2-b2b-472x303.png",
+      "summary": "景观  2.7公里环湖步道串起香蜜八景，重连城市记忆与湖岸生境 2026.12.17 收藏 分享",
+      "published_at": "2026-12-17T14:10:08+08:00",
+      "first_seen": "2026-12-18T09:20:00+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
+      "meta": {
+        "year": "2026"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1382 次"
+      ],
+      "views": 1382,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "教育",
+      "region": "广东",
+      "city": "",
+      "architect": "",
+      "heat_score": 25.6,
+      "quality_score": 33.4,
+      "score": 59.0,
+      "reasons": [
+        "热度 25.6：谷德 7 天最热 第 12 名 · 阅读 1382 次→25.6",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「教育」+3；地域「广东」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Farmhouse Transformation / Wenink Holtkamp Architecten",
+      "url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+      "cover": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/newsletter/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+      "summary": "December 25 © Tim Van de Velde + 23 Houses , Renovation • The Netherlands Architects: Wenink Holtkamp Architecten Area Area of this architecture project Area: 495 m² Year Completion year of this architecture project Year: 2022 Manufacturers Brands with products used in this architecture project Manufacturers: Glazing Vision , VELUX Group , Keller , Rockwool International A/S , Schüco , +1 Sky-Fram",
+      "published_at": "2026-12-25T23:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "photographer": "Tim Van de Velde",
+        "image_count": 23,
+        "architect": "Wenink Holtkamp Architecten",
+        "area": "495 m²",
+        "year": "2022",
+        "brands": [
+          "Glazing Vision",
+          "VELUX Group",
+          "Keller",
+          "Rockwool International A/S",
+          "Schüco",
+          "+1 Sky-Fram"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "荷兰",
+      "city": "",
+      "architect": "Wenink Holtkamp Architecten",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「住宅」+3；地域「荷兰」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Vidhyashram Global School / Shanmugam Associates",
+      "url": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates",
+      "cover": "https://images.adsttc.com/media/images/6b2b/b362/70ad/ec54/dd7e/fa0f/newsletter/vidhyashram-global-school-shanmugam-associates_1.jpg?1798026115",
+      "summary": "December 25 © VINAY PANJWANI + 15 Schools • Jodhpur, India Architects: Shanmugam Associates Area Area of this architecture project Area: 40000 ft² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Basant Furniture , Cera , Havells , JSW , Saint Gobain India https://www.archdaily.com/1190633/vidhyashram-g",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "photographer": "VINAY PANJWANI",
+        "image_count": 15,
+        "city": "Jodhpur",
+        "country": "India",
+        "architect": "Shanmugam Associates",
+        "year": "2025",
+        "brands": [
+          "Basant Furniture",
+          "Cera",
+          "Havells",
+          "JSW",
+          "Saint Gobain India"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": "教育",
+      "region": "印度",
+      "city": "Jodhpur",
+      "architect": "Shanmugam Associates",
+      "heat_score": 14.7,
+      "quality_score": 40.0,
+      "score": 54.7,
+      "reasons": [
+        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「教育」+3；地域「印度」+3；封面图+2；含材料厂家+1"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Snam Headquarters / Piuarch",
+      "url": "https://www.archdaily.com/1190700/snam-headquarters-piuarch",
+      "cover": "https://images.adsttc.com/media/images/6b2a/6bdf/3184/a500/0113/9df4/medium_jpg/Piuarch_Snam_Headquarters_ph._Piuarch_05.jpg?1797942275",
+      "summary": "December 25 © Piuarch + 15 Offices , Office buildings • Milano, Italy Architects: Piuarch Area Area of this architecture project Area: 16500 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: MARAZZI , 41zero42 , Kerakoll , Medit , Pavitech https://www.archdaily.com/1190700/snam-headquarters-piuarch Ni",
+      "published_at": "2026-12-25T19:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "photographer": "Piuarch",
+        "image_count": 15,
+        "city": "Milano",
+        "country": "Italy",
+        "architect": "Piuarch",
+        "area": "16500 m²",
+        "year": "2025",
+        "brands": [
+          "MARAZZI",
+          "41zero42",
+          "Kerakoll",
+          "Medit",
+          "Pavitech"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 11 位"
+      ],
+      "is_project": true,
+      "btype": "办公",
+      "region": "意大利",
+      "city": "Milano",
+      "architect": "Piuarch",
+      "heat_score": 12.8,
+      "quality_score": 40.0,
+      "score": 52.8,
+      "reasons": [
+        "热度 12.8：ArchDaily 首页第 11 位→12.8",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「办公」+3；地域「意大利」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Omahdesa House / Hikmatyar Aziz Architects",
+      "url": "https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-architects",
+      "cover": "https://images.adsttc.com/media/images/6b29/251e/3184/a500/0113/969d/newsletter/1_Facade_Ukara_Studio.jpg?1797858606",
+      "summary": "December 25 © Ukara Studio + 14 Houses • Yogyakarta, Indonesia Architects: Hikmatyar Aziz Architects Area Area of this architecture project Area: 130 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Toto , Schneider Electric , Philips https://www.archdaily.com/1190632/omahdesa-house-hikmatyar-aziz-ar",
+      "published_at": "2026-12-25T16:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "photographer": "Ukara Studio",
+        "image_count": 14,
+        "city": "Yogyakarta",
+        "country": "Indonesia",
+        "architect": "Hikmatyar Aziz Architects",
+        "area": "130 m²",
+        "year": "2025",
+        "brands": [
+          "Toto",
+          "Schneider Electric",
+          "Philips"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 14 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "Indonesia",
+      "city": "Yogyakarta",
+      "architect": "Hikmatyar Aziz Architects",
+      "heat_score": 10.1,
+      "quality_score": 40.0,
+      "score": 50.1,
+      "reasons": [
+        "热度 10.1：ArchDaily 首页第 14 位→10.1",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「住宅」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "TOP 10 public spaces of 2026",
+      "url": "https://www.designboom.com/architecture/top-10-public-spaces-2026",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
+      "summary": "designboom’s top 10 public spaces of 2026 &nbsp; It&#8217;s been a big year for public architecture! Some of the most anticipated cultural buildings of the past decade have welcomed their first visitors or offered a glimpse inside, from Frank Gehry&#8217;s Guggenheim Abu Dhabi to MAD&#8217;s futuristic museum in Los Angeles. Elsewhere, architects have worked on a much more intimate scale, with a t",
+      "published_at": "2026-12-25T05:35:27+08:00",
+      "first_seen": "2026-12-25T10:19:41+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": "Los Angeles",
+      "city": "",
+      "architect": "",
+      "heat_score": 11.0,
+      "quality_score": 23.6,
+      "score": 34.6,
+      "reasons": [
+        "热度 11.0：Designboom 首页第 3 位→11.0",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「文化」+3；地域「Los Angeles」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "成都领克MEC汽车运动体验中心 / MUDA慕达建筑",
+      "url": "https://www.archiposition.com/items/377cbc123e",
+      "cover": "https://image.archiposition.com/2026/12/61798163864.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将领克性能车型的动感线条、连续曲面与精密细节转译为空间语言。",
+      "published_at": "2026-12-25T10:50:25+08:00",
+      "first_seen": "2026-12-25T11:52:50+08:00",
+      "last_seen": "2026-12-26T10:09:40+08:00",
+      "meta": {
+        "area": "3884 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "体育",
+      "region": "成都",
+      "city": "",
+      "architect": "MUDA慕达建筑",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「体育」+3；地域「成都」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
