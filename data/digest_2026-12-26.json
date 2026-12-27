@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-26",
+  "window_start": "2026-12-20",
+  "window_end": "2026-12-26",
+  "window_days": 7,
+  "generated_at": "2026-12-27T09:20:06+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-25",
+      "newest": "2026-12-27",
+      "hit": 91,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 65,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-27",
+      "hit": 88,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-20",
+      "newest": "2026-12-27",
+      "hit": 54,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-17",
+      "newest": "2026-12-27",
+      "hit": 32,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 3,
+      "oldest": "2026-12-25",
+      "newest": "2026-12-26",
+      "hit": 7,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 15,
+      "oldest": "2026-12-22",
+      "newest": "2026-12-25",
+      "hit": 23,
+      "stale_days": 1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 10,
+      "stale": true
+    }
+  ],
+  "candidate_count": 295,
+  "new_stored": 21,
+  "store_total": 3796,
+  "after_dedupe": 171,
+  "noise_count": 5,
+  "heat_signal_count": 98,
+  "heat_hit_count": 45,
+  "out_of_window_count": 1,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "殷湾八十七号酒店，宁波 / WJ STUDIO 万境设计",
+      "url": "https://www.gooood.cn/yinwan-no-87-hotel-by-wj-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/002-gtk-472x303.jpg",
+      "summary": "建筑  倒扣的船形屋面串联山坡上的建筑 2026.12.21 收藏 分享",
+      "published_at": "2026-12-21T14:19:33+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "area": "4162.55 m²",
+        "photographer": "存在建筑、张锡"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1401 次"
+      ],
+      "views": 1401,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "酒店",
+      "region": "宁波",
+      "city": "",
+      "architect": "WJ STUDIO 万境设计",
+      "heat_score": 24.9,
+      "quality_score": 33.4,
+      "score": 58.3,
+      "reasons": [
+        "热度 24.9：谷德 7 天最热 第 12 名 · 阅读 1401 次→24.9",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「宁波」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "129ELL Row House Renovation in Sabadell / Vallribera Noray Arquitectes",
+      "url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+      "cover": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/newsletter/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
+      "summary": "December 25 © José Hevia + 23 Houses , Renovation • Sabadell, Spain Architects: Vallribera Noray Arquitectes Area Area of this architecture project Area: 154 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes Andreas Luco Read more »",
+      "published_at": "2026-12-26T04:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "photographer": "José Hevia",
+        "image_count": 23,
+        "city": "Sabadell",
+        "country": "Spain",
+        "architect": "Vallribera Noray Arquitectes",
+        "area": "154 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "西班牙",
+      "city": "Sabadell",
+      "architect": "Vallribera Noray Arquitectes",
+      "heat_score": 19.4,
+      "quality_score": 40.0,
+      "score": 59.4,
+      "reasons": [
+        "热度 19.4：ArchDaily 首页第 12 位→11.9；2 家媒体报道+7.5",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "The Green House: Lille Løren Park, Oslo / HRTB arkitekter",
+      "url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+      "cover": "https://images.adsttc.com/media/images/6b21/13b5/6815/5500/01df/f28e/medium_jpg/04__Ivan_Zivanovic.jpg?1797329888",
+      "summary": "December 26 © Ivan Zivanovic + 25 Residential Architecture , Housing • Grünerløkka, Norway Architects: HRTB arkitekter Area Area of this architecture project Area: 2770 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter Nina Vuga Read more »",
+      "published_at": "2026-12-26T23:00:00+08:00",
+      "first_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "photographer": "Ivan Zivanovic",
+        "image_count": 25,
+        "city": "Grünerløkka",
+        "country": "Norway",
+        "architect": "HRTB arkitekter",
+        "area": "2770 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "挪威",
+      "city": "Grünerløkka",
+      "architect": "HRTB arkitekter",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「挪威」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Cabin Karlsoy / Resell+Nicca",
+      "url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca",
+      "cover": "https://images.adsttc.com/media/images/6b21/175c/6815/5500/01df/f319/newsletter/3.jpg?1797330810",
+      "summary": "December 26 © Olav Resell + 17 Cabins & Lodges , Residential Architecture • Karlsoy, Norway Architects: Resell+Nicca Area Area of this architecture project Area: 90 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca Nina Vuga Read more »",
+      "published_at": "2026-12-26T19:00:00+08:00",
+      "first_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "photographer": "Olav Resell",
+        "image_count": 17,
+        "city": "Karlsoy",
+        "country": "Norway",
+        "architect": "Resell+Nicca",
+        "area": "90 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "挪威",
+      "city": "Karlsoy",
+      "architect": "Resell+Nicca",
+      "heat_score": 14.7,
+      "quality_score": 40.0,
+      "score": 54.7,
+      "reasons": [
+        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「挪威」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+      "url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+      "cover": "https://images.adsttc.com/media/images/6b2c/3ad5/3184/a500/0113/abb5/medium_jpg/01-b.jpg?1798060811",
+      "summary": "December 26 © Victoria Boffano + 21 Apartments • Montevideo, Uruguay Architects: ALVMTR , Beltrán Miceli Arquitectos Area Area of this architecture project Area: 1300 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos Valentina Díaz Read more »",
+      "published_at": "2026-12-26T08:00:00+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "photographer": "Victoria Boffano",
+        "image_count": 21,
+        "city": "Montevideo",
+        "country": "Uruguay",
+        "architect": "ALVMTR , Beltrán Miceli Arquitectos",
+        "area": "1300 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "Uruguay",
+      "city": "Montevideo",
+      "architect": "ALVMTR , Beltrán Miceli Arquitectos",
+      "heat_score": 13.8,
+      "quality_score": 40.0,
+      "score": 53.8,
+      "reasons": [
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；类型「住宅」+3；地域「Uruguay」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "圣方济各之巢，意大利 / 隈研吾建筑都市设计事务所",
+      "url": "https://www.gooood.cn/the-nest-of-saint-francis-by-kengo-kuma-associates.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/nest-kk-as-cover-472x303.jpg",
+      "summary": "景观  以柳枝编织一处冥想空间 2026.12.24 收藏 分享",
+      "published_at": "2026-12-24T10:47:20+08:00",
+      "first_seen": "2026-12-24T12:08:04+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "area": "15 m²",
+        "photographer": "Yacademy、Kengo Kuma & Associates"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "意大利",
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「景观」+3；地域「意大利」+3；封面图+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Alchemist办公室，荷兰 / FIRM Architects",
+      "url": "https://www.gooood.cn/the-alchemist-office-by-firm-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/11/alchemist-office-cover-472x303.jpg",
+      "summary": "建筑  以炼金术为灵感，让旧马厩焕发办公新生 2026.12.26 收藏 分享",
+      "published_at": "2026-12-26T08:30:16+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "area": "600 m²",
+        "year": "2022",
+        "photographer": "Giovanni Nardi"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "办公",
+      "region": "荷兰",
+      "city": "",
+      "architect": "FIRM Architects",
+      "heat_score": 0.0,
+      "quality_score": 33.4,
+      "score": 33.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「办公」+3；地域「荷兰」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "JICHIC服装店：升起的房子，空出的院子 / 多么工作室",
+      "url": "https://www.archiposition.com/items/9d2b4f853b",
+      "cover": "https://image.archiposition.com/2026/12/31798012098.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "故意拉长动线，舒展开的楼梯不多占用一层平面，成为独具特色的第三空间。",
+      "published_at": "2026-12-23T16:06:11+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {
+        "area": "378 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": null,
+      "region": "空出的院子",
+      "city": "",
+      "architect": "多么工作室",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「空出的院子」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "Sans Raison：厂房焕新多功能复合空间 / 山地土壤空间设计",
+      "url": "https://www.archiposition.com/items/5e5fd052ef",
+      "cover": "https://image.archiposition.com/2026/12/71797506332.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "保留原有结构、材料与器物，使不同时期的建筑痕迹在同一空间中得以共存。",
+      "published_at": "2026-12-21T10:22:22+08:00",
+      "first_seen": "2026-12-21T11:08:35+08:00",
+      "last_seen": "2026-12-24T12:08:04+08:00",
+      "meta": {
+        "area": "406 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "工业",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「工业」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "a closer look inside james turrell’s as seen below through the lens of david altrath",
+      "url": "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/closer-look-james-turrell-as-seen-below-lens-david-altrath-designboom-700-500x400-22b08q85r212.jpg",
+      "summary": "James Turrell’s Skyspace through David Altrath’s lens &nbsp; David Altrath explores James Turrell ’ s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Moving between the grass-covered landscape above ground and the circular concrete chamber below, his images ",
+      "published_at": "2026-12-26T19:50:46+08:00",
+      "first_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T09:19:58+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 3 位"
+      ],
+      "is_project": false,
+      "btype": "文化",
+      "region": "丹麦",
+      "city": "",
+      "architect": "",
+      "heat_score": 11.0,
+      "quality_score": 17.6,
+      "score": 28.6,
+      "reasons": [
+        "热度 11.0：Designboom 首页第 3 位→11.0",
+        "质量 17.6：站点权重0.82→6.6；类型「文化」+3；地域「丹麦」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
