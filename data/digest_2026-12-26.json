@@ -3,7 +3,7 @@
   "window_start": "2026-12-20",
   "window_end": "2026-12-26",
   "window_days": 7,
-  "generated_at": "2026-12-27T09:20:06+08:00",
+  "generated_at": "2026-12-27T11:27:46+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 295,
-  "new_stored": 21,
-  "store_total": 3796,
+  "new_stored": 2,
+  "store_total": 3798,
   "after_dedupe": 171,
   "noise_count": 5,
   "heat_signal_count": 98,
-  "heat_hit_count": 45,
+  "heat_hit_count": 43,
   "out_of_window_count": 1,
   "count": 10,
   "noise": [
@@ -123,27 +123,27 @@
       "summary": "建筑  倒扣的船形屋面串联山坡上的建筑 2026.12.21 收藏 分享",
       "published_at": "2026-12-21T14:19:33+08:00",
       "first_seen": "2026-12-22T11:12:40+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "area": "4162.55 m²",
         "photographer": "存在建筑、张锡"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1401 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1402 次"
       ],
-      "views": 1401,
+      "views": 1402,
       "heat_rank": 12,
       "is_project": true,
       "btype": "酒店",
       "region": "宁波",
       "city": "",
       "architect": "WJ STUDIO 万境设计",
-      "heat_score": 24.9,
+      "heat_score": 24.8,
       "quality_score": 33.4,
-      "score": 58.3,
+      "score": 58.2,
       "reasons": [
-        "热度 24.9：谷德 7 天最热 第 12 名 · 阅读 1401 次→24.9",
+        "热度 24.8：谷德 7 天最热 第 12 名 · 阅读 1402 次→24.8",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「酒店」+3；地域「宁波」+3；封面图+2"
       ],
       "rank": 1
@@ -158,7 +158,7 @@
       "summary": "December 25 © José Hevia + 23 Houses , Renovation • Sabadell, Spain Architects: Vallribera Noray Arquitectes Area Area of this architecture project Area: 154 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes Andreas Luco Read more »",
       "published_at": "2026-12-26T04:00:00+08:00",
       "first_seen": "2026-12-26T10:09:40+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "photographer": "José Hevia",
         "image_count": 23,
@@ -170,18 +170,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 12 位"
+        "ArchDaily 首页第 13 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "西班牙",
       "city": "Sabadell",
       "architect": "Vallribera Noray Arquitectes",
-      "heat_score": 19.4,
+      "heat_score": 18.5,
       "quality_score": 40.0,
-      "score": 59.4,
+      "score": 58.5,
       "reasons": [
-        "热度 19.4：ArchDaily 首页第 12 位→11.9；2 家媒体报道+7.5",
+        "热度 18.5：ArchDaily 首页第 13 位→11.0；2 家媒体报道+7.5",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集23张+8；类型「住宅」+3；地域「西班牙」+3；封面图+2；含面积数据+2"
       ],
       "rank": 2
@@ -196,7 +196,7 @@
       "summary": "December 26 © Ivan Zivanovic + 25 Residential Architecture , Housing • Grünerløkka, Norway Architects: HRTB arkitekter Area Area of this architecture project Area: 2770 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter Nina Vuga Read more »",
       "published_at": "2026-12-26T23:00:00+08:00",
       "first_seen": "2026-12-27T09:19:58+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "photographer": "Ivan Zivanovic",
         "image_count": 25,
@@ -208,18 +208,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 6 位"
+        "ArchDaily 首页第 7 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "挪威",
       "city": "Grünerløkka",
       "architect": "HRTB arkitekter",
-      "heat_score": 17.4,
+      "heat_score": 16.5,
       "quality_score": 40.0,
-      "score": 57.4,
+      "score": 56.5,
       "reasons": [
-        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "热度 16.5：ArchDaily 首页第 7 位→16.5",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「挪威」+3；封面图+2；含面积数据+2"
       ],
       "rank": 3
@@ -234,7 +234,7 @@
       "summary": "December 26 © Olav Resell + 17 Cabins & Lodges , Residential Architecture • Karlsoy, Norway Architects: Resell+Nicca Area Area of this architecture project Area: 90 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca Nina Vuga Read more »",
       "published_at": "2026-12-26T19:00:00+08:00",
       "first_seen": "2026-12-27T09:19:58+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "photographer": "Olav Resell",
         "image_count": 17,
@@ -246,18 +246,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 9 位"
+        "ArchDaily 首页第 10 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "挪威",
       "city": "Karlsoy",
       "architect": "Resell+Nicca",
-      "heat_score": 14.7,
+      "heat_score": 13.8,
       "quality_score": 40.0,
-      "score": 54.7,
+      "score": 53.8,
       "reasons": [
-        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集17张+5；类型「住宅」+3；地域「挪威」+3；封面图+2；含面积数据+2"
       ],
       "rank": 4
@@ -272,7 +272,7 @@
       "summary": "December 26 © Victoria Boffano + 21 Apartments • Montevideo, Uruguay Architects: ALVMTR , Beltrán Miceli Arquitectos Area Area of this architecture project Area: 1300 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos Valentina Díaz Read more »",
       "published_at": "2026-12-26T08:00:00+08:00",
       "first_seen": "2026-12-26T10:09:40+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "photographer": "Victoria Boffano",
         "image_count": 21,
@@ -284,18 +284,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 10 位"
+        "ArchDaily 首页第 11 位"
       ],
       "is_project": true,
       "btype": "住宅",
       "region": "Uruguay",
       "city": "Montevideo",
       "architect": "ALVMTR , Beltrán Miceli Arquitectos",
-      "heat_score": 13.8,
+      "heat_score": 12.8,
       "quality_score": 40.0,
-      "score": 53.8,
+      "score": 52.8,
       "reasons": [
-        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "热度 12.8：ArchDaily 首页第 11 位→12.8",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集21张+8；类型「住宅」+3；地域「Uruguay」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
@@ -310,7 +310,7 @@
       "summary": "景观  以柳枝编织一处冥想空间 2026.12.24 收藏 分享",
       "published_at": "2026-12-24T10:47:20+08:00",
       "first_seen": "2026-12-24T12:08:04+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "area": "15 m²",
         "photographer": "Yacademy、Kengo Kuma & Associates"
@@ -341,7 +341,7 @@
       "summary": "建筑  以炼金术为灵感，让旧马厩焕发办公新生 2026.12.26 收藏 分享",
       "published_at": "2026-12-26T08:30:16+08:00",
       "first_seen": "2026-12-26T10:09:40+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "area": "600 m²",
         "year": "2022",
@@ -373,7 +373,7 @@
       "summary": "故意拉长动线，舒展开的楼梯不多占用一层平面，成为独具特色的第三空间。",
       "published_at": "2026-12-23T16:06:11+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {
         "area": "378 m²"
       },
@@ -433,7 +433,7 @@
       "summary": "James Turrell’s Skyspace through David Altrath’s lens &nbsp; David Altrath explores James Turrell ’ s As Seen Below, the subterranean Skyspace at ARoS Aarhus Art Museum in Denmark, through a photographic series capturing its shifting relationship between architecture, light, and perception. Moving between the grass-covered landscape above ground and the circular concrete chamber below, his images ",
       "published_at": "2026-12-26T19:50:46+08:00",
       "first_seen": "2026-12-27T09:19:58+08:00",
-      "last_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-27T11:27:42+08:00",
       "meta": {},
       "strong_heat": false,
       "heat_labels": [
