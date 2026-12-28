@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-27",
+  "window_start": "2026-12-21",
+  "window_end": "2026-12-27",
+  "window_days": 7,
+  "generated_at": "2026-12-28T09:59:55+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-25",
+      "newest": "2026-12-28",
+      "hit": 92,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 66,
+      "oldest": "2026-11-23",
+      "newest": "2026-12-28",
+      "hit": 89,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-21",
+      "newest": "2026-12-28",
+      "hit": 53,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-27",
+      "hit": 32,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 5,
+      "oldest": "2026-12-25",
+      "newest": "2026-12-28",
+      "hit": 8,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 15,
+      "oldest": "2026-12-22",
+      "newest": "2026-12-25",
+      "hit": 23,
+      "stale_days": 2,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 11,
+      "stale": true
+    }
+  ],
+  "candidate_count": 297,
+  "new_stored": 21,
+  "store_total": 3819,
+  "after_dedupe": 169,
+  "noise_count": 5,
+  "heat_signal_count": 100,
+  "heat_hit_count": 48,
+  "out_of_window_count": 0,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "武汉岩际公园一期，湖北 / INCH因澈设计 + SWA",
+      "url": "https://www.gooood.cn/wuhan-yanji-park-phase-i-by-inch-design-and-swa.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-6gv-472x303.jpg",
+      "summary": "景观  大地褶皱，岩际起伏 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T15:58:59+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "photographer": "Chill Shine丘文三映"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1486 次"
+      ],
+      "views": 1486,
+      "heat_rank": 9,
+      "is_project": true,
+      "btype": "景观",
+      "region": "湖北",
+      "city": "",
+      "architect": "INCH因澈设计 + SWA",
+      "heat_score": 24.9,
+      "quality_score": 33.4,
+      "score": 58.3,
+      "reasons": [
+        "热度 24.9：谷德 7 天最热 第 9 名 · 阅读 1486 次→24.9",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「湖北」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "Estoril 3住宅，葡萄牙 / Fragmentos",
+      "url": "https://www.gooood.cn/estoril-3-house-by-fragmentos.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-nsp-472x303.png",
+      "summary": "建筑  一项在施工中途转为全新设计的改造工程 2026.12.22 收藏 分享",
+      "published_at": "2026-12-22T14:44:59+08:00",
+      "first_seen": "2026-12-23T10:03:53+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "area": "500 m²",
+        "year": "2022",
+        "photographer": "Fábio Cunha"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1472 次"
+      ],
+      "views": 1472,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "葡萄牙",
+      "city": "",
+      "architect": "Fragmentos",
+      "heat_score": 24.7,
+      "quality_score": 33.4,
+      "score": 58.1,
+      "reasons": [
+        "热度 24.7：谷德 7 天最热 第 10 名 · 阅读 1472 次→24.7",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「葡萄牙」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "[荒野之家 #143] 乌有乡，郑州 / 个个世界 Wiki World + 湖北联投美悦达酒店管理集团",
+      "url": "https://www.gooood.cn/black-bridge-cabin-wild-cabin-143-by-wiki-world-and-merryda.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-7li-472x303.jpg",
+      "summary": "建筑  芦苇荡里，三座木屋在暮色中亮起 2026.12.24 收藏 分享",
+      "published_at": "2026-12-24T12:01:47+08:00",
+      "first_seen": "2026-12-24T12:08:04+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "area": "256 m²",
+        "photographer": "存在建筑-建筑摄影( www.arch-exist.com )，Xhot"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1351 次"
+      ],
+      "views": 1351,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "郑州",
+      "city": "",
+      "architect": "",
+      "heat_score": 22.6,
+      "quality_score": 33.4,
+      "score": 56.0,
+      "reasons": [
+        "热度 22.6：谷德 7 天最热 第 11 名 · 阅读 1351 次→22.6",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「郑州」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "听地方Tīng圭塘河店，长沙 / 寮下建筑工作室",
+      "url": "https://www.gooood.cn/listenlocal-guitang-river-store-by-liaoxiao-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/tinggt261222-cover-472x303.jpg",
+      "summary": "建筑  声音与地方 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T14:18:47+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "brands": [
+          "Great Wall Stainless Steel",
+          "Fuqi Stone Art"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1330 次"
+      ],
+      "views": 1330,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "商业",
+      "region": "长沙",
+      "city": "",
+      "architect": "",
+      "heat_score": 22.3,
+      "quality_score": 33.4,
+      "score": 55.7,
+      "reasons": [
+        "热度 22.3：谷德 7 天最热 第 12 名 · 阅读 1330 次→22.3",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「长沙」+3；封面图+2"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "CITE LEOPARD / LOCALARCHITECTURE",
+      "url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+      "cover": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426",
+      "summary": "December 27 Videos © Matthieu Gafsou + 16 Mixed Use Architecture , Apartments • Carouge, Switzerland Architects: LOCALARCHITECTURE Area Area of this architecture project Area: 30400 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1189955/cite-leopard-localarchitecture Nina Vuga Read more »",
+      "published_at": "2026-12-27T19:00:00+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "photographer": "Matthieu Gafsou",
+        "image_count": 16,
+        "city": "Carouge",
+        "country": "Switzerland",
+        "architect": "LOCALARCHITECTURE",
+        "area": "30400 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 11 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "瑞士",
+      "city": "Carouge",
+      "architect": "LOCALARCHITECTURE",
+      "heat_score": 20.3,
+      "quality_score": 40.0,
+      "score": 60.3,
+      "reasons": [
+        "热度 20.3：ArchDaily 首页第 11 位→12.8；2 家媒体报道+7.5",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集16张+5；类型「住宅」+3；地域「瑞士」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Cohouse BoGard / Groep 3",
+      "url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+      "cover": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+      "summary": "December 27 © Klaas Verdru + 18 Residential Architecture , Housing , Coliving • Brugge, Belgium Architects: Groep 3 Area Area of this architecture project Area: 800 m² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Gemeengoed , Het Bouwhuis https://www.archdaily.com/1189718/cohouse-bogard-groep-3 Nina",
+      "published_at": "2026-12-27T23:00:00+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "photographer": "Klaas Verdru",
+        "image_count": 18,
+        "city": "Brugge",
+        "country": "Belgium",
+        "architect": "Groep 3",
+        "area": "800 m²",
+        "year": "2026",
+        "brands": [
+          "Gemeengoed",
+          "Het Bouwhuis"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "比利时",
+      "city": "Brugge",
+      "architect": "Groep 3",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集18张+5；类型「住宅」+3；地域「比利时」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Côté Bougie Flagship Store / Benhamou Studio",
+      "url": "https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b25/445b/3184/a500/0113/93d8/slideshow/01_Co_te__Bougie_-_Omar_Tajmouati.jpg?1797604487&format=webp&width=640&height=580",
+      "summary": "December 27 © Omar Tajmouati + 7 Retail Interiors • Casablanca, Morocco Architects: Benhamou Studio Area Area of this architecture project Area: 107 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190574/cote-bougie-flagship-store-benhamou-studio Miwa Negoro Read more »",
+      "published_at": "2026-12-27T10:00:00+08:00",
+      "first_seen": "2026-12-27T11:27:42+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "photographer": "Omar Tajmouati",
+        "image_count": 7,
+        "city": "Casablanca",
+        "country": "Morocco",
+        "architect": "Benhamou Studio",
+        "area": "107 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 12 位"
+      ],
+      "is_project": true,
+      "btype": "商业",
+      "region": "Morocco",
+      "city": "Casablanca",
+      "architect": "Benhamou Studio",
+      "heat_score": 11.9,
+      "quality_score": 40.0,
+      "score": 51.9,
+      "reasons": [
+        "热度 11.9：ArchDaily 首页第 12 位→11.9",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集7张+3；知名事务所+6；类型「商业」+3；地域「Morocco」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+      "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b16/d463/1c13/4b00/01b8/8496/slideshow/HFW1.jpg?1796658376&format=webp&width=640&height=580",
+      "summary": "December 26 Videos © PHX India + 15 Houses • Kochi, India Architects: MUAZ RAHMAN ARCHITECTS Area Area of this architecture project Area: 12000 ft² Year Completion year of this architecture project Year: 2026 Manufacturers Brands with products used in this architecture project Manufacturers: Technal , Miele , Dyson , Hybec , Kohler , +3 LIXIL , Mitubhusi , TKE Elevator -3 https://www.archdaily.com",
+      "published_at": "2026-12-27T06:00:00+08:00",
+      "first_seen": "2026-12-27T09:19:58+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "photographer": "PHX India",
+        "image_count": 15,
+        "city": "Kochi",
+        "country": "India",
+        "architect": "MUAZ RAHMAN ARCHITECTS",
+        "year": "2026",
+        "brands": [
+          "Technal",
+          "Miele",
+          "Dyson",
+          "Hybec",
+          "Kohler",
+          "+3 LIXIL"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "印度",
+      "city": "Kochi",
+      "architect": "MUAZ RAHMAN ARCHITECTS",
+      "heat_score": 11.0,
+      "quality_score": 40.0,
+      "score": 51.0,
+      "reasons": [
+        "热度 11.0：ArchDaily 首页第 13 位→11.0",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集15张+5；类型「住宅」+3；地域「印度」+3；封面图+2；含材料厂家+1"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "the best houses of 2026: 10 extraordinary examples of residential architecture",
+      "url": "https://www.designboom.com/architecture/top-10-private-houses-2026",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/fran-silvester-intersecting-cylinders-house-designboom-700-500x400-22b08q85r191.jpg",
+      "summary": "designboom’s top 10 private spaces of 2026 &nbsp; What makes a house worth coming home to? Throughout 2026, some of our favorite residential projects have challenged familiar ideas about domestic architecture. We&#8217;ve seen a house built from agricultural waste in New York, a Japanese home designed to move with its inhabitants, and a Norwegian cabin that borrows from centuries-old Viking boatbu",
+      "published_at": "2026-12-22T05:35:56+08:00",
+      "first_seen": "2026-12-22T11:12:40+08:00",
+      "last_seen": "2026-12-23T12:01:30+08:00",
+      "meta": {
+        "area": "50 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 10 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "New York",
+      "city": "",
+      "architect": "",
+      "heat_score": 7.5,
+      "quality_score": 23.6,
+      "score": 31.1,
+      "reasons": [
+        "热度 7.5：Designboom 首页第 10 位→7.5",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；地域「New York」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/faust-arquitetos-yokozuna-izakaya-traditional-japanese-izakaya-brazil-designboom-700-500x400-22b08q85r209.jpg",
+      "summary": "Ceramic tiles clad bar counter at Yokozuna Izakaya &nbsp; Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil , reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around a central counter. Reflecting conventional typologies, the counter anchors the layout and accommodates multiple modes of use, from seated dining facing the kitchen to standi",
+      "published_at": "2026-12-27T15:15:02+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-28T09:59:46+08:00",
+      "meta": {
+        "area": "45 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 4 位"
+      ],
+      "is_project": false,
+      "btype": null,
+      "region": "巴西",
+      "city": "",
+      "architect": "",
+      "heat_score": 10.5,
+      "quality_score": 14.6,
+      "score": 25.1,
+      "reasons": [
+        "热度 10.5：Designboom 首页第 4 位→10.5",
+        "质量 14.6：站点权重0.82→6.6；地域「巴西」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
