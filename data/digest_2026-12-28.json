@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-28",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-28",
+  "window_days": 7,
+  "generated_at": "2026-12-29T12:10:41+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-26",
+      "newest": "2026-12-29",
+      "hit": 93,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-24",
+      "newest": "2026-12-29",
+      "hit": 87,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-22",
+      "newest": "2026-12-29",
+      "hit": 51,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-29",
+      "hit": 29,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 5,
+      "oldest": "2026-12-26",
+      "newest": "2026-12-28",
+      "hit": 10,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 14,
+      "oldest": "2026-12-24",
+      "newest": "2026-12-29",
+      "hit": 23,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 12,
+      "stale": true
+    }
+  ],
+  "candidate_count": 293,
+  "new_stored": 58,
+  "store_total": 3880,
+  "after_dedupe": 167,
+  "noise_count": 5,
+  "heat_signal_count": 102,
+  "heat_hit_count": 47,
+  "out_of_window_count": 0,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    },
+    {
+      "title": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition"
+    },
+    {
+      "title": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "木市咖啡，无锡 / 上瑞元筑",
+      "url": "https://www.gooood.cn/mushi-cafe-by-s5-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001jpg-472x303.jpg",
+      "summary": "建筑  历史肌理与当代介入 2026.12.25 收藏 分享",
+      "published_at": "2026-12-25T17:04:34+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1589 次"
+      ],
+      "views": 1589,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": null,
+      "region": "无锡",
+      "city": "",
+      "architect": "上瑞元筑",
+      "heat_score": 23.6,
+      "quality_score": 30.4,
+      "score": 54.0,
+      "reasons": [
+        "热度 23.6：谷德 7 天最热 第 10 名 · 阅读 1589 次→23.6",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「无锡」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "听地方Tīng圭塘河店，长沙 / 寮下建筑工作室",
+      "url": "https://www.gooood.cn/listenlocal-guitang-river-store-by-liaoxiao-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/tinggt261222-cover-472x303.jpg",
+      "summary": "建筑  声音与地方 2026.12.23 收藏 分享",
+      "published_at": "2026-12-23T14:18:47+08:00",
+      "first_seen": "2026-12-24T10:21:01+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "brands": [
+          "Great Wall Stainless Steel",
+          "Fuqi Stone Art"
+        ]
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 11 名 · 阅读 1480 次"
+      ],
+      "views": 1480,
+      "heat_rank": 11,
+      "is_project": true,
+      "btype": "商业",
+      "region": "长沙",
+      "city": "",
+      "architect": "",
+      "heat_score": 21.9,
+      "quality_score": 33.4,
+      "score": 55.3,
+      "reasons": [
+        "热度 21.9：谷德 7 天最热 第 11 名 · 阅读 1480 次→21.9",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「长沙」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Stalk Tree-hugger Bar / RAD+ar (Research Artistic Design + architecture)",
+      "url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
+      "cover": "https://images.adsttc.com/media/images/6540/2bae/08e4/4451/26e5/5493/newsletter/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture_1.jpg?1698704315",
+      "summary": "December 28 © Mario Wibowo + 19 Hospitality Architecture , Restaurants & Bars • Jakarta, Indonesia Architects: RAD+ar (Research Artistic Design + architecture) Area Area of this architecture project Area: 900 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Toto , Serge Ferrari , Asahi glass , Gree A",
+      "published_at": "2026-12-28T23:00:00+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "photographer": "Mario Wibowo",
+        "image_count": 19,
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "architect": "RAD+ar (Research Artistic Design + architecture)",
+        "area": "900 m²",
+        "year": "2023",
+        "brands": [
+          "Toto",
+          "Serge Ferrari",
+          "Asahi glass",
+          "Gree A"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "医疗",
+      "region": "Indonesia",
+      "city": "Jakarta",
+      "architect": "RAD+ar (Research Artistic Design + architecture)",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；类型「医疗」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "Stalk Tree-hugger 酒吧 / RAD+ar (Research Artistic Design + architecture)",
+      "url": "https://www.archdaily.cn/zh/1175271/stalk-tree-hugger-jiu-ba-rad-plus-ar-research-artistic-design-plus-architecture",
+      "cover": "https://images.adsttc.com/media/images/6540/2bae/08e4/4451/26e5/5493/newsletter/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture_1.jpg?1698704315",
+      "summary": "十二月 28 © Mario Wibowo + 19 • Jakarta, 印度尼西亚 建筑师: RAD+ar (Research Artistic Design + architecture) 面积 该建筑项目的领域 面积: 900 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Toto , Serge Ferrari , Asahi glass , Gree Aircon https://www.archdaily.cn/zh/1175271/stalk-tree-hugger-jiu-ba-rad-plus-ar-research-artistic-design-plus-architecture Valeria Silva 阅读更多 »",
+      "published_at": "2026-12-28T23:00:00+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "alt_url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Mario Wibowo",
+        "image_count": 19,
+        "city": "Jakarta",
+        "country": "印度尼西亚",
+        "architect": "RAD+ar (Research Artistic Design + architecture)",
+        "area": "900 m²",
+        "year": "2023",
+        "brands": [
+          "Toto",
+          "Serge Ferrari",
+          "Asahi glass",
+          "Gree Aircon"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "印度尼西亚",
+      "city": "Jakarta",
+      "architect": "RAD+ar (Research Artistic Design + architecture)",
+      "heat_score": 11.9,
+      "quality_score": 39.0,
+      "score": 50.9,
+      "reasons": [
+        "热度 11.9：ArchDaily中国 首页第 6 位→7.9；中英双版+4",
+        "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；地域「印度尼西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "3.DRITTEL / STEINBAUER architektur+design",
+      "url": "https://www.archdaily.cn/zh/1190775/rittel-steinbauer-architektur-plus-design",
+      "cover": "https://images.adsttc.com/media/images/6b05/730a/94d7/ea00/019d/0562/newsletter/12_20260925-3Drittel-_MW-Architekturfotografie_GmbH-2.jpg?1795519426",
+      "summary": "十二月 28 © MW-Architekturfotografie + 24 • Wiener Neustadt, 奥地利 建筑师: STEINBAUER architektur+design 面积 该建筑项目的领域 面积: 370 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Josko , Rauter Concrete Solutions , Wohnbeton https://www.archdaily.cn/zh/1190775/rittel-steinbauer-architektur-plus-design Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-28T19:00:00+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "alt_url": "https://www.archdaily.com/1189124/rittel-steinbauer-architektur-plus-design",
+      "bilingual": true,
+      "meta": {
+        "photographer": "MW-Architekturfotografie",
+        "image_count": 24,
+        "city": "Wiener Neustadt",
+        "country": "奥地利",
+        "architect": "STEINBAUER architektur+design",
+        "area": "370 m²",
+        "year": "2026",
+        "brands": [
+          "Josko",
+          "Rauter Concrete Solutions",
+          "Wohnbeton"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 10 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "奥地利",
+      "city": "Wiener Neustadt",
+      "architect": "STEINBAUER architektur+design",
+      "heat_score": 10.2,
+      "quality_score": 40.0,
+      "score": 50.2,
+      "reasons": [
+        "热度 10.2：ArchDaily中国 首页第 10 位→6.2；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集24张+8；地域「奥地利」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "西九条办公室 / ALIANA ARCHITECTS",
+      "url": "https://www.archdaily.cn/zh/1190840/xi-jiu-tiao-ban-gong-shi-aliana-architects",
+      "cover": "https://images.adsttc.com/media/images/6b25/5d86/3184/a500/0113/94d2/newsletter/001_2732.jpg?1797610905",
+      "summary": "十二月 28 © MASAYA TSUCHIDE + 8 • Osaka, 日本 建筑师: ALIANA ARCHITECTS 面积 该建筑项目的领域 面积: 99 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 https://www.archdaily.cn/zh/1190840/xi-jiu-tiao-ban-gong-shi-aliana-architects Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-28T20:00:00+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "alt_url": "https://www.archdaily.com/1190597/office-in-nishikujo-aliana-architects",
+      "bilingual": true,
+      "meta": {
+        "photographer": "MASAYA TSUCHIDE",
+        "image_count": 8,
+        "city": "Osaka",
+        "country": "日本",
+        "architect": "ALIANA ARCHITECTS",
+        "area": "99 m²",
+        "year": "2024"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 8 位"
+      ],
+      "is_project": true,
+      "btype": "办公",
+      "region": "日本",
+      "city": "Osaka",
+      "architect": "ALIANA ARCHITECTS",
+      "heat_score": 11.1,
+      "quality_score": 39.0,
+      "score": 50.1,
+      "reasons": [
+        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集8张+3；类型「办公」+3；地域「日本」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "高创WORLD产业园，杭州 / gad 杰地设计",
+      "url": "https://www.gooood.cn/gaochuang-world-industrial-park-by-gad.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-xws-472x303.jpg",
+      "summary": "建筑  面向未来的垂直工业综合体 2026.12.28 收藏 分享",
+      "published_at": "2026-12-28T09:27:09+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "area": "359,711 m²",
+        "year": "2022",
+        "photographer": "直角建筑摄影"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": "杭州",
+      "city": "",
+      "architect": "gad 杰地设计",
+      "heat_score": 0.0,
+      "quality_score": 39.4,
+      "score": 39.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 39.4：建成项目格式+18；站点权重0.92→7.4；知名事务所+6；类型「景观」+3；地域「杭州」+3；封面图+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "rotated terracotta bricks weave former factory into chengdu museum by ARCHSTUDIO",
+      "url": "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio-designboom-700-500x400-22b08q85r453.jpg",
+      "summary": "curtain brick gable opens Shu Brocade Culture Museum to plaza &nbsp; Located in Chengdu’s Banqiao Village, the 3,046-sqm Shu Brocade Culture Museum by ARCHSTUDIO adapts a disused red- brick agricultural machinery factory, originally two parallel 37.8-by-60-meter structures whose roofs had been removed, leaving only the brick gable walls. &nbsp; ARCHSTUDIO reshapes the entrance-facing gable into a ",
+      "published_at": "2026-12-28T15:05:25+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "area": "3,046 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 4 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": "Chengdu",
+      "city": "",
+      "architect": "ARCHSTUDIO",
+      "heat_score": 10.5,
+      "quality_score": 23.6,
+      "score": 34.1,
+      "reasons": [
+        "热度 10.5：Designboom 首页第 4 位→10.5",
+        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；地域「Chengdu」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "威力传动增速器智慧工厂，同一家企业的两次建厂 / ZZT工业建筑",
+      "url": "https://www.archiposition.com/items/039e9a381d",
+      "cover": "https://image.archiposition.com/2026/12/31798429361.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "工业建筑的迭代，不仅在于材料和施工工艺，更在于对建筑完成度的理解。",
+      "published_at": "2026-12-28T13:53:39+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "area": "206354 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "工业",
+      "region": "同一家企业的两次建厂",
+      "city": "",
+      "architect": "ZZT工业建筑",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「工业」+3；地域「同一家企业的两次建厂」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "印尼Mitte斜向花园，屋面罩住500棵树 / RAD+ar",
+      "url": "https://www.archiposition.com/items/75ec633618",
+      "cover": "https://image.archiposition.com/2026/12/61798443755.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "极具渗透性的地形、轻触地面的结构骨架、承载荫凉与微风的基础设施。",
+      "published_at": "2026-12-28T16:01:54+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T12:10:34+08:00",
+      "meta": {
+        "area": "1,100 m²",
+        "year": "2026"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": null,
+      "city": "",
+      "architect": "RAD+ar",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}

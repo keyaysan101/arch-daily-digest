@@ -3350,5 +3350,56 @@
   "year": "2026",
   "photographer": "Omar Tajmouati",
   "image_count": 12
+ },
+ "https://www.gooood.cn/mushi-cafe-by-s5-design.htm": {},
+ "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture": {
+  "year": "2023",
+  "brands": [
+   "Toto",
+   "Serge Ferrari",
+   "Asahi glass",
+   "Gree Aircon"
+  ],
+  "image_count": 27
+ },
+ "https://www.archdaily.cn/zh/1175271/stalk-tree-hugger-jiu-ba-rad-plus-ar-research-artistic-design-plus-architecture": {
+  "year": "2023",
+  "photographer": "Mario Wibowo",
+  "brands": [
+   "Toto",
+   "Serge Ferrari",
+   "Asahi glass",
+   "Gree Aircon"
+  ],
+  "image_count": 27
+ },
+ "https://www.archdaily.cn/zh/1190775/rittel-steinbauer-architektur-plus-design": {
+  "year": "2026",
+  "brands": [
+   "Josko",
+   "Rauter Concrete Solutions",
+   "Wohnbeton"
+  ],
+  "image_count": 31
+ },
+ "https://www.archdaily.cn/zh/1190840/xi-jiu-tiao-ban-gong-shi-aliana-architects": {
+  "year": "2024",
+  "photographer": "MASAYA TSUCHIDE",
+  "image_count": 16
+ },
+ "https://www.gooood.cn/gaochuang-world-industrial-park-by-gad.htm": {
+  "area": "359,711 m²",
+  "year": "2022",
+  "photographer": "直角建筑摄影"
+ },
+ "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio": {
+  "area": "3,046 m²"
+ },
+ "https://www.archiposition.com/items/039e9a381d": {
+  "area": "206354 m²"
+ },
+ "https://www.archiposition.com/items/75ec633618": {
+  "area": "1,100 m²",
+  "year": "2026"
  }
 }
