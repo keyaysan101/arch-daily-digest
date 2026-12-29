@@ -3,7 +3,7 @@
   "window_start": "2026-12-22",
   "window_end": "2026-12-28",
   "window_days": 7,
-  "generated_at": "2026-12-29T12:10:41+08:00",
+  "generated_at": "2026-12-29T13:17:53+08:00",
   "sources": [
     {
       "source": "ArchDaily",
@@ -77,12 +77,12 @@
     }
   ],
   "candidate_count": 293,
-  "new_stored": 58,
-  "store_total": 3880,
+  "new_stored": 3,
+  "store_total": 3883,
   "after_dedupe": 167,
   "noise_count": 5,
   "heat_signal_count": 102,
-  "heat_hit_count": 47,
+  "heat_hit_count": 45,
   "out_of_window_count": 0,
   "count": 10,
   "noise": [
@@ -123,13 +123,13 @@
       "summary": "建筑  历史肌理与当代介入 2026.12.25 收藏 分享",
       "published_at": "2026-12-25T17:04:34+08:00",
       "first_seen": "2026-12-26T10:09:40+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1589 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1599 次"
       ],
-      "views": 1589,
+      "views": 1599,
       "heat_rank": 10,
       "is_project": true,
       "btype": null,
@@ -140,7 +140,7 @@
       "quality_score": 30.4,
       "score": 54.0,
       "reasons": [
-        "热度 23.6：谷德 7 天最热 第 10 名 · 阅读 1589 次→23.6",
+        "热度 23.6：谷德 7 天最热 第 10 名 · 阅读 1599 次→23.6",
         "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「无锡」+3；封面图+2"
       ],
       "rank": 1
@@ -155,7 +155,7 @@
       "summary": "建筑  声音与地方 2026.12.23 收藏 分享",
       "published_at": "2026-12-23T14:18:47+08:00",
       "first_seen": "2026-12-24T10:21:01+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "brands": [
           "Great Wall Stainless Steel",
@@ -164,9 +164,9 @@
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1480 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1481 次"
       ],
-      "views": 1480,
+      "views": 1481,
       "heat_rank": 11,
       "is_project": true,
       "btype": "商业",
@@ -177,7 +177,7 @@
       "quality_score": 33.4,
       "score": 55.3,
       "reasons": [
-        "热度 21.9：谷德 7 天最热 第 11 名 · 阅读 1480 次→21.9",
+        "热度 21.9：谷德 7 天最热 第 11 名 · 阅读 1481 次→21.9",
         "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「商业」+3；地域「长沙」+3；封面图+2"
       ],
       "rank": 2
@@ -192,7 +192,7 @@
       "summary": "December 28 © Mario Wibowo + 19 Hospitality Architecture , Restaurants & Bars • Jakarta, Indonesia Architects: RAD+ar (Research Artistic Design + architecture) Area Area of this architecture project Area: 900 m² Year Completion year of this architecture project Year: 2023 Manufacturers Brands with products used in this architecture project Manufacturers: Toto , Serge Ferrari , Asahi glass , Gree A",
       "published_at": "2026-12-28T23:00:00+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "photographer": "Mario Wibowo",
         "image_count": 19,
@@ -210,18 +210,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 6 位"
+        "ArchDaily 首页第 7 位"
       ],
       "is_project": true,
       "btype": "医疗",
       "region": "Indonesia",
       "city": "Jakarta",
       "architect": "RAD+ar (Research Artistic Design + architecture)",
-      "heat_score": 17.4,
+      "heat_score": 16.5,
       "quality_score": 40.0,
-      "score": 57.4,
+      "score": 56.5,
       "reasons": [
-        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "热度 16.5：ArchDaily 首页第 7 位→16.5",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；类型「医疗」+3；地域「Indonesia」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 3
@@ -236,7 +236,7 @@
       "summary": "十二月 28 © Mario Wibowo + 19 • Jakarta, 印度尼西亚 建筑师: RAD+ar (Research Artistic Design + architecture) 面积 该建筑项目的领域 面积: 900 m² 项目年份 该建筑项目的竣工年份 项目年份: 2023 厂家 该项目中使用产品的品牌 厂家: Toto , Serge Ferrari , Asahi glass , Gree Aircon https://www.archdaily.cn/zh/1175271/stalk-tree-hugger-jiu-ba-rad-plus-ar-research-artistic-design-plus-architecture Valeria Silva 阅读更多 »",
       "published_at": "2026-12-28T23:00:00+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "alt_url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
       "bilingual": true,
       "meta": {
@@ -256,18 +256,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 6 位"
+        "ArchDaily中国 首页第 7 位"
       ],
       "is_project": true,
       "btype": null,
       "region": "印度尼西亚",
       "city": "Jakarta",
       "architect": "RAD+ar (Research Artistic Design + architecture)",
-      "heat_score": 11.9,
+      "heat_score": 11.5,
       "quality_score": 39.0,
-      "score": 50.9,
+      "score": 50.5,
       "reasons": [
-        "热度 11.9：ArchDaily中国 首页第 6 位→7.9；中英双版+4",
+        "热度 11.5：ArchDaily中国 首页第 7 位→7.5；中英双版+4",
         "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集19张+5；地域「印度尼西亚」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
@@ -282,7 +282,7 @@
       "summary": "十二月 28 © MW-Architekturfotografie + 24 • Wiener Neustadt, 奥地利 建筑师: STEINBAUER architektur+design 面积 该建筑项目的领域 面积: 370 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 厂家 该项目中使用产品的品牌 厂家: Josko , Rauter Concrete Solutions , Wohnbeton https://www.archdaily.cn/zh/1190775/rittel-steinbauer-architektur-plus-design Nina Vuga 阅读更多 »",
       "published_at": "2026-12-28T19:00:00+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "alt_url": "https://www.archdaily.com/1189124/rittel-steinbauer-architektur-plus-design",
       "bilingual": true,
       "meta": {
@@ -301,18 +301,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 10 位"
+        "ArchDaily中国 首页第 11 位"
       ],
       "is_project": true,
       "btype": null,
       "region": "奥地利",
       "city": "Wiener Neustadt",
       "architect": "STEINBAUER architektur+design",
-      "heat_score": 10.2,
+      "heat_score": 9.8,
       "quality_score": 40.0,
-      "score": 50.2,
+      "score": 49.8,
       "reasons": [
-        "热度 10.2：ArchDaily中国 首页第 10 位→6.2；中英双版+4",
+        "热度 9.8：ArchDaily中国 首页第 11 位→5.8；中英双版+4",
         "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集24张+8；地域「奥地利」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 5
@@ -327,7 +327,7 @@
       "summary": "十二月 28 © MASAYA TSUCHIDE + 8 • Osaka, 日本 建筑师: ALIANA ARCHITECTS 面积 该建筑项目的领域 面积: 99 m² 项目年份 该建筑项目的竣工年份 项目年份: 2024 https://www.archdaily.cn/zh/1190840/xi-jiu-tiao-ban-gong-shi-aliana-architects Miwa Negoro 阅读更多 »",
       "published_at": "2026-12-28T20:00:00+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "alt_url": "https://www.archdaily.com/1190597/office-in-nishikujo-aliana-architects",
       "bilingual": true,
       "meta": {
@@ -341,18 +341,18 @@
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 8 位"
+        "ArchDaily中国 首页第 9 位"
       ],
       "is_project": true,
       "btype": "办公",
       "region": "日本",
       "city": "Osaka",
       "architect": "ALIANA ARCHITECTS",
-      "heat_score": 11.1,
+      "heat_score": 10.7,
       "quality_score": 39.0,
-      "score": 50.1,
+      "score": 49.7,
       "reasons": [
-        "热度 11.1：ArchDaily中国 首页第 8 位→7.1；中英双版+4",
+        "热度 10.7：ArchDaily中国 首页第 9 位→6.7；中英双版+4",
         "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集8张+3；类型「办公」+3；地域「日本」+3；封面图+2；含面积数据+2"
       ],
       "rank": 6
@@ -367,7 +367,7 @@
       "summary": "建筑  面向未来的垂直工业综合体 2026.12.28 收藏 分享",
       "published_at": "2026-12-28T09:27:09+08:00",
       "first_seen": "2026-12-28T09:59:46+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "area": "359,711 m²",
         "year": "2022",
@@ -399,7 +399,7 @@
       "summary": "curtain brick gable opens Shu Brocade Culture Museum to plaza &nbsp; Located in Chengdu’s Banqiao Village, the 3,046-sqm Shu Brocade Culture Museum by ARCHSTUDIO adapts a disused red- brick agricultural machinery factory, originally two parallel 37.8-by-60-meter structures whose roofs had been removed, leaving only the brick gable walls. &nbsp; ARCHSTUDIO reshapes the entrance-facing gable into a ",
       "published_at": "2026-12-28T15:05:25+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "area": "3,046 m²"
       },
@@ -431,7 +431,7 @@
       "summary": "工业建筑的迭代，不仅在于材料和施工工艺，更在于对建筑完成度的理解。",
       "published_at": "2026-12-28T13:53:39+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "area": "206354 m²"
       },
@@ -461,7 +461,7 @@
       "summary": "极具渗透性的地形、轻触地面的结构骨架、承载荫凉与微风的基础设施。",
       "published_at": "2026-12-28T16:01:54+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-29T13:17:49+08:00",
       "meta": {
         "area": "1,100 m²",
         "year": "2026"
