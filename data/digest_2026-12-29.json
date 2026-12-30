@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-29",
+  "window_start": "2026-12-23",
+  "window_end": "2026-12-29",
+  "window_days": 7,
+  "generated_at": "2026-12-30T10:33:51+08:00",
+  "sources": [
+    {
+      "source": "ArchDaily",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-27",
+      "newest": "2026-12-30",
+      "hit": 89,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "ArchDaily中国",
+      "ok": true,
+      "total": 64,
+      "oldest": "2026-11-26",
+      "newest": "2026-12-30",
+      "hit": 86,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "谷德设计网",
+      "ok": true,
+      "total": 54,
+      "oldest": "2026-12-23",
+      "newest": "2026-12-30",
+      "hit": 53,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Dezeen",
+      "ok": true,
+      "total": 50,
+      "oldest": "2026-12-18",
+      "newest": "2026-12-30",
+      "hit": 26,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "Designboom",
+      "ok": true,
+      "total": 4,
+      "oldest": "2026-12-28",
+      "newest": "2026-12-30",
+      "hit": 8,
+      "stale_days": -1,
+      "stale": false
+    },
+    {
+      "source": "有方空间",
+      "ok": true,
+      "total": 14,
+      "oldest": "2026-12-25",
+      "newest": "2026-12-29",
+      "hit": 23,
+      "stale_days": 0,
+      "stale": false
+    },
+    {
+      "source": "建筑学院",
+      "ok": true,
+      "total": 10,
+      "oldest": "2026-11-17",
+      "newest": "2026-12-16",
+      "hit": 0,
+      "stale_days": 13,
+      "stale": true
+    }
+  ],
+  "candidate_count": 285,
+  "new_stored": 41,
+  "store_total": 3924,
+  "after_dedupe": 162,
+  "noise_count": 3,
+  "heat_signal_count": 101,
+  "heat_hit_count": 46,
+  "out_of_window_count": 0,
+  "count": 10,
+  "noise": [
+    {
+      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+      "title": "\"We are witnessing a cultural reawakening around listening\" says Marantz",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/marantz-interview-promotions"
+    },
+    {
+      "title": "Dezeen Awards 2027 set to open for entries in February",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february"
+    }
+  ],
+  "items": [
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "上海金陵东路余庆里城市更新实践 / Link-Arc建筑事务所",
+      "url": "https://www.gooood.cn/maison-bund-gallery-by-studio-link-arc.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/00-gooood-interview-Yang-Dingliang%E7%9A%84%E5%89%AF%E6%9C%AC_%E5%89%AF%E6%9C%AC-vsa-472x303.png",
+      "summary": "建筑  可读的历史剖面 2026.12.25 收藏 分享",
+      "published_at": "2026-12-25T16:15:13+08:00",
+      "first_seen": "2026-12-26T10:09:40+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "photographer": "苏圣亮、存在建筑"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1554 次"
+      ],
+      "views": 1554,
+      "heat_rank": 9,
+      "is_project": true,
+      "btype": "文化",
+      "region": "上海",
+      "city": "",
+      "architect": "Link-Arc建筑事务所",
+      "heat_score": 24.1,
+      "quality_score": 33.4,
+      "score": 57.5,
+      "reasons": [
+        "热度 24.1：谷德 7 天最热 第 9 名 · 阅读 1554 次→24.1",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「文化」+3；地域「上海」+3；封面图+2"
+      ],
+      "rank": 1
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "壹乐野天台茶馆，重庆 / 有物空间设计",
+      "url": "https://www.gooood.cn/yile-yeah-sky-tea-house-by-youwuu-space-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/yleahroof26-cover-472x303.jpg",
+      "summary": "建筑  就是要能「逛」，才有意思 2026.12.28 收藏 分享",
+      "published_at": "2026-12-28T15:14:40+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "year": "2026"
+      },
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 10 名 · 阅读 1519 次"
+      ],
+      "views": 1519,
+      "heat_rank": 10,
+      "is_project": true,
+      "btype": "住宅",
+      "region": "重庆",
+      "city": "",
+      "architect": "",
+      "heat_score": 23.6,
+      "quality_score": 33.4,
+      "score": 57.0,
+      "reasons": [
+        "热度 23.6：谷德 7 天最热 第 10 名 · 阅读 1519 次→23.6",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「住宅」+3；地域「重庆」+3；封面图+2"
+      ],
+      "rank": 2
+    },
+    {
+      "source": "谷德设计网",
+      "weight": 0.92,
+      "lang": "zh",
+      "title": "武汉洞庭81号景观设计 / 昱道景观",
+      "url": "https://www.gooood.cn/landscape-design-of-dongting-81-wuhan-by-yudao-studio.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/001-ngn-472x303.jpg",
+      "summary": "景观  流动的时间与日常的景观 2026.12.28 收藏 分享",
+      "published_at": "2026-12-28T08:30:35+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {},
+      "strong_heat": true,
+      "heat_labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1493 次"
+      ],
+      "views": 1493,
+      "heat_rank": 12,
+      "is_project": true,
+      "btype": "景观",
+      "region": "武汉",
+      "city": "",
+      "architect": "昱道景观",
+      "heat_score": 23.2,
+      "quality_score": 33.4,
+      "score": 56.6,
+      "reasons": [
+        "热度 23.2：谷德 7 天最热 第 12 名 · 阅读 1493 次→23.2",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「武汉」+3；封面图+2"
+      ],
+      "rank": 3
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Erika and Willi’s Barn / Piertzovanis Toews",
+      "url": "https://www.archdaily.com/1021942/erika-and-willis-barn-piertzovanis-toews",
+      "cover": "https://images.adsttc.com/media/images/66fe/960d/2684/7b7a/6d14/e571/newsletter/erika-and-willis-barn-piertzovanis-toews_20.jpg?1727960620",
+      "summary": "December 29 © Simone Bossi + 31 Houses , Renovation • Albisheim, Germany Architects: Piertzovanis Toews Area Area of this architecture project Area: 285 m² Year Completion year of this architecture project Year: 2024 Manufacturers Brands with products used in this architecture project Manufacturers: VELUX Group , ADLER , Huguet , Xella Professionals: Schreinerei Rehan , Holzbau Lüdke GmbH https://",
+      "published_at": "2026-12-29T23:00:00+08:00",
+      "first_seen": "2026-12-30T10:33:44+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "photographer": "Simone Bossi",
+        "image_count": 31,
+        "city": "Albisheim",
+        "country": "Germany",
+        "architect": "Piertzovanis Toews",
+        "area": "285 m²",
+        "year": "2024",
+        "brands": [
+          "VELUX Group",
+          "ADLER",
+          "Huguet",
+          "Xella Professionals: Schreinerei Rehan",
+          "Holzbau Lüdke GmbH"
+        ]
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 6 位"
+      ],
+      "is_project": true,
+      "btype": "住宅",
+      "region": "德国",
+      "city": "Albisheim",
+      "architect": "Piertzovanis Toews",
+      "heat_score": 17.4,
+      "quality_score": 40.0,
+      "score": 57.4,
+      "reasons": [
+        "热度 17.4：ArchDaily 首页第 6 位→17.4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集31张+8；类型「住宅」+3；地域「德国」+3；封面图+2；含面积数据+2；含材料厂家+1"
+      ],
+      "rank": 4
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Columbarium and Burial Meadow in Prague - Hostivař / Bakyta architekti + Fertyk",
+      "url": "https://www.archdaily.com/1190950/columbarium-and-burial-meadow-in-prague-hostivar-bakyta-architekti-plus-fertyk",
+      "cover": "https://images.adsttc.com/media/images/6b32/3d0d/3184/a500/0113/b081/newsletter/bakyta_architekti_matejhakar__L3A1743.jpg?1798454580",
+      "summary": "December 29 © Matej Hakar + 25 Landscape Architecture , Burial , crematorium • Praha 15, Czechia Architects: Bakyta architekti , Fertyk Area Area of this architecture project Area: 1476 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190950/columbarium-and-burial-meadow-in-prague-hostivar-bakyta-architekti-plus-fertyk Nina Vuga Read more »",
+      "published_at": "2026-12-29T20:00:00+08:00",
+      "first_seen": "2026-12-30T10:33:44+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "photographer": "Matej Hakar",
+        "image_count": 25,
+        "city": "Praha 15",
+        "country": "Czechia",
+        "architect": "Bakyta architekti , Fertyk",
+        "area": "1476 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 9 位"
+      ],
+      "is_project": true,
+      "btype": "景观",
+      "region": "Czechia",
+      "city": "Praha 15",
+      "architect": "Bakyta architekti , Fertyk",
+      "heat_score": 14.7,
+      "quality_score": 40.0,
+      "score": 54.7,
+      "reasons": [
+        "热度 14.7：ArchDaily 首页第 9 位→14.7",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「景观」+3；地域「Czechia」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 5
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "en",
+      "title": "Inspire / Agence d’Architecture Bechu & Associés",
+      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+      "cover": "https://images.adsttc.com/media/images/6b21/1b56/6815/5500/01df/f35a/newsletter/_Nicolas_Grosmond_-_INSPIRE_-_SEPT2026--13.jpg?1797331832",
+      "summary": "December 29 © Nicolas Grosmond + 8 Offices , Office buildings • Puteaux, France Architects: Agence d’Architecture Bechu & Associés Area Area of this architecture project Area: 22300 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes Nina Vuga Read more »",
+      "published_at": "2026-12-29T19:00:00+08:00",
+      "first_seen": "2026-12-30T10:33:44+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "photographer": "Nicolas Grosmond",
+        "image_count": 8,
+        "city": "Puteaux",
+        "country": "France",
+        "architect": "Agence d’Architecture Bechu & Associés",
+        "area": "22300 m²",
+        "year": "2025"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily 首页第 11 位"
+      ],
+      "is_project": true,
+      "btype": "办公",
+      "region": "法国",
+      "city": "Puteaux",
+      "architect": "Agence d’Architecture Bechu & Associés",
+      "heat_score": 12.8,
+      "quality_score": 39.0,
+      "score": 51.8,
+      "reasons": [
+        "热度 12.8：ArchDaily 首页第 11 位→12.8",
+        "质量 39.0：建成项目格式+18；站点权重1.00→8.0；图集8张+3；类型「办公」+3；地域「法国」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 6
+    },
+    {
+      "source": "ArchDaily",
+      "weight": 1.0,
+      "lang": "zh",
+      "title": "大岛之屋 / 岛田阳建筑事务所",
+      "url": "https://www.archdaily.cn/zh/1190837/da-dao-zhi-wu-dao-tian-yang-jian-zhu-shi-wu-suo",
+      "cover": "https://images.adsttc.com/media/images/6b2a/7862/3184/a500/0113/9eec/newsletter/01_House_in_Oshima.jpg?1797945464",
+      "summary": "十二月 29 © Daici Ano + 27 • Imabari, 日本 建筑师: 岛田阳建筑事务所 面积 该建筑项目的领域 面积: 111 m² 项目年份 该建筑项目的竣工年份 项目年份: 2021 https://www.archdaily.cn/zh/1190837/da-dao-zhi-wu-dao-tian-yang-jian-zhu-shi-wu-suo Miwa Negoro 阅读更多 »",
+      "published_at": "2026-12-29T16:00:00+08:00",
+      "first_seen": "2026-12-30T10:33:44+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "alt_url": "https://www.archdaily.com/1190706/house-in-oshima-tato-architects",
+      "bilingual": true,
+      "meta": {
+        "photographer": "Daici Ano",
+        "image_count": 27,
+        "city": "Imabari",
+        "country": "日本",
+        "architect": "岛田阳建筑事务所",
+        "area": "111 m²",
+        "year": "2021"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "ArchDaily中国 首页第 13 位"
+      ],
+      "is_project": true,
+      "btype": null,
+      "region": "日本",
+      "city": "Imabari",
+      "architect": "岛田阳建筑事务所",
+      "heat_score": 9.0,
+      "quality_score": 40.0,
+      "score": 49.0,
+      "reasons": [
+        "热度 9.0：ArchDaily中国 首页第 13 位→5.0；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集27张+8；地域「日本」+3；封面图+2；含面积数据+2"
+      ],
+      "rank": 7
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "墨西哥龙舌兰酒厂办公楼与仓库，半埋进火山台地 / ATELIER ARS",
+      "url": "https://www.archiposition.com/items/f962def620",
+      "cover": "https://image.archiposition.com/2026/12/91798527388.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "建筑宛如一道“陶土地平线”。",
+      "published_at": "2026-12-29T15:37:32+08:00",
+      "first_seen": "2026-12-30T10:33:44+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "year": "2023"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "办公",
+      "region": "半埋进火山台地",
+      "city": "",
+      "architect": "ATELIER ARS",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「办公」+3；地域「半埋进火山台地」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "architecture that asks us to bow: designing for ritual and restraint",
+      "url": "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/architecture-teaches-bow-kneel-ceremony-altar-appetite-tea-house-designboom-700-1-500x400-22b08q85r458.jpg",
+      "summary": "bow &nbsp; To enter a traditional Japanese teahouse, or chashitsu, a guest must first bring their body close to the ground. The nijiriguchi, a small opening typically around 60 by 65 centimeters, requires even the most distinguished visitor to bend down and crawl inside. In the tradition associated with the 16th-century tea master Sen no Rikyū, samurai would leave their swords outside. The dimensi",
+      "published_at": "2026-12-28T05:35:53+08:00",
+      "first_seen": "2026-12-28T09:59:46+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {},
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 6 位"
+      ],
+      "is_project": false,
+      "btype": "住宅",
+      "region": null,
+      "city": "",
+      "architect": "",
+      "heat_score": 9.5,
+      "quality_score": 20.6,
+      "score": 30.1,
+      "reasons": [
+        "热度 9.5：Designboom 首页第 6 位→9.5",
+        "质量 20.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "风起舜溪：绍兴乡野体育公园 / E+Lab",
+      "url": "https://www.archiposition.com/items/f28f8626d4",
+      "cover": "https://image.archiposition.com/2026/12/21798512378.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "将神话器物原型，转化为连续性地景建筑，让传统文化进入今天的公共空间。",
+      "published_at": "2026-12-29T10:56:43+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-30T10:33:44+08:00",
+      "meta": {
+        "area": "30000 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "景观",
+      "region": null,
+      "city": "",
+      "architect": "E+Lab",
+      "heat_score": 0.0,
+      "quality_score": 29.4,
+      "score": 29.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；类型「景观」+3；封面图+2"
+      ],
+      "rank": 10
+    }
+  ]
+}
