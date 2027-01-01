@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<meta name="theme-color" content="#1e293b"/>
+<meta name="format-detection" content="telephone=no"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+<meta name="apple-mobile-web-app-title" content="建筑案例日报"/>
+<link rel="manifest" href="manifest.json"/>
+<title>近 7 天（2026-12-25 ~ 2026-12-31）最热 · 每日建筑案例</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#eef1f6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",
+       "Microsoft YaHei","Helvetica Neue",sans-serif;color:#0f172a;padding:20px 12px 40px;
+       -webkit-text-size-adjust:100%}
+  .wrap{max-width:420px;margin:0 auto}
+  .wrap.wide{max-width:760px}
+  .hd{background:#1e293b;color:#fff;border-radius:18px;padding:20px 18px;margin-bottom:12px}
+  .hd h1{font-size:20px;letter-spacing:.5px}
+  .hd .sub{font-size:12px;opacity:.75;margin-top:6px;line-height:1.7}
+  .stats{display:flex;gap:8px;margin-top:12px}
+  .stat{background:rgba(255,255,255,.14);border-radius:10px;padding:7px 10px;
+        font-size:11px;line-height:1.5;flex:1}
+  .stat b{display:block;font-size:16px;font-weight:700}
+  .nav{display:flex;gap:8px;margin-bottom:14px}
+  .nav a{flex:1;text-align:center;background:#fff;border-radius:10px;padding:9px 4px;
+         font-size:12px;color:#334155;text-decoration:none;
+         box-shadow:0 1px 3px rgba(15,23,42,.07)}
+  .nav a.on{background:#1e293b;color:#fff}
+  .card{background:#fff;border-radius:16px;overflow:hidden;margin-bottom:14px;color:inherit;
+        position:relative;-webkit-tap-highlight-color:transparent;cursor:pointer;
+        box-shadow:0 1px 3px rgba(15,23,42,.08),0 8px 24px rgba(15,23,42,.06)}
+  .card:active{transform:scale(.99)}
+  .rank{position:absolute;top:10px;left:10px;z-index:2;background:rgba(15,23,42,.82);
+        color:#fff;width:26px;height:26px;border-radius:9px;font-size:13px;font-weight:700;
+        display:flex;align-items:center;justify-content:center}
+  .pic{aspect-ratio:3/2;background:#e2e8f0;overflow:hidden;position:relative}
+  .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .pic.bad img{display:none}
+  .pic.bad:after{content:"图片暂不可用";position:absolute;inset:0;display:flex;
+        align-items:center;justify-content:center;color:#94a3b8;font-size:12px}
+  .pic.none{aspect-ratio:auto;height:120px}
+  .pic.none:after{content:"暂无图片";position:absolute;inset:0;display:flex;
+        align-items:center;justify-content:center;color:#94a3b8;font-size:12px}
+  .body{padding:14px}
+  .title{font-size:16px;font-weight:600;line-height:1.45;margin-bottom:6px}
+  .title a{color:inherit;text-decoration:none}
+  .arch{font-size:12px;color:#64748b;margin-bottom:8px}
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+  .chip{font-size:11px;background:#f1f5f9;border-radius:6px;padding:3px 7px}
+  .foot{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .src{font-size:11px;color:#fff;border-radius:6px;padding:3px 8px}
+  .score{font-size:11px;color:#94a3b8;margin-right:auto}
+  .mini{font-size:11px;color:#334155;background:#f1f5f9;border:0;border-radius:6px;
+        padding:4px 9px;cursor:pointer;text-decoration:none;line-height:1.6}
+  .mini:active{background:#e2e8f0}
+  .mini.faved{background:#1e293b;color:#fff}
+  .more{display:none;margin-top:12px;border-top:1px dashed #e2e8f0;padding-top:12px}
+  .more.open{display:block}
+  .kv{display:flex;font-size:12px;line-height:1.9}
+  .kv b{font-weight:400;color:#94a3b8;width:66px;flex:none}
+  .kv span{color:#334155}
+  .why{margin-top:10px;font-size:11px;color:#64748b;line-height:1.8}
+  .why b{color:#334155;font-weight:600;display:block;margin-bottom:4px}
+  .ft{text-align:center;font-size:11px;color:#94a3b8;line-height:1.9;padding:8px}
+  .ft-link{color:#2563eb;text-decoration:none;font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hd">
+    <h1>每日建筑案例 · Top 10</h1>
+    <div class="sub"><b>近 7 天（2026-12-25 ~ 2026-12-31）</b>最热的案例<br/>排序以热度为主，质量为底线过滤<br/>
+      页面更新于 2027-01-01 10:34:25 · 每天 06:00 / 08:00 自动更新<br/>ArchDaily 90 · ArchDaily中国 88 · 谷德设计网 55 · Dezeen 22 · Designboom 12 · 有方空间 25 · 建筑学院 0<br/>窗口内 292 条候选，其中 50 条命中热度信号</div>
+    <div class="stats">
+      <div class="stat"><b>292</b>候选</div>
+      <div class="stat"><b>172</b>去重后</div>
+      <div class="stat"><b>1</b>过滤噪音</div>
+    </div>
+  </div>
+  <div class="nav"><a href="index.html">最新一期</a><a href="archive.html">往期归档</a><a href="library.html">灵感库</a><a href="awards.html">建筑奖项</a></div>
+  
+    <div class="card" data-url="https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm">
+      <div class="rank">1</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/news_snoheta-theatre-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm" target="_blank" rel="noopener">Snøhetta与Batlleiroig赢得巴塞罗那Liceu Mar国际建筑与城市设计竞赛</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 8 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,474 次</span><span class="chip" style="color:#334155">类型 公共</span><span class="chip" style="color:#0f766e">地域 巴塞罗那</span><span class="chip" style="color:#7c3aed">面积 46,000 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,474 次</span>
+          <button type="button" class="mini" data-more="m89f87a79888a">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm"
+            data-t="Snøhetta与Batlleiroig赢得巴塞罗那Liceu Mar国际建筑与城市设计竞赛" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/news_snoheta-theatre-472x303.jpg" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m89f87a79888a"><div class="kv"><b>建筑面积</b><span>46,000 m²</span></div><div class="kv"><b>所在地</b><span>巴塞罗那</span></div><div class="kv"><b>摘要</b><span>资讯 中标方案“光之波”将建筑、城市设计、文化与公共空间融为一体，重塑巴塞罗那历史港区。 2026.12.29 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 56 分</b><div>· 热度 31.1：谷德 7 天最热 第 8 名 · 阅读 1474 次→31.1</div><div>· 质量 24.4：站点权重0.92→7.4；知名事务所+6；类型「公共」+3；地域「巴塞罗那」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm">
+      <div class="rank">2</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/XIAODA-COVER-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm" target="_blank" rel="noopener">季楽 邸 清水，京都 / 小大建築設計事務所</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 11 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,256 次</span><span class="chip" style="color:#0f766e">地域 京都</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,256 次</span>
+          <button type="button" class="mini" data-more="ma22f85143a52">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm"
+            data-t="季楽 邸 清水，京都 / 小大建築設計事務所" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/XIAODA-COVER-472x303.jpg" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="ma22f85143a52"><div class="kv"><b>所在地</b><span>京都</span></div><div class="kv"><b>摘要</b><span>建筑 从石塀小路走入京都町家 2026.12.28 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 57 分</b><div>· 热度 26.5：谷德 7 天最热 第 11 名 · 阅读 1256 次→26.5</div><div>· 质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「京都」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm">
+      <div class="rank">3</div>
+      <div class="pic"><img src="https://oss.gooood.cn/uploads/2026/12/002-nc3-472x303.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm" target="_blank" rel="noopener">城市景观线之家，北京 / 七巧天工设计</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">谷德 7 天最热 第 12 名</span><span class="chip" style="color:#dc2626">7 天阅读 1,247 次</span><span class="chip" style="color:#334155">类型 景观</span><span class="chip" style="color:#0f766e">地域 北京</span><span class="chip" style="color:#7c3aed">面积 200 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#15803d">谷德设计网</span>
+          <span class="score">7 天阅读 1,247 次</span>
+          <button type="button" class="mini" data-more="m98caf580d4c7">详情</button>
+          <button type="button" class="mini" data-fav="https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm"
+            data-t="城市景观线之家，北京 / 七巧天工设计" data-s="谷德设计网"
+            data-c="https://oss.gooood.cn/uploads/2026/12/002-nc3-472x303.jpg" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m98caf580d4c7"><div class="kv"><b>建筑面积</b><span>200 m²</span></div><div class="kv"><b>摄影</b><span>立明</span></div><div class="kv"><b>所在地</b><span>北京</span></div><div class="kv"><b>摘要</b><span>建筑 闹中取静、坐观城市 2026.12.28 收藏 分享</span></div><div class="why"><b>为什么推荐 · 合计 60 分</b><div>· 热度 26.3：谷德 7 天最热 第 12 名 · 阅读 1247 次→26.3</div><div>· 质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「北京」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas">
+      <div class="rank">4</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas" target="_blank" rel="noopener">The Reinvention of the DRIEAT Headquarters in Paris / AIA Life Designers + Atelier Phileas</a></div>
+        <div class="arch">设计：AIA Life Designers , Atelier Philéas</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 6 位</span><span class="chip" style="color:#334155">类型 办公</span><span class="chip" style="color:#0f766e">地域 法国</span><span class="chip" style="color:#7c3aed">面积 19519 m²</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 13 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 57 分</span>
+          <button type="button" class="mini" data-more="m412f778f454f">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas"
+            data-t="The Reinvention of the DRIEAT Headquarters in Paris / AIA Life Designers + Atelier Phileas" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m412f778f454f"><div class="kv"><b>建筑面积</b><span>19519 m²</span></div><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>13 张</span></div><div class="kv"><b>摄影</b><span>© AIA Life Designers &amp; Phileas</span></div><div class="kv"><b>所在地</b><span>Paris / France</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;Tarkett&#x27;, &#x27;Wienerberger&#x27;, &#x27;BEGC&#x27;, &#x27;ENEOR&#x27;, &#x27;MAT&#x27;]</span></div><div class="kv"><b>摘要</b><span>December 31 © © AIA Life Designers &amp; Phileas + 13 Government , Office buildings , Renovation • Paris, France Architects: AIA Life Designers , Atelier Philéas Area Area of this architecture project Are…</span></div><div class="why"><b>为什么推荐 · 合计 57 分</b><div>· 热度 17.4：ArchDaily 首页第 6 位→17.4</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「办公」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen">
+      <div class="rank">5</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b33/c634/3184/a500/0113/ee8c/newsletter/PVE_BUDA_03.jpg?1798555215" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen" target="_blank" rel="noopener">BUDA Pavilion / Pezo Von Ellrichshausen</a></div>
+        <div class="arch">设计：Pezo von Ellrichshausen</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 8 位</span><span class="chip" style="color:#334155">类型 展览</span><span class="chip" style="color:#0f766e">地域 韩国</span><span class="chip" style="color:#7c3aed">面积 49 m²</span><span class="chip" style="color:#b45309">建成 2026</span><span class="chip" style="color:#475569">图 14 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 56 分</span>
+          <button type="button" class="mini" data-more="mab7abfb44d1c">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen"
+            data-t="BUDA Pavilion / Pezo Von Ellrichshausen" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b33/c634/3184/a500/0113/ee8c/newsletter/PVE_BUDA_03.jpg?1798555215" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="mab7abfb44d1c"><div class="kv"><b>建筑面积</b><span>49 m²</span></div><div class="kv"><b>建成年份</b><span>2026 年</span></div><div class="kv"><b>图集</b><span>14 张</span></div><div class="kv"><b>摄影</b><span>Pezo von Ellrichshausen</span></div><div class="kv"><b>所在地</b><span>韩国</span></div><div class="kv"><b>摘要</b><span>December 31 © Pezo von Ellrichshausen + 14 Pavilion • South Korea Architects: Pezo von Ellrichshausen Area Area of this architecture project Area: 49 m² Year Completion year of this architecture proje…</span></div><div class="why"><b>为什么推荐 · 合计 56 分</b><div>· 热度 15.6：ArchDaily 首页第 8 位→15.6</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「展览」+3；地域「韩国」+3；封面图+2；含面积数据+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture">
+      <div class="rank">6</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b32/704f/70ad/ec54/dd7f/04ae/newsletter/unic-athens-campus-medical-building-buerger-katsota-architects_1.jpg?1798467723" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture" target="_blank" rel="noopener">UNIC Athens Campus Medical Building / Buerger Katsota Architects + Michael Cosmas Architecture</a></div>
+        <div class="arch">设计：Michael Cosmas Architecture , buerger katsota architects</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily 首页第 10 位</span><span class="chip" style="color:#334155">类型 教育</span><span class="chip" style="color:#0f766e">地域 希腊</span><span class="chip" style="color:#7c3aed">面积 12300 m²</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 63 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 54 分</span>
+          <button type="button" class="mini" data-more="m2dcd0c279d37">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture"
+            data-t="UNIC Athens Campus Medical Building / Buerger Katsota Architects + Michael Cosmas Architecture" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b32/704f/70ad/ec54/dd7f/04ae/newsletter/unic-athens-campus-medical-building-buerger-katsota-architects_1.jpg?1798467723" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m2dcd0c279d37"><div class="kv"><b>建筑面积</b><span>12300 m²</span></div><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>63 张</span></div><div class="kv"><b>摄影</b><span>Alex Shoots Buildings</span></div><div class="kv"><b>所在地</b><span>Athens / Greece</span></div><div class="kv"><b>摘要</b><span>December 31 © Alex Shoots Buildings + 63 University , Adaptive reuse • Athens, Greece Architects: Michael Cosmas Architecture , buerger katsota architects Area Area of this architecture project Area: …</span></div><div class="why"><b>为什么推荐 · 合计 54 分</b><div>· 热度 13.8：ArchDaily 首页第 10 位→13.8</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集63张+8；类型「教育」+3；地域「希腊」+3；封面图+2；含面积数据+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas">
+      <div class="rank">7</div>
+      <div class="pic"><img src="https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas" target="_blank" rel="noopener">巴黎 DRIEAT 总部改造 / AIA Life Designers + Atelier Philéas</a></div>
+        <div class="arch">设计：AIA Life Designers , Atelier Philéas</div>
+        <div class="tags"><span class="chip" style="color:#b91c1c">ArchDaily中国 首页第 6 位</span><span class="chip" style="color:#334155">类型 办公</span><span class="chip" style="color:#0f766e">地域 法国</span><span class="chip" style="color:#7c3aed">面积 19519 m²</span><span class="chip" style="color:#b45309">建成 2025</span><span class="chip" style="color:#475569">图 13 张</span></div>
+        <div class="foot">
+          <span class="src" style="background:#c2410c">ArchDaily</span>
+          <span class="score">综合 52 分</span>
+          <button type="button" class="mini" data-more="m93b101fb6906">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas"
+            data-t="巴黎 DRIEAT 总部改造 / AIA Life Designers + Atelier Philéas" data-s="ArchDaily"
+            data-c="https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m93b101fb6906"><div class="kv"><b>建筑面积</b><span>19519 m²</span></div><div class="kv"><b>建成年份</b><span>2025 年</span></div><div class="kv"><b>图集</b><span>13 张</span></div><div class="kv"><b>摄影</b><span>© AIA Life Designers &amp; Phileas</span></div><div class="kv"><b>所在地</b><span>Paris / 法国</span></div><div class="kv"><b>材料厂家</b><span>[&#x27;Tarkett&#x27;, &#x27;Wienerberger&#x27;, &#x27;BEGC&#x27;, &#x27;ENEOR&#x27;, &#x27;MATHIS&#x27;]</span></div><div class="kv"><b>摘要</b><span>十二月 31 © © AIA Life Designers &amp; Phileas + 13 • Paris, 法国 建筑师: AIA Life Designers , Atelier Philéas 面积 该建筑项目的领域 面积: 19519 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Tarkett , Wienerberger , BEGC …</span></div><div class="kv"><b>英文原版</b><span><a href="https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas" target="_blank" rel="noopener">打开 ArchDaily 国际站原文</a></span></div><div class="why"><b>为什么推荐 · 合计 52 分</b><div>· 热度 11.9：ArchDaily中国 首页第 6 位→7.9；中英双版+4</div><div>· 质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「办公」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archiposition.com/items/c184799dba">
+      <div class="rank">8</div>
+      <div class="pic"><img src="https://image.archiposition.com/2026/12/01798682181.png?x-oss-process=image/resize,m_fill,w_917,h_600" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archiposition.com/items/c184799dba" target="_blank" rel="noopener">峰林图书馆，万峰林中的研学营地 / 大至设计</a></div>
+        <div class="arch">设计：大至设计</div>
+        <div class="tags"><span class="chip" style="color:#334155">类型 文化</span><span class="chip" style="color:#0f766e">地域 万峰林中的研学营地</span><span class="chip" style="color:#7c3aed">面积 2315.37 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#0f766e">有方空间</span>
+          <span class="score">综合 32 分</span>
+          <button type="button" class="mini" data-more="mfb3515657bef">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archiposition.com/items/c184799dba"
+            data-t="峰林图书馆，万峰林中的研学营地 / 大至设计" data-s="有方空间"
+            data-c="https://image.archiposition.com/2026/12/01798682181.png?x-oss-process=image/resize,m_fill,w_917,h_600" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archiposition.com/items/c184799dba" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="mfb3515657bef"><div class="kv"><b>建筑面积</b><span>2315.37 m²</span></div><div class="kv"><b>所在地</b><span>万峰林中的研学营地</span></div><div class="kv"><b>摘要</b><span>沿原有建筑屋顶架设连续折叠的白色空中书廊，以轻钢结构和通透的玻璃串联。</span></div><div class="why"><b>为什么推荐 · 合计 32 分</b><div>· 热度 0.0：无信号</div><div>· 质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「文化」+3；地域「万峰林中的研学营地」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.archiposition.com/items/937ade3c9c">
+      <div class="rank">9</div>
+      <div class="pic"><img src="https://image.archiposition.com/2026/12/61798609164.png?x-oss-process=image/resize,m_fill,w_917,h_600" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.archiposition.com/items/937ade3c9c" target="_blank" rel="noopener">义乌保联小学改扩建，把学校浮上公园 / 九米设计</a></div>
+        <div class="arch">设计：九米设计</div>
+        <div class="tags"><span class="chip" style="color:#334155">类型 教育</span><span class="chip" style="color:#0f766e">地域 把学校浮上公园</span><span class="chip" style="color:#7c3aed">面积 33504 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#0f766e">有方空间</span>
+          <span class="score">综合 32 分</span>
+          <button type="button" class="mini" data-more="m8f6781a0dbea">详情</button>
+          <button type="button" class="mini" data-fav="https://www.archiposition.com/items/937ade3c9c"
+            data-t="义乌保联小学改扩建，把学校浮上公园 / 九米设计" data-s="有方空间"
+            data-c="https://image.archiposition.com/2026/12/61798609164.png?x-oss-process=image/resize,m_fill,w_917,h_600" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.archiposition.com/items/937ade3c9c" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m8f6781a0dbea"><div class="kv"><b>建筑面积</b><span>33504 m²</span></div><div class="kv"><b>所在地</b><span>把学校浮上公园</span></div><div class="kv"><b>摘要</b><span>以巨构为空间媒介，打破围墙边界，在老城有限土地中创造多重价值。</span></div><div class="why"><b>为什么推荐 · 合计 32 分</b><div>· 热度 0.0：无信号</div><div>· 质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「教育」+3；地域「把学校浮上公园」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+
+    <div class="card" data-url="https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo">
+      <div class="rank">10</div>
+      <div class="pic"><img src="https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r692.jpg" referrerpolicy="no-referrer" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('bad')"/></div>
+      <div class="body">
+        <div class="title"><a href="https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo" target="_blank" rel="noopener">Oval Skylight Lets Lush Japanese Garden Spill Into Yamazaki Kentaro’s Concrete Chapel in Tokyo</a></div>
+        
+        <div class="tags"><span class="chip" style="color:#b91c1c">Designboom 首页第 8 位</span><span class="chip" style="color:#334155">类型 商业</span><span class="chip" style="color:#0f766e">地域 东京</span><span class="chip" style="color:#7c3aed">面积 266.51 m²</span></div>
+        <div class="foot">
+          <span class="src" style="background:#7c3aed">Designboom</span>
+          <span class="score">综合 26 分</span>
+          <button type="button" class="mini" data-more="m9e60a39cb7f1">详情</button>
+          <button type="button" class="mini" data-fav="https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo"
+            data-t="Oval Skylight Lets Lush Japanese Garden Spill Into Yamazaki Kentaro’s Concrete Chapel in Tokyo" data-s="Designboom"
+            data-c="https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r692.jpg" data-d="2026-12-31">收藏</button>
+          <a class="mini" href="https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo" target="_blank" rel="noopener">原文</a>
+        </div>
+        <div class="more" id="m9e60a39cb7f1"><div class="kv"><b>建筑面积</b><span>266.51 m²</span></div><div class="kv"><b>所在地</b><span>东京</span></div><div class="kv"><b>摘要</b><span>a curved concrete structure follows the garden’s terrain &amp;nbsp; Set within a verdant Japanese garden in Shirokanedai , Tokyo , Chapel in the Garden is a single-story religious building designed by Yam…</span></div><div class="why"><b>为什么推荐 · 合计 26 分</b><div>· 热度 8.5：Designboom 首页第 8 位→8.5</div><div>· 质量 17.6：站点权重0.82→6.6；类型「商业」+3；地域「东京」+3；封面图+2</div></div></div>
+      </div>
+    </div>
+  <div class="ft">本页收录的是 <b>近 7 天（2026-12-25 ~ 2026-12-31）</b> 发布的案例，按热度排序<br/>热度 = 站方阅读排行（谷德「7 天最热」、Dezeen「Most popular」） + 各站首页曝光位次 + 多源转载 + 中英双版；质量（建成项目、资料完整度、事务所声望）只作底线过滤<br/>用「近 7 天」而非「昨天」：热度需要时间沉淀，当天发布的内容还没有任何阅读数据<br/>另有 1 条发布于该窗口之前、此刻仍挂在站方阅读榜上的热文，破例一并收录<br/>
+  数据来源：ArchDaily / ArchDaily中国 / 谷德设计网 / Dezeen / Designboom / 建筑学院<br/>
+  点卡片跳原文，点「详情」看完整数据与评分理由，点「收藏」存进灵感库<br/>
+  <a class="ft-link" href="library.html">打开全量灵感库（搜索 / 筛选 / 导出）›</a></div>
+</div>
+<script>
+var FAVKEY='adfav_v1';
+function favList(){try{return JSON.parse(localStorage.getItem(FAVKEY)||'[]')}catch(e){return []}}
+function favSave(a){try{localStorage.setItem(FAVKEY,JSON.stringify(a))}catch(e){}}
+function favHas(u){return favList().some(function(x){return x.u===u})}
+function favToggle(u,t,s,c,d){
+  var a=favList(),i=-1;
+  for(var k=0;k<a.length;k++){if(a[k].u===u){i=k;break}}
+  if(i>=0){a.splice(i,1)}else{a.push({u:u,t:t,s:s,c:c,d:d,at:Date.now()})}
+  favSave(a);
+  syncFavBtns();
+  return i<0;
+}
+function syncFavBtns(){
+  var bs=document.querySelectorAll('[data-fav]');
+  for(var i=0;i<bs.length;i++){
+    var b=bs[i],on=favHas(b.getAttribute('data-fav'));
+    b.textContent=on?'已收藏':'收藏';
+    b.className='mini'+(on?' faved':'');
+  }
+}
+document.addEventListener('click',function(e){
+  var t=e.target;
+  var more=t.closest?t.closest('[data-more]'):null;
+  if(more){
+    var box=document.getElementById(more.getAttribute('data-more'));
+    if(box){box.classList.toggle('open');more.textContent=box.classList.contains('open')?'收起':'详情';}
+    return;
+  }
+  var fb=t.closest?t.closest('[data-fav]'):null;
+  if(fb){
+    e.stopPropagation();
+    favToggle(fb.getAttribute('data-fav'),fb.getAttribute('data-t'),
+              fb.getAttribute('data-s'),fb.getAttribute('data-c'),fb.getAttribute('data-d'));
+    return;
+  }
+  if(t.closest&&t.closest('.more'))return;
+  if(t.closest&&t.closest('a'))return;
+  var card=t.closest?t.closest('[data-url]'):null;
+  if(card){window.open(card.getAttribute('data-url'),'_blank');}
+});
+syncFavBtns();
+</script>
+</body>
+</html>

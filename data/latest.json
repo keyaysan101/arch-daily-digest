@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-30",
-  "window_start": "2026-12-24",
-  "window_end": "2026-12-30",
+  "date": "2026-12-31",
+  "window_start": "2026-12-25",
+  "window_end": "2026-12-31",
   "window_days": 7,
-  "generated_at": "2026-12-31T12:21:24+08:00",
+  "generated_at": "2027-01-01T10:34:25+08:00",
   "sources": [
     {
       "source": "ArchDaily",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-30",
-      "newest": "2026-12-31",
-      "hit": 89,
+      "oldest": "2026-12-01",
+      "newest": "2027-01-01",
+      "hit": 90,
       "stale_days": -1,
       "stale": false
     },
@@ -19,9 +19,9 @@
       "source": "ArchDaily中国",
       "ok": true,
       "total": 64,
-      "oldest": "2026-11-27",
-      "newest": "2026-12-31",
-      "hit": 86,
+      "oldest": "2026-11-30",
+      "newest": "2027-01-01",
+      "hit": 88,
       "stale_days": -1,
       "stale": false
     },
@@ -29,9 +29,9 @@
       "source": "谷德设计网",
       "ok": true,
       "total": 54,
-      "oldest": "2026-12-24",
-      "newest": "2026-12-31",
-      "hit": 54,
+      "oldest": "2026-12-25",
+      "newest": "2027-01-01",
+      "hit": 55,
       "stale_days": -1,
       "stale": false
     },
@@ -40,29 +40,29 @@
       "ok": true,
       "total": 50,
       "oldest": "2026-12-19",
-      "newest": "2026-12-30",
-      "hit": 24,
+      "newest": "2026-12-31",
+      "hit": 22,
       "stale_days": 0,
       "stale": false
     },
     {
       "source": "Designboom",
       "ok": true,
-      "total": 4,
+      "total": 5,
       "oldest": "2026-12-30",
-      "newest": "2026-12-30",
-      "hit": 11,
+      "newest": "2026-12-31",
+      "hit": 12,
       "stale_days": 0,
       "stale": false
     },
     {
       "source": "有方空间",
       "ok": true,
-      "total": 15,
-      "oldest": "2026-12-28",
+      "total": 14,
+      "oldest": "2026-12-29",
       "newest": "2026-12-31",
-      "hit": 24,
-      "stale_days": -1,
+      "hit": 25,
+      "stale_days": 0,
       "stale": false
     },
     {
@@ -72,29 +72,24 @@
       "oldest": "2026-11-17",
       "newest": "2026-12-16",
       "hit": 0,
-      "stale_days": 14,
+      "stale_days": 15,
       "stale": true
     }
   ],
-  "candidate_count": 288,
-  "new_stored": 4,
-  "store_total": 3980,
-  "after_dedupe": 168,
-  "noise_count": 2,
-  "heat_signal_count": 100,
-  "heat_hit_count": 49,
-  "out_of_window_count": 0,
+  "candidate_count": 292,
+  "new_stored": 44,
+  "store_total": 4024,
+  "after_dedupe": 172,
+  "noise_count": 1,
+  "heat_signal_count": 101,
+  "heat_hit_count": 50,
+  "out_of_window_count": 1,
   "count": 10,
   "noise": [
     {
       "title": "‘naked in the bath, we are all the same’: yuval zohar on japan’s onsen culture",
       "source": "Designboom",
       "url": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview"
-    },
-    {
-      "title": "Barcelona’s New Waterfront Venue and Istanbul’s Upcoming Museum: This Week’s Review",
-      "source": "ArchDaily",
-      "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
     }
   ],
   "items": [
@@ -102,31 +97,33 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "武汉洞庭81号景观设计 / 昱道景观",
-      "url": "https://www.gooood.cn/landscape-design-of-dongting-81-wuhan-by-yudao-studio.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/001-ngn-472x303.jpg",
-      "summary": "景观  流动的时间与日常的景观 2026.12.28 收藏 分享",
-      "published_at": "2026-12-28T08:30:35+08:00",
-      "first_seen": "2026-12-28T09:59:46+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "meta": {},
+      "title": "Snøhetta与Batlleiroig赢得巴塞罗那Liceu Mar国际建筑与城市设计竞赛",
+      "url": "https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/news_snoheta-theatre-472x303.jpg",
+      "summary": "资讯  中标方案“光之波”将建筑、城市设计、文化与公共空间融为一体，重塑巴塞罗那历史港区。 2026.12.29 收藏 分享",
+      "published_at": "2026-12-29T11:30:54+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
+      "meta": {
+        "area": "46,000 m²"
+      },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1762 次"
+        "谷德 7 天最热 第 8 名 · 阅读 1474 次"
       ],
-      "views": 1762,
-      "heat_rank": 7,
-      "is_project": true,
-      "btype": "景观",
-      "region": "武汉",
+      "views": 1474,
+      "heat_rank": 8,
+      "is_project": false,
+      "btype": "公共",
+      "region": "巴塞罗那",
       "city": "",
-      "architect": "昱道景观",
-      "heat_score": 32.0,
-      "quality_score": 33.4,
-      "score": 65.4,
+      "architect": "",
+      "heat_score": 31.1,
+      "quality_score": 24.4,
+      "score": 55.5,
       "reasons": [
-        "热度 32.0：谷德 7 天最热 第 7 名 · 阅读 1762 次→32.0",
-        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「武汉」+3；封面图+2"
+        "热度 31.1：谷德 7 天最热 第 8 名 · 阅读 1474 次→31.1",
+        "质量 24.4：站点权重0.92→7.4；知名事务所+6；类型「公共」+3；地域「巴塞罗那」+3；封面图+2"
       ],
       "rank": 1
     },
@@ -134,33 +131,31 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "生生之宅，汕头 / 今古凤凰设计机构",
-      "url": "https://www.gooood.cn/variations-of-time-by-jg-phoenix.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/ss82-cover-472x303.jpg",
-      "summary": "建筑  循自然之序，筑生生之宅 2026.12.28 收藏 分享",
-      "published_at": "2026-12-28T12:09:09+08:00",
+      "title": "季楽 邸 清水，京都 / 小大建築設計事務所",
+      "url": "https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/XIAODA-COVER-472x303.jpg",
+      "summary": "建筑  从石塀小路走入京都町家 2026.12.28 收藏 分享",
+      "published_at": "2026-12-28T17:09:18+08:00",
       "first_seen": "2026-12-29T12:10:34+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "meta": {
-        "year": "2024"
-      },
+      "last_seen": "2027-01-01T10:34:18+08:00",
+      "meta": {},
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1578 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1256 次"
       ],
-      "views": 1578,
-      "heat_rank": 10,
+      "views": 1256,
+      "heat_rank": 11,
       "is_project": true,
       "btype": null,
-      "region": "汕头",
+      "region": "京都",
       "city": "",
       "architect": "",
-      "heat_score": 28.6,
+      "heat_score": 26.5,
       "quality_score": 30.4,
-      "score": 59.0,
+      "score": 56.9,
       "reasons": [
-        "热度 28.6：谷德 7 天最热 第 10 名 · 阅读 1578 次→28.6",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「汕头」+3；封面图+2"
+        "热度 26.5：谷德 7 天最热 第 11 名 · 阅读 1256 次→26.5",
+        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「京都」+3；封面图+2"
       ],
       "rank": 2
     },
@@ -168,33 +163,34 @@
       "source": "谷德设计网",
       "weight": 0.92,
       "lang": "zh",
-      "title": "不卷咖啡西溪店，杭州 / 壹山设计",
-      "url": "https://www.gooood.cn/bujuan-coffee-xixi-by-hill-architecture.htm",
-      "cover": "https://oss.gooood.cn/uploads/2026/12/bjxx26-cover-472x303.jpg",
-      "summary": "建筑  在歇山顶下置入两座阁楼 2026.12.25 收藏 分享",
-      "published_at": "2026-12-25T15:17:24+08:00",
-      "first_seen": "2026-12-26T10:09:40+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
+      "title": "城市景观线之家，北京 / 七巧天工设计",
+      "url": "https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm",
+      "cover": "https://oss.gooood.cn/uploads/2026/12/002-nc3-472x303.jpg",
+      "summary": "建筑  闹中取静、坐观城市 2026.12.28 收藏 分享",
+      "published_at": "2026-12-28T17:40:31+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
       "meta": {
-        "year": "2025"
+        "area": "200 m²",
+        "photographer": "立明"
       },
       "strong_heat": true,
       "heat_labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1556 次"
+        "谷德 7 天最热 第 12 名 · 阅读 1247 次"
       ],
-      "views": 1556,
-      "heat_rank": 11,
+      "views": 1247,
+      "heat_rank": 12,
       "is_project": true,
-      "btype": null,
-      "region": "杭州",
+      "btype": "景观",
+      "region": "北京",
       "city": "",
-      "architect": "壹山设计",
-      "heat_score": 28.2,
-      "quality_score": 30.4,
-      "score": 58.6,
+      "architect": "",
+      "heat_score": 26.3,
+      "quality_score": 33.4,
+      "score": 59.7,
       "reasons": [
-        "热度 28.2：谷德 7 天最热 第 11 名 · 阅读 1556 次→28.2",
-        "质量 30.4：建成项目格式+18；站点权重0.92→7.4；地域「杭州」+3；封面图+2"
+        "热度 26.3：谷德 7 天最热 第 12 名 · 阅读 1247 次→26.3",
+        "质量 33.4：建成项目格式+18；站点权重0.92→7.4；类型「景观」+3；地域「北京」+3；封面图+2"
       ],
       "rank": 3
     },
@@ -202,37 +198,44 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Sand-Tucked House / Anders Berensson Architects",
-      "url": "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects",
-      "cover": "https://images.adsttc.com/media/images/6b21/1daa/6815/5500/01df/f399/newsletter/ABA_Sand_Tucked_House_2_Exterior_From_the_main_building_350_dpi.jpg?1797332494",
-      "summary": "December 30 © Maria Volmerson + 12 Cabins & Lodges , Residential Architecture , Houses • Beddingestrand, Sweden Architects: Anders Berensson Architects Area Area of this architecture project Area: 50 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects Nina Vuga Read more »",
-      "published_at": "2026-12-30T23:00:00+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
+      "title": "The Reinvention of the DRIEAT Headquarters in Paris / AIA Life Designers + Atelier Phileas",
+      "url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas",
+      "cover": "https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049",
+      "summary": "December 31 © © AIA Life Designers & Phileas + 13 Government , Office buildings , Renovation • Paris, France Architects: AIA Life Designers , Atelier Philéas Area Area of this architecture project Area: 19519 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Tarkett , Wienerberger , BEGC , ENEOR , MAT",
+      "published_at": "2026-12-31T23:00:00+08:00",
+      "first_seen": "2027-01-01T10:34:18+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
       "meta": {
-        "photographer": "Maria Volmerson",
-        "image_count": 12,
-        "city": "Beddingestrand",
-        "country": "Sweden",
-        "architect": "Anders Berensson Architects",
-        "area": "50 m²",
-        "year": "2026"
+        "photographer": "© AIA Life Designers & Phileas",
+        "image_count": 13,
+        "city": "Paris",
+        "country": "France",
+        "architect": "AIA Life Designers , Atelier Philéas",
+        "area": "19519 m²",
+        "year": "2025",
+        "brands": [
+          "Tarkett",
+          "Wienerberger",
+          "BEGC",
+          "ENEOR",
+          "MAT"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
         "ArchDaily 首页第 6 位"
       ],
       "is_project": true,
-      "btype": "住宅",
-      "region": "瑞典",
-      "city": "Beddingestrand",
-      "architect": "Anders Berensson Architects",
+      "btype": "办公",
+      "region": "法国",
+      "city": "Paris",
+      "architect": "AIA Life Designers , Atelier Philéas",
       "heat_score": 17.4,
       "quality_score": 40.0,
       "score": 57.4,
       "reasons": [
         "热度 17.4：ArchDaily 首页第 6 位→17.4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集12张+5；类型「住宅」+3；地域「瑞典」+3；封面图+2；含面积数据+2"
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「办公」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 4
     },
@@ -240,41 +243,35 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "Stone Veil Residence / BLANKPAGE Architects",
-      "url": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
-      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b31/e010/3184/a500/0113/ae67/slideshow/DSCF0769_copy.jpg?1798430777&format=webp&width=640&height=580",
-      "summary": "December 30 © Dia Mrad + 25 Houses • Berbara, Lebanon Architects: BLANKPAGE Architects Area Area of this architecture project Area: 1070 m² Year Completion year of this architecture project Year: 2025 Manufacturers Brands with products used in this architecture project Manufacturers: Miele Lebanon , Ponzio Aluminum https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects Miwa Ne",
-      "published_at": "2026-12-30T20:00:00+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
+      "title": "BUDA pavilion / Pezo von Ellrichshausen",
+      "url": "https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen",
+      "cover": "https://images.adsttc.com/media/images/6b33/c634/3184/a500/0113/ee8c/newsletter/PVE_BUDA_03.jpg?1798555215",
+      "summary": "December 31 © Pezo von Ellrichshausen + 14 Pavilion • South Korea Architects: Pezo von Ellrichshausen Area Area of this architecture project Area: 49 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen Valentina Díaz Read more »",
+      "published_at": "2026-12-31T20:00:00+08:00",
+      "first_seen": "2027-01-01T10:34:18+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
       "meta": {
-        "photographer": "Dia Mrad",
-        "image_count": 25,
-        "city": "Berbara",
-        "country": "Lebanon",
-        "architect": "BLANKPAGE Architects",
-        "area": "1070 m²",
-        "year": "2025",
-        "brands": [
-          "Miele Lebanon",
-          "Ponzio Aluminum"
-        ]
+        "photographer": "Pezo von Ellrichshausen",
+        "image_count": 14,
+        "architect": "Pezo von Ellrichshausen",
+        "area": "49 m²",
+        "year": "2026"
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 11 位"
+        "ArchDaily 首页第 8 位"
       ],
       "is_project": true,
-      "btype": "住宅",
-      "region": "Lebanon",
-      "city": "Berbara",
-      "architect": "BLANKPAGE Architects",
-      "heat_score": 12.8,
+      "btype": "展览",
+      "region": "韩国",
+      "city": "",
+      "architect": "Pezo von Ellrichshausen",
+      "heat_score": 15.6,
       "quality_score": 40.0,
-      "score": 52.8,
+      "score": 55.6,
       "reasons": [
-        "热度 12.8：ArchDaily 首页第 11 位→12.8",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集25张+8；类型「住宅」+3；地域「Lebanon」+3；封面图+2；含面积数据+2；含材料厂家+1"
+        "热度 15.6：ArchDaily 首页第 8 位→15.6",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集14张+5；知名事务所+6；类型「展览」+3；地域「韩国」+3；封面图+2；含面积数据+2"
       ],
       "rank": 5
     },
@@ -282,37 +279,37 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "en",
-      "title": "EOS Hotel / Not a Number Architects + Yellow Lab + Pavlidou Architects",
-      "url": "https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlidou-architects",
-      "cover": "https://snoopy.archdaily.com/images/archdaily/media/images/6b21/4c3c/6815/5500/01df/f456/slideshow/Not_A_Number_EOS_Santorini_-_photo_by_alex_shoots_buildings__10_of_36_.jpg?1797344338&format=webp&width=640&height=580",
-      "summary": "December 30 © Alexandra Timpau, Alex Shoots Buildings + 20 Hospitality Architecture , Hotels • Pyrgos Kallistis, Greece Architects: Not a Number Architects , Pavlidou Architects , Yellow Lab Area Area of this architecture project Area: 2400 m² Year Completion year of this architecture project Year: 2026 https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlid",
-      "published_at": "2026-12-30T19:00:00+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
+      "title": "UNIC Athens Campus Medical Building / buerger katsota architects + Michael Cosmas Architecture",
+      "url": "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture",
+      "cover": "https://images.adsttc.com/media/images/6b32/704f/70ad/ec54/dd7f/04ae/newsletter/unic-athens-campus-medical-building-buerger-katsota-architects_1.jpg?1798467723",
+      "summary": "December 31 © Alex Shoots Buildings + 63 University , Adaptive reuse • Athens, Greece Architects: Michael Cosmas Architecture , buerger katsota architects Area Area of this architecture project Area: 12300 m² Year Completion year of this architecture project Year: 2025 https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture ",
+      "published_at": "2026-12-31T19:00:00+08:00",
+      "first_seen": "2027-01-01T10:34:18+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
       "meta": {
-        "photographer": "Alexandra Timpau, Alex Shoots Buildings",
-        "image_count": 20,
-        "city": "Pyrgos Kallistis",
+        "photographer": "Alex Shoots Buildings",
+        "image_count": 63,
+        "city": "Athens",
         "country": "Greece",
-        "architect": "Not a Number Architects , Pavlidou Architects , Yellow Lab",
-        "area": "2400 m²",
-        "year": "2026"
+        "architect": "Michael Cosmas Architecture , buerger katsota architects",
+        "area": "12300 m²",
+        "year": "2025"
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily 首页第 13 位"
+        "ArchDaily 首页第 10 位"
       ],
       "is_project": true,
-      "btype": "酒店",
+      "btype": "教育",
       "region": "希腊",
-      "city": "Pyrgos Kallistis",
-      "architect": "Not a Number Architects , Pavlidou Architects , Yellow Lab",
-      "heat_score": 11.0,
+      "city": "Athens",
+      "architect": "Michael Cosmas Architecture , buerger katsota architects",
+      "heat_score": 13.8,
       "quality_score": 40.0,
-      "score": 51.0,
+      "score": 53.8,
       "reasons": [
-        "热度 11.0：ArchDaily 首页第 13 位→11.0",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「酒店」+3；地域「希腊」+3；封面图+2；含面积数据+2"
+        "热度 13.8：ArchDaily 首页第 10 位→13.8",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集63张+8；类型「教育」+3；地域「希腊」+3；封面图+2；含面积数据+2"
       ],
       "rank": 6
     },
@@ -320,131 +317,138 @@
       "source": "ArchDaily",
       "weight": 1.0,
       "lang": "zh",
-      "title": "EOS 酒店 / Not a Number Architects + Yellow Lab + Pavlidou Architects",
-      "url": "https://www.archdaily.cn/zh/1191077/eos-jiu-dian-not-a-number-architects",
-      "cover": "https://images.adsttc.com/media/images/6b21/4c3c/6815/5500/01df/f456/newsletter/Not_A_Number_EOS_Santorini_-_photo_by_alex_shoots_buildings__10_of_36_.jpg?1797344338",
-      "summary": "十二月 30 © Alexandra Timpau, Alex Shoots Buildings + 20 • Pyrgos Kallistis, 希腊 建筑师: Not a Number Architects , Pavlidou Architects , Yellow Lab 面积 该建筑项目的领域 面积: 2400 m² 项目年份 该建筑项目的竣工年份 项目年份: 2026 https://www.archdaily.cn/zh/1191077/eos-jiu-dian-not-a-number-architects Nina Vuga 阅读更多 »",
-      "published_at": "2026-12-30T19:00:00+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "alt_url": "https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlidou-architects",
+      "title": "巴黎 DRIEAT 总部改造 / AIA Life Designers + Atelier Philéas",
+      "url": "https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas",
+      "cover": "https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049",
+      "summary": "十二月 31 © © AIA Life Designers & Phileas + 13 • Paris, 法国 建筑师: AIA Life Designers , Atelier Philéas 面积 该建筑项目的领域 面积: 19519 m² 项目年份 该建筑项目的竣工年份 项目年份: 2025 厂家 该项目中使用产品的品牌 厂家: Tarkett , Wienerberger , BEGC , ENEOR , MATHIS https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas Nina Vuga 阅读更多 »",
+      "published_at": "2026-12-31T23:00:00+08:00",
+      "first_seen": "2027-01-01T10:34:18+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
+      "alt_url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas",
       "bilingual": true,
       "meta": {
-        "photographer": "Alexandra Timpau, Alex Shoots Buildings",
-        "image_count": 20,
-        "city": "Pyrgos Kallistis",
-        "country": "希腊",
-        "architect": "Not a Number Architects , Pavlidou Architects , Yellow Lab",
-        "area": "2400 m²",
-        "year": "2026"
+        "photographer": "© AIA Life Designers & Phileas",
+        "image_count": 13,
+        "city": "Paris",
+        "country": "法国",
+        "architect": "AIA Life Designers , Atelier Philéas",
+        "area": "19519 m²",
+        "year": "2025",
+        "brands": [
+          "Tarkett",
+          "Wienerberger",
+          "BEGC",
+          "ENEOR",
+          "MATHIS"
+        ]
       },
       "strong_heat": false,
       "heat_labels": [
-        "ArchDaily中国 首页第 10 位"
+        "ArchDaily中国 首页第 6 位"
       ],
       "is_project": true,
-      "btype": "酒店",
-      "region": "希腊",
-      "city": "Pyrgos Kallistis",
-      "architect": "Not a Number Architects , Pavlidou Architects , Yellow Lab",
-      "heat_score": 10.2,
+      "btype": "办公",
+      "region": "法国",
+      "city": "Paris",
+      "architect": "AIA Life Designers , Atelier Philéas",
+      "heat_score": 11.9,
       "quality_score": 40.0,
-      "score": 50.2,
+      "score": 51.9,
       "reasons": [
-        "热度 10.2：ArchDaily中国 首页第 10 位→6.2；中英双版+4",
-        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集20张+8；类型「酒店」+3；地域「希腊」+3；封面图+2；含面积数据+2"
+        "热度 11.9：ArchDaily中国 首页第 6 位→7.9；中英双版+4",
+        "质量 40.0：建成项目格式+18；站点权重1.00→8.0；图集13张+5；类型「办公」+3；地域「法国」+3；封面图+2；含面积数据+2；含材料厂家+1"
       ],
       "rank": 7
-    },
-    {
-      "source": "Designboom",
-      "weight": 0.82,
-      "lang": "en",
-      "title": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
-      "url": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech",
-      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
-      "summary": "Adaptive reuse by Studio Heech returns vacant mill to active use &nbsp; In Seoul’s Daeheung-dong neighborhood, Studio Heech converts a long-vacant former mill into the headquarters of a design company. Rather than replacing the existing fabric, the renovation preserves the building’s weathered brickwork and wide shutter openings, introducing a new perimeter layer of translucent glass blocks. &nbsp",
-      "published_at": "2026-12-30T15:25:58+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "meta": {
-        "area": "65 m²"
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "Designboom 首页第 5 位"
-      ],
-      "is_project": false,
-      "btype": "办公",
-      "region": "首尔",
-      "city": "",
-      "architect": "studio heech",
-      "heat_score": 10.0,
-      "quality_score": 23.6,
-      "score": 33.6,
-      "reasons": [
-        "热度 10.0：Designboom 首页第 5 位→10.0",
-        "质量 23.6：站点权重0.82→6.6；知名事务所+6；类型「办公」+3；地域「首尔」+3；封面图+2"
-      ],
-      "rank": 8
-    },
-    {
-      "source": "Designboom",
-      "weight": 0.82,
-      "lang": "en",
-      "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
-      "url": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026",
-      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
-      "summary": "DESIGNING HOMES UNDER 65 SQUARE METERS &nbsp; What can architects do with less than 65 square meters? Quite a lot, as it turns out. Throughout 2026, some of the most imaginative residential projects featured on designboom have also been among the smallest. Working within a limited footprint, architects have found unexpected ways to accommodate everyday rituals, introduce moments of play, and exten",
-      "published_at": "2026-12-30T05:25:20+08:00",
-      "first_seen": "2026-12-30T10:33:44+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "meta": {
-        "area": "65 m²"
-      },
-      "strong_heat": false,
-      "heat_labels": [
-        "Designboom 首页第 6 位"
-      ],
-      "is_project": false,
-      "btype": "住宅",
-      "region": null,
-      "city": "",
-      "architect": "",
-      "heat_score": 9.5,
-      "quality_score": 20.6,
-      "score": 30.1,
-      "reasons": [
-        "热度 9.5：Designboom 首页第 6 位→9.5",
-        "质量 20.6：站点权重0.82→6.6；知名事务所+6；类型「住宅」+3；封面图+2"
-      ],
-      "rank": 9
     },
     {
       "source": "有方空间",
       "weight": 0.8,
       "lang": "zh",
-      "title": "展览丨上海布廊《风物有色，人生有迹》/ 即时设计研究所",
-      "url": "https://www.archiposition.com/items/2af4800979",
-      "cover": "https://image.archiposition.com/2026/12/101798598907.png?x-oss-process=image/resize,m_fill,w_917,h_600",
-      "summary": "以布料为原点，以“褶”、“线”、“丝”、“色彩”为各季发想。",
-      "published_at": "2026-12-30T13:46:05+08:00",
-      "first_seen": "2026-12-31T10:22:26+08:00",
-      "last_seen": "2026-12-31T12:21:19+08:00",
-      "meta": {},
+      "title": "峰林图书馆，万峰林中的研学营地 / 大至设计",
+      "url": "https://www.archiposition.com/items/c184799dba",
+      "cover": "https://image.archiposition.com/2026/12/01798682181.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "沿原有建筑屋顶架设连续折叠的白色空中书廊，以轻钢结构和通透的玻璃串联。",
+      "published_at": "2026-12-31T14:45:12+08:00",
+      "first_seen": "2027-01-01T10:34:18+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
+      "meta": {
+        "area": "2315.37 m²"
+      },
       "strong_heat": false,
       "heat_labels": [],
       "is_project": true,
-      "btype": null,
-      "region": "上海",
+      "btype": "文化",
+      "region": "万峰林中的研学营地",
       "city": "",
-      "architect": "",
+      "architect": "大至设计",
       "heat_score": 0.0,
-      "quality_score": 29.4,
-      "score": 29.4,
+      "quality_score": 32.4,
+      "score": 32.4,
       "reasons": [
         "热度 0.0：无信号",
-        "质量 29.4：建成项目格式+18；站点权重0.80→6.4；地域「上海」+3；封面图+2"
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「文化」+3；地域「万峰林中的研学营地」+3；封面图+2"
+      ],
+      "rank": 8
+    },
+    {
+      "source": "有方空间",
+      "weight": 0.8,
+      "lang": "zh",
+      "title": "义乌保联小学改扩建，把学校浮上公园 / 九米设计",
+      "url": "https://www.archiposition.com/items/937ade3c9c",
+      "cover": "https://image.archiposition.com/2026/12/61798609164.png?x-oss-process=image/resize,m_fill,w_917,h_600",
+      "summary": "以巨构为空间媒介，打破围墙边界，在老城有限土地中创造多重价值。",
+      "published_at": "2026-12-31T10:50:38+08:00",
+      "first_seen": "2026-12-31T12:21:19+08:00",
+      "last_seen": "2027-01-01T10:34:18+08:00",
+      "meta": {
+        "area": "33504 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [],
+      "is_project": true,
+      "btype": "教育",
+      "region": "把学校浮上公园",
+      "city": "",
+      "architect": "九米设计",
+      "heat_score": 0.0,
+      "quality_score": 32.4,
+      "score": 32.4,
+      "reasons": [
+        "热度 0.0：无信号",
+        "质量 32.4：建成项目格式+18；站点权重0.80→6.4；类型「教育」+3；地域「把学校浮上公园」+3；封面图+2"
+      ],
+      "rank": 9
+    },
+    {
+      "source": "Designboom",
+      "weight": 0.82,
+      "lang": "en",
+      "title": "oval skylight lets lush japanese garden spill into yamazaki kentaro’s concrete chapel in tokyo",
+      "url": "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo",
+      "cover": "https://www.designboom.com/wp-content/uploads/2026/12/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo-designboom-700-500x400-22b08q85r692.jpg",
+      "summary": "a curved concrete structure follows the garden’s terrain &nbsp; Set within a verdant Japanese garden in Shirokanedai , Tokyo , Chapel in the Garden is a single-story religious building designed by Yamazaki Kentaro Design Workshop . The project replaces an older Western-style chapel, introducing a structure that follows the bowl-shaped terrain of the site and incorporates the surrounding landscape ",
+      "published_at": "2026-12-28T22:16:13+08:00",
+      "first_seen": "2026-12-29T12:10:34+08:00",
+      "last_seen": "2026-12-30T12:10:34+08:00",
+      "meta": {
+        "area": "266.51 m²"
+      },
+      "strong_heat": false,
+      "heat_labels": [
+        "Designboom 首页第 8 位"
+      ],
+      "is_project": false,
+      "btype": "商业",
+      "region": "东京",
+      "city": "",
+      "architect": "",
+      "heat_score": 8.5,
+      "quality_score": 17.6,
+      "score": 26.1,
+      "reasons": [
+        "热度 8.5：Designboom 首页第 8 位→8.5",
+        "质量 17.6：站点权重0.82→6.6；类型「商业」+3；地域「东京」+3；封面图+2"
       ],
       "rank": 10
     }

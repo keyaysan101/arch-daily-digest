@@ -3473,5 +3473,52 @@
  "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026": {
   "area": "65 m²"
  },
- "https://www.archiposition.com/items/2af4800979": {}
+ "https://www.archiposition.com/items/2af4800979": {},
+ "https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm": {
+  "area": "46,000 m²"
+ },
+ "https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm": {},
+ "https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm": {
+  "area": "200 m²",
+  "photographer": "立明"
+ },
+ "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas": {
+  "year": "2025",
+  "brands": [
+   "Tarkett",
+   "Wienerberger",
+   "BEGC",
+   "ENEOR",
+   "MATHIS"
+  ],
+  "image_count": 22
+ },
+ "https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen": {
+  "year": "2026",
+  "image_count": 22
+ },
+ "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture": {
+  "year": "2025",
+  "image_count": 71
+ },
+ "https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas": {
+  "year": "2025",
+  "brands": [
+   "Tarkett",
+   "Wienerberger",
+   "BEGC",
+   "ENEOR",
+   "MATHIS"
+  ],
+  "image_count": 21
+ },
+ "https://www.archiposition.com/items/c184799dba": {
+  "area": "2315.37 m²"
+ },
+ "https://www.archiposition.com/items/937ade3c9c": {
+  "area": "33504 m²"
+ },
+ "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo": {
+  "area": "266.51 m²"
+ }
 }

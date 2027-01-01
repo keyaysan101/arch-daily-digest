@@ -1,325 +1,331 @@
 {
-  "captured_at": "2026-12-31T04:21:24",
+  "captured_at": "2027-01-01T02:34:21",
   "signals": {
-    "https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm": {
+    "https://www.gooood.cn/yile-yeah-sky-tea-house-by-youwuu-space-design.htm": {
       "heat": 45.0,
       "labels": [
-        "谷德 7 天最热 第 1 名 · 阅读 2481 次"
+        "谷德 7 天最热 第 1 名 · 阅读 2136 次"
       ],
-      "views": 2481
-    },
-    "https://www.gooood.cn/mushi-cafe-by-s5-design.htm": {
-      "heat": 36.09,
-      "labels": [
-        "谷德 7 天最热 第 2 名 · 阅读 1990 次"
-      ],
-      "views": 1990
+      "views": 2136
     },
     "https://www.gooood.cn/gaochuang-world-industrial-park-by-gad.htm": {
-      "heat": 35.5,
+      "heat": 43.57,
       "labels": [
-        "谷德 7 天最热 第 3 名 · 阅读 1957 次"
+        "谷德 7 天最热 第 2 名 · 阅读 2068 次"
       ],
-      "views": 1957
-    },
-    "https://www.gooood.cn/yile-yeah-sky-tea-house-by-youwuu-space-design.htm": {
-      "heat": 35.41,
-      "labels": [
-        "谷德 7 天最热 第 4 名 · 阅读 1952 次"
-      ],
-      "views": 1952
-    },
-    "https://www.gooood.cn/hainan-bielefeld-university-of-applied-sciences-phase-i-by-tjad.htm": {
-      "heat": 34.33,
-      "labels": [
-        "谷德 7 天最热 第 5 名 · 阅读 1893 次"
-      ],
-      "views": 1893
+      "views": 2068
     },
     "https://www.gooood.cn/mountopia-library-by-almost-design.htm": {
-      "heat": 33.74,
+      "heat": 42.24,
       "labels": [
-        "谷德 7 天最热 第 6 名 · 阅读 1860 次"
+        "谷德 7 天最热 第 3 名 · 阅读 2005 次"
       ],
-      "views": 1860
+      "views": 2005
     },
     "https://www.gooood.cn/landscape-design-of-dongting-81-wuhan-by-yudao-studio.htm": {
-      "heat": 31.96,
+      "heat": 39.14,
       "labels": [
-        "谷德 7 天最热 第 7 名 · 阅读 1762 次"
+        "谷德 7 天最热 第 4 名 · 阅读 1858 次"
       ],
-      "views": 1762
+      "views": 1858
     },
-    "https://www.gooood.cn/maison-bund-gallery-by-studio-link-arc.htm": {
-      "heat": 31.14,
+    "https://www.gooood.cn/mushi-cafe-by-s5-design.htm": {
+      "heat": 38.49,
       "labels": [
-        "谷德 7 天最热 第 8 名 · 阅读 1717 次"
+        "谷德 7 天最热 第 5 名 · 阅读 1827 次"
       ],
-      "views": 1717
-    },
-    "https://www.gooood.cn/renovation-of-celebration-square-at-dishui-lake-lingang-by-weimar-group.htm": {
-      "heat": 30.38,
-      "labels": [
-        "谷德 7 天最热 第 9 名 · 阅读 1675 次"
-      ],
-      "views": 1675
+      "views": 1827
     },
     "https://www.gooood.cn/variations-of-time-by-jg-phoenix.htm": {
-      "heat": 28.62,
+      "heat": 35.58,
       "labels": [
-        "谷德 7 天最热 第 10 名 · 阅读 1578 次"
+        "谷德 7 天最热 第 6 名 · 阅读 1689 次"
       ],
-      "views": 1578
+      "views": 1689
+    },
+    "https://www.gooood.cn/yingmi-tavern-chengdu-by-young-design.htm": {
+      "heat": 32.19,
+      "labels": [
+        "谷德 7 天最热 第 7 名 · 阅读 1528 次"
+      ],
+      "views": 1528
+    },
+    "https://www.gooood.cn/liceu-mar-by-snohetta-and-batlleiroig.htm": {
+      "heat": 31.05,
+      "labels": [
+        "谷德 7 天最热 第 8 名 · 阅读 1474 次"
+      ],
+      "views": 1474
+    },
+    "https://www.gooood.cn/maison-bund-gallery-by-studio-link-arc.htm": {
+      "heat": 31.01,
+      "labels": [
+        "谷德 7 天最热 第 9 名 · 阅读 1472 次"
+      ],
+      "views": 1472
     },
     "https://www.gooood.cn/bujuan-coffee-xixi-by-hill-architecture.htm": {
-      "heat": 28.22,
+      "heat": 26.86,
       "labels": [
-        "谷德 7 天最热 第 11 名 · 阅读 1556 次"
+        "谷德 7 天最热 第 10 名 · 阅读 1275 次"
       ],
-      "views": 1556
+      "views": 1275
     },
-    "https://www.gooood.cn/qianling-vessel-colorful-guizhou-city-by-cqaedi.htm": {
-      "heat": 27.48,
+    "https://www.gooood.cn/kiraku-tei-kiyomizu-by-kooo-architects.htm": {
+      "heat": 26.46,
       "labels": [
-        "谷德 7 天最热 第 12 名 · 阅读 1515 次"
+        "谷德 7 天最热 第 11 名 · 阅读 1256 次"
       ],
-      "views": 1515
+      "views": 1256
     },
-    "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos": {
+    "https://www.gooood.cn/a-city-skyline-home-in-sanlitun-beijing-by-7-design.htm": {
+      "heat": 26.27,
+      "labels": [
+        "谷德 7 天最热 第 12 名 · 阅读 1247 次"
+      ],
+      "views": 1247
+    },
+    "https://www.archdaily.com/1191133/cv-house-winteri-arquitectura": {
       "heat": 22.0,
       "labels": [
         "ArchDaily 首页第 1 位"
       ]
     },
-    "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos": {
+    "https://www.archdaily.com/1191030/canoa-house-joao-gabriel-rosa-plus-marinna-alves-de-paula": {
       "heat": 21.08,
       "labels": [
         "ArchDaily 首页第 2 位"
       ]
     },
-    "https://www.archdaily.com/1191119/las-tres-marias-claudio-rojas": {
+    "https://www.archdaily.com/1191129/cardenal-building-sol-galliano": {
       "heat": 20.17,
       "labels": [
         "ArchDaily 首页第 3 位"
       ]
     },
-    "https://www.archdaily.com/1037201/mill-house-silverline": {
+    "https://www.archdaily.com/1036803/eira-do-cruzeiro-nova": {
       "heat": 19.25,
       "labels": [
         "ArchDaily 首页第 4 位"
       ]
     },
-    "https://www.archdaily.com/1020515/sarvasva-building-spasm-design-architects": {
+    "https://www.archdaily.com/1036575/falcon-ledge-residence-alterstudio-architecture": {
       "heat": 18.33,
       "labels": [
         "ArchDaily 首页第 5 位"
       ]
     },
-    "https://www.archdaily.com/1190298/sand-tucked-house-anders-berensson-architects": {
+    "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas": {
       "heat": 17.42,
       "labels": [
         "ArchDaily 首页第 6 位"
       ]
     },
-    "https://www.archdaily.com/1190605/building-in-the-countryside-four-approaches-to-rural-architecture-in-2026": {
+    "https://www.archdaily.com/1183812/radically-collective-the-legacy-of-cubas-microbrigadas-housing-program": {
       "heat": 16.5,
       "labels": [
         "ArchDaily 首页第 7 位"
       ]
     },
-    "https://www.archdaily.com/1188137/against-program-the-productive-ambiguity-of-contemporary-architecture": {
+    "https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen": {
       "heat": 15.58,
       "labels": [
         "ArchDaily 首页第 8 位"
       ]
     },
-    "https://www.archdaily.com/1029733/inhabited-landscapes-20-cultural-and-community-centers-in-rural-areas": {
+    "https://www.archdaily.com/1038561/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity": {
       "heat": 14.67,
       "labels": [
         "ArchDaily 首页第 9 位"
       ]
     },
-    "https://www.archdaily.com/1171797/neither-farm-nor-hotel-why-agritourism-needs-its-own-architectural-typology": {
+    "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture": {
       "heat": 13.75,
       "labels": [
         "ArchDaily 首页第 10 位"
       ]
     },
-    "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects": {
+    "https://www.archdaily.com/1037479/who-owns-public-space-three-active-models-of-shared-management-shaping-urban-commons-in-europe-and-new-york": {
       "heat": 12.83,
       "labels": [
         "ArchDaily 首页第 11 位"
       ]
     },
-    "https://www.archdaily.com/1191095/from-trailer-homes-to-dream-palaces-copias-del-abandono-traces-the-architecture-of-migration-across-the-mexico-border": {
+    "https://www.archdaily.com/1190895/revisiting-2026-27-historic-projects-and-defining-stories-in-architecture": {
       "heat": 11.92,
       "labels": [
         "ArchDaily 首页第 12 位"
       ]
     },
-    "https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlidou-architects": {
+    "https://www.archdaily.com/1040931/architecture-and-ideology-how-political-systems-shaped-20th-century-design": {
       "heat": 11.0,
       "labels": [
         "ArchDaily 首页第 13 位"
       ]
     },
-    "https://www.archdaily.com/980296/the-worlds-25-tallest-buildings-currently-under-construction": {
+    "https://www.archdaily.com/1189331/straight-lines-curved-shell-felix-candelas-los-manantiales-in-mexico-city": {
       "heat": 10.08,
       "labels": [
         "ArchDaily 首页第 14 位"
       ]
     },
-    "https://www.archdaily.com/779178/these-are-the-worlds-25-tallest-buildings": {
+    "https://www.archdaily.com/1039662/jahad-metro-plaza-in-tehran-reclaiming-infrastructure-as-civic-space": {
       "heat": 9.17,
       "labels": [
         "ArchDaily 首页第 15 位"
       ]
     },
-    "https://www.archdaily.com/1190672/stairs-ramps-and-rooftops-how-buildings-get-people-moving": {
+    "https://www.archdaily.com/1038160/druzhba-sanatorium-a-soviet-monument-suspended-between-earth-and-sea": {
       "heat": 8.25,
       "labels": [
         "ArchDaily 首页第 16 位"
       ]
     },
-    "https://www.archdaily.com/1190733/project-residence-1916-minimalist-architecture-and-design-studio": {
+    "https://www.archdaily.com/1040209/van-wassenhove-residence-living-the-radical-continuity-of-juliaan-lampens": {
       "heat": 7.33,
       "labels": [
         "ArchDaily 首页第 17 位"
       ]
     },
-    "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners": {
+    "https://www.archdaily.com/1190911/aayam-house-j-and-d-architects": {
       "heat": 6.42,
       "labels": [
         "ArchDaily 首页第 18 位"
       ]
     },
-    "https://www.archdaily.com/1191058/cuhk-art-museum-gallery-renovation-canalside-studio": {
+    "https://www.archdaily.com/1022981/rhythm-of-the-wood-restaurant-mas-architects": {
       "heat": 5.5,
       "labels": [
         "ArchDaily 首页第 19 位"
       ]
     },
-    "https://www.archdaily.com/1191087/teodoro-garcia-i-estudio-pb": {
+    "https://www.archdaily.com/1191062/betweenness-light-installation-at-jinji-lake-atelier-yipan": {
       "heat": 4.58,
       "labels": [
         "ArchDaily 首页第 20 位"
       ]
     },
-    "https://www.archdaily.com/1191021/rr-house-fernandes-atem-arquitetos": {
+    "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos": {
       "heat": 3.67,
       "labels": [
         "ArchDaily 首页第 21 位"
       ]
     },
-    "https://www.archdaily.com/1191081/intervention-in-the-palace-of-the-dukes-of-san-carlos-bulnes-plus-elliott-arquitectos": {
+    "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos": {
       "heat": 2.75,
       "labels": [
         "ArchDaily 首页第 22 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191125/onto-alvaro-obregon-crb-arquitectos": {
+    "https://www.archdaily.com/1191119/las-tres-marias-claudio-rojas": {
+      "heat": 1.83,
+      "labels": [
+        "ArchDaily 首页第 23 位"
+      ]
+    },
+    "https://www.archdaily.cn/zh/1191135/cv-zhi-jia-winteri-arquitectura": {
       "heat": 10.0,
       "labels": [
         "ArchDaily中国 首页第 1 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191027/prisma-zhu-zhai-ps-pascali-semerdjian-arquitetos": {
+    "https://www.archdaily.cn/zh/1191031/du-mu-zhou-zhi-jia-joao-gabriel-rosa-plus-marinna-alves-de-paula": {
       "heat": 9.58,
       "labels": [
         "ArchDaily中国 首页第 2 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191121/san-ma-li-ya-claudio-rojas": {
+    "https://www.archdaily.cn/zh/1191131/cardenal-da-lou-sol-galliano": {
       "heat": 9.17,
       "labels": [
         "ArchDaily中国 首页第 3 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1065985/mo-fang-zhi-jia-silverline": {
+    "https://www.archdaily.cn/zh/1067934/eira-do-cruzeiro-zhu-zhai-nova": {
       "heat": 8.75,
       "labels": [
         "ArchDaily中国 首页第 4 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1166787/sarvasva-da-lou-spasm-design-architects": {
+    "https://www.archdaily.cn/zh/1067247/xi-ying-yan-zhu-zhai-alterstudio-architecture": {
       "heat": 8.33,
       "labels": [
         "ArchDaily中国 首页第 5 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191072/sha-qiu-yin-ju-zhi-suo-anders-berensson-architects": {
+    "https://www.archdaily.cn/zh/1191110/ba-li-drieat-zong-bu-gai-zao-aia-life-designers-plus-atelier-phileas": {
       "heat": 7.92,
       "labels": [
         "ArchDaily中国 首页第 6 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1190851/zai-xiang-cun-jian-zao-2026nian-xiang-cun-jian-zhu-de-si-chong-lu-jing": {
+    "https://www.archdaily.cn/zh/1183891/ji-jin-de-ji-ti-zhu-yi-gu-ba-wei-xing-jian-she-dui-zhu-fang-ji-hua-de-yi-chan": {
       "heat": 7.5,
       "labels": [
         "ArchDaily中国 首页第 7 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1190917/shi-mu-zhu-zhai-blankpage-architects": {
+    "https://www.archdaily.cn/zh/1191099/buda-pavilion-pezo-von-ellrichshausen": {
       "heat": 7.08,
       "labels": [
         "ArchDaily中国 首页第 8 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191096/cong-tuo-che-fang-dao-meng-xiang-gong-dian-yi-qi-de-fu-ben-tan-xun-mei-mo-bian-jing-de-yi-min-jian-zhu": {
+    "https://www.archdaily.cn/zh/1054296/quan-qiu-bei-jing-xia-de-qian-du-cong-zhan-lue-gui-hua-dao-huan-jing-bi-yao-xing": {
       "heat": 6.67,
       "labels": [
         "ArchDaily中国 首页第 9 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191077/eos-jiu-dian-not-a-number-architects": {
+    "https://www.archdaily.cn/zh/1191106/unic-ya-dian-xiao-qu-yi-xue-da-lou-buerger-katsota-architects-plus-michael-cosmas-architecture": {
       "heat": 6.25,
       "labels": [
         "ArchDaily中国 首页第 10 位"
       ]
     },
-    "https://www.archdaily.cn/zh/980342/quan-qiu-mu-qian-zai-jian-de-25zuo-zui-gao-jian-zhu": {
+    "https://www.archdaily.cn/zh/1040629/shui-yong-you-gong-gong-kong-jian-su-zao-ou-zhou-yu-niu-yue-cheng-shi-gong-di-de-san-chong-huo-yue-de-gong-guan-mo-shi": {
       "heat": 5.83,
       "labels": [
         "ArchDaily中国 首页第 11 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1190854/lou-ti-po-dao-yu-wu-ding-jian-zhu-ru-he-rang-ren-men-dong-qi-lai": {
+    "https://www.archdaily.cn/zh/1191034/zhong-wen-2026-27-ge-li-shi-xing-xiang-mu-yu-ding-yi-jian-zhu-jie-de-guan-jian-gu-shi": {
       "heat": 5.42,
       "labels": [
         "ArchDaily中国 首页第 12 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1190835/project-residence-1916-minimalist-architecture-and-design-studio": {
+    "https://www.archdaily.cn/zh/1190928/aayam-zhu-zhai-j-and-d-architects": {
       "heat": 5.0,
       "labels": [
         "ArchDaily中国 首页第 13 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1190703/yu-cheng-she-hui-fu-li-ji-jin-hui-bi-hu-gong-chang-yuan-qu-shang-hai-pan-ji-jian-zhu-she-ji": {
+    "https://www.archdaily.cn/zh/1064463/mu-zhi-lu-dong-can-ting-mas-architects": {
       "heat": 4.58,
       "labels": [
         "ArchDaily中国 首页第 14 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191061/xiang-gang-zhong-wen-da-xue-wen-wu-guan-zhan-ting-fan-xin-gong-cheng-canalside-studio": {
+    "https://www.archdaily.cn/zh/1191067/jin-ji-hu-zhi-jian-deng-guang-zhuang-zhi-qiang-gong-zuo-shi": {
       "heat": 4.17,
       "labels": [
         "ArchDaily中国 首页第 15 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191088/teodoro-garcia-i-estudio-pb": {
+    "https://www.archdaily.cn/zh/1191125/onto-alvaro-obregon-crb-arquitectos": {
       "heat": 3.75,
       "labels": [
         "ArchDaily中国 首页第 16 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191023/rrzhu-zhai-fernandes-atem-arquitetos": {
+    "https://www.archdaily.cn/zh/1191027/prisma-zhu-zhai-ps-pascali-semerdjian-arquitetos": {
       "heat": 3.33,
       "labels": [
         "ArchDaily中国 首页第 17 位"
       ]
     },
-    "https://www.archdaily.cn/zh/1191082/sheng-qia-luo-si-gong-jue-fu-gai-zao-bulnes-plus-elliott-arquitectos": {
+    "https://www.archdaily.cn/zh/1191121/san-ma-li-ya-claudio-rojas": {
       "heat": 2.92,
       "labels": [
         "ArchDaily中国 首页第 18 位"
@@ -337,133 +343,133 @@
         "Designboom 首页第 2 位"
       ]
     },
-    "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview": {
+    "https://www.designboom.com/architecture/double-sided-kitchen-doubles-library-renovation-house-apartment-guillermo-trapiello": {
       "heat": 11.0,
       "labels": [
         "Designboom 首页第 3 位"
       ]
     },
-    "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice": {
+    "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026": {
       "heat": 10.5,
       "labels": [
         "Designboom 首页第 4 位"
       ]
     },
-    "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech": {
+    "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview": {
       "heat": 10.0,
       "labels": [
         "Designboom 首页第 5 位"
       ]
     },
-    "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026": {
+    "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice": {
       "heat": 9.5,
       "labels": [
         "Designboom 首页第 6 位"
       ]
     },
-    "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo": {
+    "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech": {
       "heat": 9.0,
       "labels": [
         "Designboom 首页第 7 位"
       ]
     },
-    "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio": {
+    "https://www.designboom.com/architecture/oval-skylight-lush-japanese-garden-yamazaki-kentaro-ykdw-concrete-chapel-tokyo": {
       "heat": 8.5,
       "labels": [
         "Designboom 首页第 8 位"
       ]
     },
-    "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites": {
+    "https://www.designboom.com/architecture/rotated-terracotta-bricks-former-factory-chengdu-museum-archstudio": {
       "heat": 8.0,
       "labels": [
         "Designboom 首页第 9 位"
       ]
     },
-    "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos": {
+    "https://www.designboom.com/architecture/bow-ritual-restraint-japanese-teahouses-mosques-altars-appetites": {
       "heat": 7.5,
       "labels": [
         "Designboom 首页第 10 位"
       ]
     },
-    "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath": {
+    "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos": {
       "heat": 7.0,
       "labels": [
         "Designboom 首页第 11 位"
       ]
     },
-    "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden": {
+    "https://www.designboom.com/architecture/closer-look-james-turrell-as-seen-below-lens-david-altrath": {
       "heat": 6.5,
       "labels": [
         "Designboom 首页第 12 位"
       ]
     },
-    "https://www.designboom.com/architecture/top-10-public-spaces-2026": {
+    "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden": {
       "heat": 6.0,
       "labels": [
         "Designboom 首页第 13 位"
       ]
     },
-    "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront": {
+    "https://www.designboom.com/architecture/top-10-public-spaces-2026": {
       "heat": 5.5,
       "labels": [
         "Designboom 首页第 14 位"
       ]
     },
-    "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners": {
+    "https://www.designboom.com/architecture/snohetta-batlleiroig-competition-liceu-mar-cultural-landmark-barcelona-waterfront": {
       "heat": 5.0,
       "labels": [
         "Designboom 首页第 15 位"
       ]
     },
-    "https://www.designboom.com/architecture/top-10-private-houses-2026": {
+    "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners": {
       "heat": 4.5,
       "labels": [
         "Designboom 首页第 16 位"
       ]
     },
-    "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects": {
+    "https://www.designboom.com/architecture/top-10-private-houses-2026": {
       "heat": 4.0,
       "labels": [
         "Designboom 首页第 17 位"
       ]
     },
-    "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia": {
+    "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects": {
       "heat": 3.5,
       "labels": [
         "Designboom 首页第 18 位"
       ]
     },
-    "https://www.designboom.com/architecture/symmetrical-l-shaped-plan-opens-50-sqm-timber-weekend-cabin-toward-belgian-forest": {
+    "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia": {
       "heat": 3.0,
       "labels": [
         "Designboom 首页第 19 位"
       ]
     },
-    "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda": {
+    "https://www.designboom.com/architecture/symmetrical-l-shaped-plan-opens-50-sqm-timber-weekend-cabin-toward-belgian-forest": {
       "heat": 2.5,
       "labels": [
         "Designboom 首页第 20 位"
       ]
     },
-    "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan": {
+    "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda": {
       "heat": 2.0,
       "labels": [
         "Designboom 首页第 21 位"
       ]
     },
-    "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest": {
+    "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan": {
       "heat": 1.5,
       "labels": [
         "Designboom 首页第 22 位"
       ]
     },
-    "https://www.designboom.com/architecture/discarded-bottle-caps-milk-jugs-industrial-pallets-reconfigurable-public-pavilion-atlanta-shade-commons-pre-and-post": {
+    "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest": {
       "heat": 1.0,
       "labels": [
         "Designboom 首页第 23 位"
       ]
     },
-    "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world": {
+    "https://www.designboom.com/architecture/discarded-bottle-caps-milk-jugs-industrial-pallets-reconfigurable-public-pavilion-atlanta-shade-commons-pre-and-post": {
       "heat": 0.5,
       "labels": [
         "Designboom 首页第 24 位"
